@@ -996,14 +996,15 @@ function itemsLabel(n, lang) {
   return n + (m > 10 && m < 20 ? ' товаров' : k === 1 ? ' товар' : k >= 2 && k <= 4 ? ' товара' : ' товаров');
 }
 // Сухой корм NP: три линейки Superior Care по цвету шерсти стоят рядом колонками (белая · рыжая · тёмная), товары идут
-// вниз; под ними — остальные сухие корма вида («для любого цвета шерсти», extra). У собак над колонками — полоска
+// вниз. Остальные сухие корма вида (extra) встают в колонку своего цвета (coatCol в js/translations.js — по окрасу
+// животного на упаковке) после кормов Superior Care; корм без цвета — под колонками («для любого цвета шерсти»). У собак над колонками — полоска
 // с собачками возраста (js/age-dogs.js): нажатие оставляет корма этого возраста; колонка, где их нет, скрывается
 // (и её кнопка в переключателе цвета на телефоне) — без надписи «нет корма».
 function coatBlock(g, dict, mk, lang, head, extra) {
   extra = extra || [];
   const cols = { white: [], red: [], dark: [], none: [] };
   g.items.forEach(it => { cols[coatOf(it) || 'none'].push(it); });
-  extra.forEach(it => cols.none.push(it));
+  extra.forEach(it => cols[it.coatCol && cols[it.coatCol] && it.coatCol !== 'none' ? it.coatCol : 'none'].push(it));
   const all = g.items.concat(extra);
   const used = ['white', 'red', 'dark'].filter(c => cols[c].length);
   const ages = g.species === 'dogs' ? AGE_ORDER.filter(a => all.some(it => ageOf(it) === a)) : [];
