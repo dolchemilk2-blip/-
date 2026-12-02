@@ -2094,8 +2094,7 @@ const BRANDS_EXTRA = {
 // группы Nature's Protection (из PRODUCTS в translations.js) распределяются по разделам в main.js.
 const CATALOG_SECTIONS = {
   np: [
-    { id: "superior-care", az: "Superior Care — quru qida, tük rənginə görə", ru: "Superior Care — сухой корм по цвету шерсти", en: "Superior Care — dry food by coat colour",
-      chip: { az: "Superior Care", ru: "Superior Care", en: "Superior Care" } },
+    // сухой корм: линейки Superior Care по цвету шерсти и остальные сухие корма — один раздел (main.js coatBlock)
     { id: "dry",           az: "Quru qida",                        ru: "Сухой корм",                      en: "Dry food" },
     { id: "wet",           az: "Yaş qida (konservlər)",            ru: "Влажный корм (консервы)",         en: "Wet food (cans)",
       chip: { az: "Konservlər", ru: "Консервы", en: "Cans" } },

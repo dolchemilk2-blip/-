@@ -26,7 +26,6 @@ Object.assign(TRANSLATIONS.az, {
   'hero.pause': 'Slayderi dayandır',
   'hero.play': 'Slayderi başlat',
   'sections.toFilters': 'Brend və filtrlər',
-  'sections.scDry': 'Superior Care quru qidası tük rənginə görə',
   'treats.general': "Nature's Protection funksional qəlyanaltıları",
   'result.bothSpecies': 'Tauro-nun bütün məhsulları həm pişiklər, həm də itlər üçündür',
   'result.sectionEmpty': '«{sec}» — bu seçimdə məhsul yoxdur, bütün bölmələr göstərilir',
@@ -59,7 +58,6 @@ Object.assign(TRANSLATIONS.ru, {
   'hero.pause': 'Остановить слайдер',
   'hero.play': 'Запустить слайдер',
   'sections.toFilters': 'Бренд и фильтры',
-  'sections.scDry': 'сухих кормов Superior Care по цвету шерсти',
   'treats.general': "Функциональные лакомства Nature's Protection",
   'result.bothSpecies': 'Все товары Tauro подходят и кошкам, и собакам',
   'result.sectionEmpty': '«{sec}» — нет товаров для этого фильтра, показаны все разделы',
@@ -87,7 +85,6 @@ Object.assign(TRANSLATIONS.en, {
   'hero.pause': 'Pause slideshow',
   'hero.play': 'Play slideshow',
   'sections.toFilters': 'Brand & filters',
-  'sections.scDry': 'Superior Care dry foods by coat colour',
   'treats.general': "Nature's Protection functional treats",
   'result.bothSpecies': 'All Tauro products suit both cats and dogs',
   'result.sectionEmpty': '«{sec}» has no products for this filter — showing all sections',
@@ -214,7 +211,7 @@ function sectionDef(brand, id) {
 }
 // Раздел для группы Nature's Protection — по английскому названию группы из PRODUCTS
 function npSectionId(g) {
-  if (g.coat) return 'superior-care';
+  if (g.coat) return 'dry';   // Superior Care по цвету шерсти — вместе с остальным сухим кормом (один раздел)
   const en = (g.group && g.group.en) || '';
   if (/pouch/i.test(en)) return 'pouches';
   if (/veterinary/i.test(en)) return 'vet';
@@ -998,37 +995,66 @@ function itemsLabel(n, lang) {
   const m = n % 100, k = n % 10;
   return n + (m > 10 && m < 20 ? ' товаров' : k === 1 ? ' товар' : k >= 2 && k <= 4 ? ' товара' : ' товаров');
 }
-// Superior Care: три линейки по цвету шерсти стоят рядом колонками (белая · рыжая · тёмная), товары идут вниз.
-// У собак над колонками — полоска с собачками возраста (js/age-dogs.js): нажатие оставляет корма этого возраста.
-function coatBlock(g, dict, mk, lang, head) {
+// Сухой корм NP: три линейки Superior Care по цвету шерсти стоят рядом колонками (белая · рыжая · тёмная), товары идут
+// вниз; под ними — остальные сухие корма вида («для любого цвета шерсти», extra). У собак над колонками — полоска
+// с собачками возраста (js/age-dogs.js): нажатие оставляет корма этого возраста; колонка, где их нет, скрывается
+// (и её кнопка в переключателе цвета на телефоне) — без надписи «нет корма».
+function coatBlock(g, dict, mk, lang, head, extra) {
+  extra = extra || [];
   const cols = { white: [], red: [], dark: [], none: [] };
   g.items.forEach(it => { cols[coatOf(it) || 'none'].push(it); });
+  extra.forEach(it => cols.none.push(it));
+  const all = g.items.concat(extra);
   const used = ['white', 'red', 'dark'].filter(c => cols[c].length);
-  // телефон: колонки не стоят друг под другом — переключатель «Ağ / Kürən / Tünd» показывает одну
-  const on = used.includes(COAT_ON[g.species]) ? COAT_ON[g.species] : used[0];
-  const sw = used.length > 1 ? `<div class="coat-switch" role="group" aria-label="${tr('coat.pick')}">${used.map(c =>
-    `<button type="button" class="coat-switch__b${c === on ? ' is-on' : ''}" data-coat-pick="${c}" aria-pressed="${c === on}"><span class="coat-switch__dot coat-switch__dot--${c}" aria-hidden="true"></span>${tr('coatsw.' + c)}</button>`).join('')}</div>` : '';
-  const ages = g.species === 'dogs' ? AGE_ORDER.filter(a => g.items.some(it => ageOf(it) === a)) : [];
+  const ages = g.species === 'dogs' ? AGE_ORDER.filter(a => all.some(it => ageOf(it) === a)) : [];
   let track = { cur: 'all', html: '' };
   if (ages.length > 1 && window.NPAge) {
-    const counts = {}; g.items.forEach(it => { const a = ageOf(it); counts[a] = (counts[a] || 0) + 1; });
+    const counts = {}; all.forEach(it => { const a = ageOf(it); counts[a] = (counts[a] || 0) + 1; });
     track = NPAge.track(ages, counts, ages.includes('adult') ? 'adult' : ages[0]);
   }
+  const age = track.html ? track.cur : '';
+  const fits = c => cols[c].some(it => !age || ageOf(it) === age);   // есть корма выбранного возраста
+  const shown = used.filter(fits);
+  // телефон: колонки не стоят друг под другом — переключатель «Ağ / Kürən / Tünd» показывает одну
+  const on = shown.includes(COAT_ON[g.species]) ? COAT_ON[g.species] : (shown[0] || '');
+  const sw = used.length > 1 ? `<div class="coat-switch" role="group" aria-label="${tr('coat.pick')}"${shown.length < 2 ? ' hidden' : ''}>${used.map(c =>
+    `<button type="button" class="coat-switch__b${c === on ? ' is-on' : ''}" data-coat-pick="${c}" aria-pressed="${c === on}"${fits(c) ? '' : ' hidden'}><span class="coat-switch__dot coat-switch__dot--${c}" aria-hidden="true"></span>${tr('coatsw.' + c)}</button>`).join('')}</div>` : '';
   const card = it => mk(it, g.species, track.html ? ` data-age="${ageOf(it)}"` : '');
-  const none = dict['age.none'] || (window.NPAge ? NPAge.t('age.none') : '');
   const colHtml = used.map(c => `
       <div class="coat-col coat-col--${c}">
         <div class="coat-col__head"><span class="coat-col__dot" aria-hidden="true"></span>
           <div><h4>${dict['coat.' + c + '.title'] || ''}</h4><p>${dict['coat.' + c + '.desc'] || ''}</p></div></div>
-        <div class="products products--col">${cols[c].map(card).join('')}${track.html ? `<p class="coat-col__empty">${none}</p>` : ''}</div>
+        <div class="products products--col">${cols[c].map(card).join('')}</div>
       </div>`).join('');
-  const rest = cols.none.length ? `<div class="products products--col products--rest">${cols.none.map(card).join('')}</div>` : '';
+  const rest = cols.none.length ? `
+      <div class="coat-any">
+        <div class="coat-any__head"><span class="coat-any__dot" aria-hidden="true"></span><h4>${tr('coat.any.title')}</h4></div>
+        <div class="products products--col products--rest">${cols.none.map(card).join('')}</div>
+      </div>` : '';
   return `
-    <div class="coat-block${track.html ? ' has-ages' : ''}" data-age="${track.cur}" data-sp="${g.species || ''}" data-coat-on="${on || ''}">
+    <div class="coat-block${track.html ? ' has-ages' : ''}" data-age="${track.cur}" data-sp="${g.species || ''}" data-coat-on="${on}">
       ${head || ''}${track.html}${sw}
       <div class="coat-cols" style="--n:${used.length}">${colHtml}</div>${rest}
     </div>`;
 }
+// Возраст сменили (js/age-dogs.js → событие np:age): на телефоне прячем кнопки цветов без кормов этого возраста;
+// если выбранный цвет опустел — показываем первый цвет, где корма есть (выбор покупателя COAT_ON не трогаем).
+function syncCoatBlock(block) {
+  if (!block) return;
+  const age = block.classList.contains('has-ages') ? block.getAttribute('data-age') : '';
+  const fits = c => { const col = block.querySelector('.coat-col--' + c); return !!col && !!col.querySelector(age ? '.product[data-age="' + age + '"]' : '.product'); };
+  const btns = Array.from(block.querySelectorAll('[data-coat-pick]'));
+  btns.forEach(b => { b.hidden = !fits(b.getAttribute('data-coat-pick')); });
+  const shown = btns.filter(b => !b.hidden).map(b => b.getAttribute('data-coat-pick'));
+  const sw = block.querySelector('.coat-switch');
+  if (sw) sw.hidden = shown.length < 2;
+  const want = COAT_ON[block.getAttribute('data-sp')];
+  const cur = block.getAttribute('data-coat-on');
+  const on = shown.includes(want) ? want : shown.includes(cur) ? cur : (shown[0] || '');
+  block.setAttribute('data-coat-on', on);
+  btns.forEach(b => { const x = b.getAttribute('data-coat-pick') === on; b.classList.toggle('is-on', x); b.setAttribute('aria-pressed', x ? 'true' : 'false'); });
+}
+document.addEventListener('np:age', e => syncCoatBlock(e.detail && e.detail.block));
 
 // Короткое название группы внутри раздела: «Prime · Влажный корм (паучи)» → «Prime»
 function shortGroupLabel(g, lang) {
@@ -1056,9 +1082,12 @@ const SP_ORDER = ['dogs', 'cats', 'both'];
 const spOf = g => g.species || 'both';
 // Телефон: заголовок полки и кнопка «Hamısı» (раскрыть ряд сеткой) — на компьютере скрыты, там плитка группы
 const SHELF_T = {
-  az: { 'shelf.all': 'Hamısı', 'shelf.less': 'Yığ', 'coat.pick': 'Tük rəngi', 'coatsw.white': 'Ağ', 'coatsw.red': 'Kürən', 'coatsw.dark': 'Tünd', 'order.wa': 'WhatsApp ilə sifariş et', 'order.msg': 'Salam! Bu məhsulu sifariş etmək istəyirəm: {name}' },
-  ru: { 'shelf.all': 'Все', 'shelf.less': 'Свернуть', 'coat.pick': 'Цвет шерсти', 'coatsw.white': 'Белая', 'coatsw.red': 'Рыжая', 'coatsw.dark': 'Тёмная', 'order.wa': 'Заказать в WhatsApp', 'order.msg': 'Здравствуйте! Хочу заказать: {name}' },
-  en: { 'shelf.all': 'See all', 'shelf.less': 'Show less', 'coat.pick': 'Coat colour', 'coatsw.white': 'White', 'coatsw.red': 'Red', 'coatsw.dark': 'Dark', 'order.wa': 'Order on WhatsApp', 'order.msg': 'Hello! I would like to order: {name}' }
+  az: { 'coat.any.title': 'Hər tük rəngi üçün', 'sections.vet.dogs': 'İtlər üçün baytarlıq pəhrizi', 'sections.vet.cats': 'Pişiklər üçün baytarlıq pəhrizi',
+    'shelf.all': 'Hamısı', 'shelf.less': 'Yığ', 'coat.pick': 'Tük rəngi', 'coatsw.white': 'Ağ', 'coatsw.red': 'Kürən', 'coatsw.dark': 'Tünd', 'order.wa': 'WhatsApp ilə sifariş et', 'order.msg': 'Salam! Bu məhsulu sifariş etmək istəyirəm: {name}' },
+  ru: { 'coat.any.title': 'Для любого цвета шерсти', 'sections.vet.dogs': 'Ветеринарная диета для собак', 'sections.vet.cats': 'Ветеринарная диета для кошек',
+    'shelf.all': 'Все', 'shelf.less': 'Свернуть', 'coat.pick': 'Цвет шерсти', 'coatsw.white': 'Белая', 'coatsw.red': 'Рыжая', 'coatsw.dark': 'Тёмная', 'order.wa': 'Заказать в WhatsApp', 'order.msg': 'Здравствуйте! Хочу заказать: {name}' },
+  en: { 'coat.any.title': 'For any coat colour', 'sections.vet.dogs': 'Veterinary diet for dogs', 'sections.vet.cats': 'Veterinary diet for cats',
+    'shelf.all': 'See all', 'shelf.less': 'Show less', 'coat.pick': 'Coat colour', 'coatsw.white': 'White', 'coatsw.red': 'Red', 'coatsw.dark': 'Dark', 'order.wa': 'Order on WhatsApp', 'order.msg': 'Hello! I would like to order: {name}' }
 };
 Object.keys(SHELF_T).forEach(l => { if (TRANSLATIONS[l]) Object.assign(TRANSLATIONS[l], SHELF_T[l]); });
 const COAT_ON = {};   // выбранный цвет шерсти в блоке Superior Care на телефоне — по виду (переживает перерисовку)
@@ -1109,26 +1138,35 @@ function sectionParts(s, brand, lang, dict, mk, o) {
   const sp = o.sp || '';
   const groups = sp ? s.groups.filter(g => spOf(g) === sp) : s.groups;
   const count = sp ? groups.reduce((n, g) => n + g.items.length, 0) : s.count;
-  const title = (s.def && (s.def[lang] || s.def.ru)) || '';
-  const chipName = (s.def && s.def.chip && (s.def.chip[lang] || s.def.chip.ru)) || '';
+  // ветдиета NP — в заголовке вид: «для собак» / «для кошек» (на телефоне тоже)
+  const vetSp = brand === 'np' && s.id === 'vet' && (sp === 'dogs' || sp === 'cats') ? tr('sections.vet.' + sp) : '';
+  const title = vetSp || (s.def && (s.def[lang] || s.def.ru)) || '';
+  const chipName = vetSp || (s.def && s.def.chip && (s.def.chip[lang] || s.def.chip.ru)) || '';
   // телефон: короткое имя раздела (как на чипе), полное остаётся для экранного диктора
   const titleHtml = chipName && chipName !== title ? `<span class="t-full">${title}</span><span class="t-short" aria-hidden="true">${chipName}</span>` : title;
   const blocks = [];
-  if (brand === 'np' && s.id === 'superior-care' && o.firstOfSec !== false) blocks.push(`<p class="coat-note">${dict['products.coatNote'] || ''}</p>`);
-  // «Сухой корм» NP: сухие корма Superior Care (по цвету шерсти) живут в своём разделе — даём прямой переход
-  if (brand === 'np' && s.id === 'dry' && currentSection === 'dry' && o.firstOfSec !== false) {
-    const sc = sectionsFor('np', currentSpecies).find(x => x.id === 'superior-care');
-    if (sc && sc.count) blocks.push(`<div class="cat-xlink-row"><button class="cat-xlink" type="button" data-sec="superior-care">+ ${sc.count} ${tr('sections.scDry')} <span aria-hidden="true">→</span></button></div>`);
-  }
+  if (brand === 'np' && s.id === 'dry' && groups.some(g => g.coat) && o.firstOfSec !== false) blocks.push(`<p class="coat-note">${dict['products.coatNote'] || ''}</p>`);
   const cards = (g, items) => items.map(it => mk(it, g.species)).join('');
   const spName = sp && (dict[SPECIES_HEAD[sp][1]] || tr(SPECIES_HEAD[sp][1]));
   const named = brand === 'np' || brand === 'araton';
   // полное название группы без значка вида в начале («🐶 Сухой корм» → «Сухой корм»)
   const fullName = g => { const src = g.sub || g.group || {}; return String(src[lang] || src.ru || '').replace(/^[^\p{L}\p{N}]+/u, ''); };
   const rows = [];   // группа (или подгруппа лакомств) — свой ряд с заголовком; плиток-коллажей перед рядом нет
+  // Сухой корм NP: остальные сухие корма вида входят в блок шерсти (под колонками цветов), своего ряда у них нет
+  const coatSp = new Set(brand === 'np' ? groups.filter(g => g.coat).map(spOf) : []);
+  // Паучи и лакомства NP — всё в одном ряду на вид (порядок прежний: группа за группой)
+  const oneRow = brand === 'np' && (s.id === 'pouches' || s.id === 'treats') ? { n: 0, html: '' } : null;
   groups.forEach(g => {
-    if (g.coat) { blocks.push(coatBlock(g, dict, mk, lang, '')); return; }
+    if (g.coat) {
+      const extra = groups.filter(x => !x.coat && spOf(x) === spOf(g)).reduce((a, x) => a.concat(x.items), []);
+      blocks.push(coatBlock(g, dict, mk, lang, '', extra)); return;
+    }
+    if (coatSp.has(spOf(g))) return;
     const subs = brand === 'np' && s.id === 'treats' ? treatsSubgroups(g, dict) : null;
+    if (oneRow) {
+      const items = subs ? subs.reduce((a, sg) => a.concat(sg.items), []) : s.id === 'treats' ? byStage(g.items) : g.items;
+      oneRow.n += items.length; oneRow.html += cards(g, items); return;
+    }
     if (subs) { subs.forEach(sg => rows.push({ title: sg.title, n: sg.items.length, html: cards(g, sg.items) })); return; }
     const items = brand === 'np' && s.id === 'treats' ? byStage(g.items) : g.items;
     // NP / Araton — короткое имя: «Prime», «Superior Care» (раздел над рядом и так называется «Паучи», «Ветдиета»),
@@ -1136,6 +1174,7 @@ function sectionParts(s, brand, lang, dict, mk, o) {
     const name = named ? shortGroupLabel(g, lang).replace(/^[^\p{L}\p{N}]+/u, '') : fullName(g);
     rows.push({ title: name, n: items.length, html: cards(g, items) });
   });
+  if (oneRow && oneRow.n) rows.push({ title: '', n: oneRow.n, html: oneRow.html });
   // Заголовок полки «Название · N · Hamısı ›»; «Hamısı» раскрывает ряд сеткой. Один раздел на экране (выбран чип) —
   // ряды сразу сеткой. Ряд в разделе один — кнопка стоит в заголовке раздела.
   const solo = currentSection !== 'all';
@@ -1684,7 +1723,7 @@ function parseHash() {
     const k = part.slice(0, i);
     if (k === 'brand' && VALID_BRANDS.includes(v)) out.brand = v;
     if (k === 'p' && v) out.p = v;
-    if (k === 'sec' && /^[\w-]+$/.test(v)) out.sec = v;
+    if (k === 'sec' && /^[\w-]+$/.test(v)) out.sec = v === 'superior-care' ? 'dry' : v;   // раздела Superior Care больше нет — он в «Сухом корме»
   });
   return out;
 }

@@ -520,14 +520,19 @@ const PRODUCTS = {
           az: { cat: "Sensitive Digestion", name: "Sensitive Digestion — Poultry", desc: "Həssas həzmli yetkin pişiklər üçün quş ətli qida; 92% heyvani protein, buğdasız, bağırsaq problemlərində kömək edir.", tags: ["Quş əti", "Həssas həzm"] },
           ru: { cat: "Sensitive Digestion", name: "Sensitive Digestion — Птица", desc: "Корм с птицей для взрослых кошек с чувствительным пищеварением; 92% животного белка, без пшеницы, помогает при проблемах кишечника.", tags: ["Птица", "Чувствительное пищеварение"] },
           en: { cat: "Sensitive Digestion", name: "Sensitive Digestion — Poultry", desc: "Poultry food for adult cats with sensitive digestion; 92% animal protein, no wheat, helps with intestinal problems.", tags: ["Poultry", "Sensitive digestion"] } },
-        { emoji: "💧", img: "assets/products/cat-urinary-s.webp",
-          az: { cat: "Urinary · VET", name: "Urinary Formula-S — Poultry", desc: "Yetkin pişiklər üçün sidik yolu formulu: quş əti ilə, struvit daşlarının əmələ gəlməsini azaldır, buğdasız. 66% heyvani protein.", tags: ["Urinary", "Quş əti", "VET"] },
-          ru: { cat: "Urinary · VET", name: "Urinary Formula-S — Птица", desc: "Корм для взрослых кошек для здоровья мочевыводящих путей: с птицей, снижает образование струвитных камней, без пшеницы. 66% животного белка.", tags: ["Urinary", "Птица", "VET"] },
-          en: { cat: "Urinary · VET", name: "Urinary Formula-S — Poultry", desc: "Food for adult cats for urinary tract health: with poultry, reduces struvite stone formation, no wheat. 66% animal protein.", tags: ["Urinary", "Poultry", "VET"] } },
         { emoji: "🐱", img: "assets/products/cat-sterilised-dry.webp",
           az: { cat: "Sterilised", name: "Sterilised — Poultry", desc: "Sterilizə olunmuş yetkin pişiklər üçün quş ətli quru qida; 62% heyvani protein, buğdasız.", tags: ["Quş əti", "Sterilised"] },
           ru: { cat: "Sterilised", name: "Sterilised — Птица", desc: "Сухой корм с птицей для стерилизованных взрослых кошек; 62% животного белка, без пшеницы.", tags: ["Птица", "Sterilised"] },
           en: { cat: "Sterilised", name: "Sterilised — Poultry", desc: "Dry poultry food for sterilised adult cats; 62% animal protein, no wheat.", tags: ["Poultry", "Sterilised"] } }
+      ]
+    },
+    {
+      group: { az: "Baytarlıq pəhrizi", ru: "Ветеринарная диета", en: "Veterinary diet" },
+      items: [
+        { emoji: "💧", img: "assets/products/cat-urinary-s.webp",
+          az: { cat: "Urinary · VET", name: "Urinary Formula-S — Poultry", desc: "Yetkin pişiklər üçün sidik yolu formulu: quş əti ilə, struvit daşlarının əmələ gəlməsini azaldır, buğdasız. 66% heyvani protein.", tags: ["Urinary", "Quş əti", "VET"] },
+          ru: { cat: "Urinary · VET", name: "Urinary Formula-S — Птица", desc: "Корм для взрослых кошек для здоровья мочевыводящих путей: с птицей, снижает образование струвитных камней, без пшеницы. 66% животного белка.", tags: ["Urinary", "Птица", "VET"] },
+          en: { cat: "Urinary · VET", name: "Urinary Formula-S — Poultry", desc: "Food for adult cats for urinary tract health: with poultry, reduces struvite stone formation, no wheat. 66% animal protein.", tags: ["Urinary", "Poultry", "VET"] } }
       ]
     },
     {
@@ -648,16 +653,16 @@ const PRODUCTS = {
       ]
     },
     {
-      group: { az: "Lifestyle · Qəlyanaltılar", ru: "Lifestyle · Лакомства", en: "Lifestyle · Treats" },
+      group: { az: "Lifestyle snack", ru: "Lifestyle snack", en: "Lifestyle snack" },
       items: [
         { emoji: "🦆", img: "assets/products/cat-snack-ls-duck-strips.webp",
-          az: { cat: "Lifestyle · Qəlyanaltılar", name: "Soft Duck Strips", desc: "Həssas yetkin pişiklər üçün taxılsız yumşaq ördək zolaqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Ördək", "Taxılsız", "Hipoallergen"] },
-          ru: { cat: "Lifestyle · Лакомства", name: "Мягкие полоски из утки", desc: "Беззерновые мягкие полоски из утки для взрослых кошек с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Утка", "Беззерновые", "Гипоаллергенные"] },
-          en: { cat: "Lifestyle · Snacks", name: "Soft Duck Strips", desc: "Grain-free soft duck strips for adult cats with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Duck", "Grain-free", "Hypoallergenic"] } },
+          az: { cat: "Lifestyle snack", name: "Soft Duck Strips", desc: "Həssas yetkin pişiklər üçün taxılsız yumşaq ördək zolaqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Ördək", "Taxılsız", "Hipoallergen"] },
+          ru: { cat: "Lifestyle snack", name: "Мягкие полоски из утки", desc: "Беззерновые мягкие полоски из утки для взрослых кошек с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Утка", "Беззерновые", "Гипоаллергенные"] },
+          en: { cat: "Lifestyle snack", name: "Soft Duck Strips", desc: "Grain-free soft duck strips for adult cats with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Duck", "Grain-free", "Hypoallergenic"] } },
         { emoji: "🫐", img: "assets/products/cat-snack-ls-rabbit-blueberries.webp",
-          az: { cat: "Lifestyle · Qəlyanaltılar", name: "Rabbit with Blueberries", desc: "Həssas yetkin pişiklər üçün qaragilə ilə dovşan əti qəlyanaltısı; taxılsız, hipoallergen. 75 q.", tags: ["Dovşan", "Taxılsız", "Hipoallergen"] },
-          ru: { cat: "Lifestyle · Лакомства", name: "Кролик с черникой", desc: "Лакомство из кролика с черникой для взрослых кошек с чувствительностью; беззерновое, гипоаллергенное. 75 г.", tags: ["Кролик", "Беззерновые", "Гипоаллергенные"] },
-          en: { cat: "Lifestyle · Snacks", name: "Rabbit with Blueberries", desc: "Rabbit treat with blueberries for adult cats with sensitivities; grain free, hypoallergenic. 75 g.", tags: ["Rabbit", "Grain-free", "Hypoallergenic"] } }
+          az: { cat: "Lifestyle snack", name: "Rabbit with Blueberries", desc: "Həssas yetkin pişiklər üçün qaragilə ilə dovşan əti qəlyanaltısı; taxılsız, hipoallergen. 75 q.", tags: ["Dovşan", "Taxılsız", "Hipoallergen"] },
+          ru: { cat: "Lifestyle snack", name: "Кролик с черникой", desc: "Лакомство из кролика с черникой для взрослых кошек с чувствительностью; беззерновое, гипоаллергенное. 75 г.", tags: ["Кролик", "Беззерновые", "Гипоаллергенные"] },
+          en: { cat: "Lifestyle snack", name: "Rabbit with Blueberries", desc: "Rabbit treat with blueberries for adult cats with sensitivities; grain free, hypoallergenic. 75 g.", tags: ["Rabbit", "Grain-free", "Hypoallergenic"] } }
       ]
     },
     {
@@ -993,36 +998,36 @@ const PRODUCTS = {
       ]
     },
     {
-      group: { az: "Lifestyle · Qəlyanaltılar", ru: "Lifestyle · Лакомства", en: "Lifestyle · Treats" },
+      group: { az: "Lifestyle snack", ru: "Lifestyle snack", en: "Lifestyle snack" },
       items: [
         { emoji: "🦴", img: "assets/products/dog-snack-ls-lamb-sticks.webp",
-          az: { cat: "Lifestyle · Qəlyanaltılar", name: "Lamb Sticks", desc: "Həssas yetkin itlər üçün taxılsız quzu əti çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Quzu əti", "Taxılsız", "Hipoallergen"] },
-          ru: { cat: "Lifestyle · Лакомства", name: "Палочки из ягнёнка", desc: "Беззерновые палочки из ягнёнка для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Ягнёнок", "Беззерновые", "Гипоаллергенные"] },
-          en: { cat: "Lifestyle · Snacks", name: "Lamb Sticks", desc: "Grain-free lamb sticks for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Lamb", "Grain-free", "Hypoallergenic"] } },
+          az: { cat: "Lifestyle snack", name: "Lamb Sticks", desc: "Həssas yetkin itlər üçün taxılsız quzu əti çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Quzu əti", "Taxılsız", "Hipoallergen"] },
+          ru: { cat: "Lifestyle snack", name: "Палочки из ягнёнка", desc: "Беззерновые палочки из ягнёнка для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Ягнёнок", "Беззерновые", "Гипоаллергенные"] },
+          en: { cat: "Lifestyle snack", name: "Lamb Sticks", desc: "Grain-free lamb sticks for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Lamb", "Grain-free", "Hypoallergenic"] } },
         { emoji: "🍭", img: "assets/products/dog-snack-ls-lamb-lollipop.webp",
-          az: { cat: "Lifestyle · Qəlyanaltılar", name: "Lamb Lollipop", desc: "Həssas yetkin itlər üçün taxılsız quzu ətindən lolipoplar; hipoallergen qəlyanaltı. 75 q.", tags: ["Quzu əti", "Taxılsız", "Hipoallergen"] },
-          ru: { cat: "Lifestyle · Лакомства", name: "Леденцы из ягнёнка", desc: "Беззерновые леденцы из ягнёнка для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Ягнёнок", "Беззерновые", "Гипоаллергенные"] },
-          en: { cat: "Lifestyle · Snacks", name: "Lamb Lollipop", desc: "Grain-free lamb lollipops for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Lamb", "Grain-free", "Hypoallergenic"] } },
+          az: { cat: "Lifestyle snack", name: "Lamb Lollipop", desc: "Həssas yetkin itlər üçün taxılsız quzu ətindən lolipoplar; hipoallergen qəlyanaltı. 75 q.", tags: ["Quzu əti", "Taxılsız", "Hipoallergen"] },
+          ru: { cat: "Lifestyle snack", name: "Леденцы из ягнёнка", desc: "Беззерновые леденцы из ягнёнка для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Ягнёнок", "Беззерновые", "Гипоаллергенные"] },
+          en: { cat: "Lifestyle snack", name: "Lamb Lollipop", desc: "Grain-free lamb lollipops for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Lamb", "Grain-free", "Hypoallergenic"] } },
         { emoji: "🦴", img: "assets/products/dog-snack-ls-rabbit-sticks.webp",
-          az: { cat: "Lifestyle · Qəlyanaltılar", name: "Rabbit Sticks", desc: "Həssas yetkin itlər üçün taxılsız dovşan əti çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Dovşan", "Taxılsız", "Hipoallergen"] },
-          ru: { cat: "Lifestyle · Лакомства", name: "Палочки из кролика", desc: "Беззерновые палочки из кролика для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Кролик", "Беззерновые", "Гипоаллергенные"] },
-          en: { cat: "Lifestyle · Snacks", name: "Rabbit Sticks", desc: "Grain-free rabbit sticks for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Rabbit", "Grain-free", "Hypoallergenic"] } },
+          az: { cat: "Lifestyle snack", name: "Rabbit Sticks", desc: "Həssas yetkin itlər üçün taxılsız dovşan əti çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Dovşan", "Taxılsız", "Hipoallergen"] },
+          ru: { cat: "Lifestyle snack", name: "Палочки из кролика", desc: "Беззерновые палочки из кролика для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Кролик", "Беззерновые", "Гипоаллергенные"] },
+          en: { cat: "Lifestyle snack", name: "Rabbit Sticks", desc: "Grain-free rabbit sticks for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Rabbit", "Grain-free", "Hypoallergenic"] } },
         { emoji: "🦴", img: "assets/products/dog-snack-ls-duck-sticks.webp",
-          az: { cat: "Lifestyle · Qəlyanaltılar", name: "Duck Sticks", desc: "Həssas yetkin itlər üçün taxılsız ördək əti çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Ördək", "Taxılsız", "Hipoallergen"] },
-          ru: { cat: "Lifestyle · Лакомства", name: "Палочки из утки", desc: "Беззерновые палочки из утки для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Утка", "Беззерновые", "Гипоаллергенные"] },
-          en: { cat: "Lifestyle · Snacks", name: "Duck Sticks", desc: "Grain-free duck sticks for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Duck", "Grain-free", "Hypoallergenic"] } },
+          az: { cat: "Lifestyle snack", name: "Duck Sticks", desc: "Həssas yetkin itlər üçün taxılsız ördək əti çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Ördək", "Taxılsız", "Hipoallergen"] },
+          ru: { cat: "Lifestyle snack", name: "Палочки из утки", desc: "Беззерновые палочки из утки для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Утка", "Беззерновые", "Гипоаллергенные"] },
+          en: { cat: "Lifestyle snack", name: "Duck Sticks", desc: "Grain-free duck sticks for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Duck", "Grain-free", "Hypoallergenic"] } },
         { emoji: "🌀", img: "assets/products/dog-snack-ls-duck-cod-roll.webp",
-          az: { cat: "Lifestyle · Qəlyanaltılar", name: "Duck & Cod Roll", desc: "Həssas yetkin itlər üçün taxılsız ördək və treskadan rulonlar; hipoallergen qəlyanaltı. 75 q.", tags: ["Ördək", "Treska", "Taxılsız"] },
-          ru: { cat: "Lifestyle · Лакомства", name: "Рулетики из утки и трески", desc: "Беззерновые рулетики из утки и трески для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Утка", "Треска", "Беззерновые"] },
-          en: { cat: "Lifestyle · Snacks", name: "Duck & Cod Roll", desc: "Grain-free duck and cod rolls for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Duck", "Cod", "Grain-free"] } },
+          az: { cat: "Lifestyle snack", name: "Duck & Cod Roll", desc: "Həssas yetkin itlər üçün taxılsız ördək və treskadan rulonlar; hipoallergen qəlyanaltı. 75 q.", tags: ["Ördək", "Treska", "Taxılsız"] },
+          ru: { cat: "Lifestyle snack", name: "Рулетики из утки и трески", desc: "Беззерновые рулетики из утки и трески для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Утка", "Треска", "Беззерновые"] },
+          en: { cat: "Lifestyle snack", name: "Duck & Cod Roll", desc: "Grain-free duck and cod rolls for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Duck", "Cod", "Grain-free"] } },
         { emoji: "🦴", img: "assets/products/dog-snack-ls-rawhide-beef.webp",
-          az: { cat: "Lifestyle · Qəlyanaltılar", name: "Rawhide Stick with Beef", desc: "Həssas yetkin itlər üçün taxılsız mal əti ilə xam dəri çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Mal əti", "Taxılsız", "Uzunmüddətli"] },
-          ru: { cat: "Lifestyle · Лакомства", name: "Палочки из сыромятной кожи с говядиной", desc: "Беззерновые палочки из сыромятной кожи с говядиной для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Говядина", "Беззерновые", "Долгоиграющее"] },
-          en: { cat: "Lifestyle · Snacks", name: "Rawhide Stick with Beef", desc: "Grain-free rawhide sticks with beef for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Beef", "Grain-free", "Long lasting"] } },
+          az: { cat: "Lifestyle snack", name: "Rawhide Stick with Beef", desc: "Həssas yetkin itlər üçün taxılsız mal əti ilə xam dəri çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Mal əti", "Taxılsız", "Uzunmüddətli"] },
+          ru: { cat: "Lifestyle snack", name: "Палочки из сыромятной кожи с говядиной", desc: "Беззерновые палочки из сыромятной кожи с говядиной для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Говядина", "Беззерновые", "Долгоиграющее"] },
+          en: { cat: "Lifestyle snack", name: "Rawhide Stick with Beef", desc: "Grain-free rawhide sticks with beef for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Beef", "Grain-free", "Long lasting"] } },
         { emoji: "🦴", img: "assets/products/dog-snack-ls-rawhide-duck-cod.webp",
-          az: { cat: "Lifestyle · Qəlyanaltılar", name: "Rawhide Stick with Duck & Cod", desc: "Həssas yetkin itlər üçün taxılsız ördək və treska ilə xam dəri çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Ördək", "Treska", "Uzunmüddətli"] },
-          ru: { cat: "Lifestyle · Лакомства", name: "Палочки из сыромятной кожи с уткой и треской", desc: "Беззерновые палочки из сыромятной кожи с уткой и треской для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Утка", "Треска", "Долгоиграющее"] },
-          en: { cat: "Lifestyle · Snacks", name: "Rawhide Stick with Duck & Cod", desc: "Grain-free rawhide sticks with duck and cod for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Duck", "Cod", "Long lasting"] } }
+          az: { cat: "Lifestyle snack", name: "Rawhide Stick with Duck & Cod", desc: "Həssas yetkin itlər üçün taxılsız ördək və treska ilə xam dəri çubuqları; hipoallergen qəlyanaltı. 75 q.", tags: ["Ördək", "Treska", "Uzunmüddətli"] },
+          ru: { cat: "Lifestyle snack", name: "Палочки из сыромятной кожи с уткой и треской", desc: "Беззерновые палочки из сыромятной кожи с уткой и треской для взрослых собак с чувствительностью; гипоаллергенное лакомство. 75 г.", tags: ["Утка", "Треска", "Долгоиграющее"] },
+          en: { cat: "Lifestyle snack", name: "Rawhide Stick with Duck & Cod", desc: "Grain-free rawhide sticks with duck and cod for adult dogs with sensitivities; a hypoallergenic treat. 75 g.", tags: ["Duck", "Cod", "Long lasting"] } }
       ]
     },
     {

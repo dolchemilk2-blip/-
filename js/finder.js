@@ -84,7 +84,7 @@
       'why.wean': 'Ana südündən quru qidaya keçid üçün.',
       'why.indoorBase': 'Ev pişikləri üçün yüngül gündəlik formula.',
       'why.vitamins': 'Gündəlik vitamin və minerallar.',
-      'why.lifestyle': 'Lifestyle: taxılsız, hipoallergen qəlyanaltı.',
+      'why.lifestyle': 'Lifestyle snack: taxılsız, hipoallergen qəlyanaltı.',
       'why.eyeear': 'Gündəlik gigiyena: göz ətrafını və qulaqları yumşaq təmizləyir; müalicə vasitəsi deyil.',
       'why.cream': 'Kremli qəlyanaltı birbaşa paketdən verilir; 88 % nəmlik gündəlik maye qəbuluna töhfə verir.',
       'why.boostUrinary': 'BOOST: mərcanı, D-mannoza və DL-metionin — sidik yollarının normal işinə dəstək.',
@@ -177,7 +177,7 @@
       'why.wean': 'Для перехода с материнского молока на сухой корм.',
       'why.indoorBase': 'Лёгкая формула на каждый день для домашних кошек.',
       'why.vitamins': 'Витамины и минералы на каждый день.',
-      'why.lifestyle': 'Lifestyle: беззерновое гипоаллергенное лакомство.',
+      'why.lifestyle': 'Lifestyle snack: беззерновое гипоаллергенное лакомство.',
       'why.eyeear': 'Ежедневная гигиена: мягко очищает область вокруг глаз и уши; это не лечебное средство.',
       'why.cream': 'Кремовое лакомство дают прямо из пакетика; 88 % влаги помогают дневному питьевому режиму.',
       'why.boostUrinary': 'BOOST: клюква, D-манноза и DL-метионин — поддержка нормальной работы мочевыводящих путей.',
@@ -270,7 +270,7 @@
       'why.wean': 'For the move from mother’s milk to dry food.',
       'why.indoorBase': 'Light everyday formula for indoor cats.',
       'why.vitamins': 'Everyday vitamins and minerals.',
-      'why.lifestyle': 'Lifestyle: grain-free, hypoallergenic treat.',
+      'why.lifestyle': 'Lifestyle snack: grain-free, hypoallergenic treat.',
       'why.eyeear': 'Daily hygiene: gently cleans around the eyes and the ears; not a treatment.',
       'why.cream': 'A creamy treat fed straight from the sachet; 88 % moisture adds to daily fluid intake.',
       'why.boostUrinary': 'BOOST: cranberry, D-mannose and DL-methionine to support normal urinary tract function.',
@@ -588,7 +588,7 @@
     if (extraLoading) return extraLoading;
     extraLoading = new Promise(res => {
       const s = document.createElement('script');
-      s.src = 'js/catalog.js?v=19';
+      s.src = 'js/catalog.js?v=20';
       s.onload = s.onerror = () => { INDEX = null; res(); };
       document.head.appendChild(s);
       setTimeout(res, 4000);

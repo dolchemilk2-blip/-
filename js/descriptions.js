@@ -2841,7 +2841,7 @@ const FULL_DESC = {
 FULL_DESC["cats||Oils||Salmon Oil"] = FULL_DESC["dogs||Oils||Salmon Oil"];
 
 // ===== Новые лакомства (Lifestyle, Superior Care Long Lasting Snacks и др.): официальные страницы naturesprotection.com =====
-FULL_DESC["dogs||Lifestyle · Snacks||Lamb Sticks"] = {
+FULL_DESC["dogs||Lifestyle snack||Lamb Sticks"] = {
  "az": {
   "full": [
    "Quzu əti çubuqları – itinizə dadlı, təbii və qidalı ləzzət vermək üçün yaradılmış yüksək keyfiyyətli qəlyanaltılardır. Diqqətlə seçilmiş tərkiblərdən hazırlanır və hətta ən seçici heyvanların da sevəcəyi yumşaq, xoş dadı ilə seçilir. Bütün cins və ölçülü itlər üçün – kiçikdən iriyə qədər – uyğundur: təlim zamanı mükafat, arabir qəlyanaltı və ya qayğı əlaməti kimi əla seçimdir.",
@@ -2870,7 +2870,7 @@ FULL_DESC["dogs||Lifestyle · Snacks||Lamb Sticks"] = {
   "comp": "Lamb 44.8%, chicken 30%, starch 12%, glycerin 6%, vegetable protein 3%, sorbitol 4%, salt 0.2%."
  }
 };
-FULL_DESC["dogs||Lifestyle · Snacks||Lamb Lollipop"] = {
+FULL_DESC["dogs||Lifestyle snack||Lamb Lollipop"] = {
  "az": {
   "full": [
    "Nature’s Protection Lifestyle quzu əti qəlyanaltıları gözəl dadı funksionallıqla birləşdirir. Onlar itinizin dad üstünlüklərini təmin etməklə yanaşı, diş və ağız boşluğu qulluğunu da dəstəkləmək üçün hazırlanıb. Asan həzm olunan quzu ətindən – etibarlı, yüksək keyfiyyətli protein mənbəyindən – hazırlanır və dişləri təbii yolla təmizləməyə və ağız gigiyenasını qorumağa kömək edən 25 % mal dərisi ilə zənginləşdirilib.",
@@ -2895,7 +2895,7 @@ FULL_DESC["dogs||Lifestyle · Snacks||Lamb Lollipop"] = {
   "comp": "Lamb 65%, beef hide 25%, potato starch 7%, glycerin 3%."
  }
 };
-FULL_DESC["dogs||Lifestyle · Snacks||Rawhide Stick with Beef"] = {
+FULL_DESC["dogs||Lifestyle snack||Rawhide Stick with Beef"] = {
  "az": {
   "full": [
    "Mal əti ilə mal dərisi çubuqları – sağlam həyat tərzini, balanslı qidalanmanı və düzgün diş qulluğunu dəyərləndirən itlər üçün yaradılmış yüksək keyfiyyətli, təbii qəlyanaltılardır. Bu dadlı çubuqlar heyvanınıza təkcə sevinc vermir, həm də təbii çeynəmə instinktini təmin edən uzunmüddətli çeynəmə zövqü bəxş edir. Diqqətlə seçilmiş tərkiblərdən hazırlanır, qida maddələri ilə zəngindir və asan həzm olunur.",
@@ -2928,7 +2928,7 @@ FULL_DESC["dogs||Lifestyle · Snacks||Rawhide Stick with Beef"] = {
   "comp": "Beef 45.6%, cattle hide sticks 15%, poultry meat 10%, cod 10%, glycerin 8%, starch 6%, vegetable proteins 3%, sorbitol 2%, salt 0.5%."
  }
 };
-FULL_DESC["dogs||Lifestyle · Snacks||Rawhide Stick with Duck & Cod"] = {
+FULL_DESC["dogs||Lifestyle snack||Rawhide Stick with Duck & Cod"] = {
  "az": {
   "full": [
    "Ördək və treska ilə mal dərisi çubuqları – itinizin sağlamlığı və təbii ehtiyacları nəzərə alınmaqla hazırlanmış yüksək keyfiyyətli, təbii qəlyanaltılardır. Bu dadlı qəlyanaltı təkcə uzunmüddətli zövq vermir, həm də ağız gigiyenasını qorumağa kömək edir – çeynəmə ərpin yığılmasını azaldır, dişləri təmizləyir və diş ətini masaj edir.",
@@ -2962,7 +2962,7 @@ FULL_DESC["dogs||Lifestyle · Snacks||Rawhide Stick with Duck & Cod"] = {
   "comp": "Duck 51.5%, cattle hide sticks 25%, cod 8%, glycerin 6%, starch 5%, sorbitol 2%, vegetable proteins 2%, salt 0.5%."
  }
 };
-FULL_DESC["dogs||Lifestyle · Snacks||Duck & Cod Roll"] = {
+FULL_DESC["dogs||Lifestyle snack||Duck & Cod Roll"] = {
  "az": {
   "full": [
    "Ördək və treska rulonları – məsuliyyətli qidalanma və xoş ləzzət üçün yaradılmış təbii, yüksək keyfiyyətli qəlyanaltılardır. Onlar qida faydası və hipoallergen xüsusiyyətləri ilə tanınan iki dəyərli heyvani proteini – ördək və treskanı birləşdirir. Treska Omega-3 yağ turşuları, A və D vitaminləri ilə zəngin az yağlı ağ balıqdır: sağlam dəri, parlaq tük və güclü sümüklər üçün.",
@@ -2992,7 +2992,7 @@ FULL_DESC["dogs||Lifestyle · Snacks||Duck & Cod Roll"] = {
   "comp": "Duck 71.8%, cod 20%, sorbitol 2%, glycerin 2%, vegetable protein 2%, starch 2%, salt 0.2%."
  }
 };
-FULL_DESC["dogs||Lifestyle · Snacks||Rabbit Sticks"] = {
+FULL_DESC["dogs||Lifestyle snack||Rabbit Sticks"] = {
  "az": {
   "full": [
    "Dovşan əti çubuqları – heyvanınıza dadlı və faydalı ləzzət vermək üçün hazırlanmış yüksək keyfiyyətli, təbii qəlyanaltılardır. Diqqətlə seçilmiş tərkiblərdən hazırlanır, əla dad, asan həzm və yüksək qida dəyəri təqdim edir – həssas və ya allergiyaya meyilli itlər üçün də uyğundur. Əsas protein mənbəyi olan az yağlı dovşan əti hipoallergen xüsusiyyətləri ilə tanınır və həzm sisteminə qarşı yumşaqdır.",
@@ -3025,7 +3025,7 @@ FULL_DESC["dogs||Lifestyle · Snacks||Rabbit Sticks"] = {
   "comp": "Rabbit 46.5%, chicken 30%, starch 13%, glycerin 6%, vegetable proteins 5%, sorbitol 4%, salt 0.5%."
  }
 };
-FULL_DESC["dogs||Lifestyle · Snacks||Duck Sticks"] = {
+FULL_DESC["dogs||Lifestyle snack||Duck Sticks"] = {
  "az": {
   "full": [
    "Ördək əti çubuqları – itinizə dadlı, qidalı və balanslı mükafat vermək üçün hazırlanmış premium keyfiyyətli qəlyanaltılardır. Əsas tərkib – yüksək keyfiyyətli ördək əti – az yağlı, asan həzm olunan və proteinlə zəngin mənbədir: əzələ tonusunu, enerji balansını və ümumi rifahı qorumaq üçün vacib qida maddələri verir.",
@@ -3056,7 +3056,7 @@ FULL_DESC["dogs||Lifestyle · Snacks||Duck Sticks"] = {
   "comp": "Duck 80.8%, starch 8%, glycerin 6%, vegetable protein 3%, sorbitol 2%, salt 0.2%."
  }
 };
-FULL_DESC["cats||Lifestyle · Snacks||Soft Duck Strips"] = {
+FULL_DESC["cats||Lifestyle snack||Soft Duck Strips"] = {
  "az": {
   "full": [
    "Yumşaq ördək zolaqları – heyvanınızın sağlamlığı və gündəlik qidalanması nəzərə alınmaqla hazırlanmış yüksək keyfiyyətli təbii qəlyanaltılardır. Əsas tərkib – az yağlı ördək əti – yağı az olan əla protein mənbəyidir, buna görə bu qəlyanaltılar çəki nəzarəti üçün idealdır.",
@@ -3085,7 +3085,7 @@ FULL_DESC["cats||Lifestyle · Snacks||Soft Duck Strips"] = {
   "comp": "Duck 91.8%, glycerin 5%, starch 2%, vegetable proteins 1%, salt 0.2%."
  }
 };
-FULL_DESC["cats||Lifestyle · Snacks||Rabbit with Blueberries"] = {
+FULL_DESC["cats||Lifestyle snack||Rabbit with Blueberries"] = {
  "az": {
   "full": [
    "Nature’s Protection Lifestyle «Qaragilə ilə dovşan əti» – həm dad, həm də sağlamlıq faydası vermək üçün hazırlanmış müstəsna təbii qəlyanaltılardır. Dovşan əti (85 %) həssas həzmli və çəki nəzarətinə ehtiyacı olan pişiklər üçün uyğun, az yağlı, asan həzm olunan protein mənbəyidir.",

@@ -1,6 +1,7 @@
 // ===== Калькулятор кормления: вес питомца → суточная доза сухого корма → на сколько дней хватит упаковки =====
-// Виджет ставится в любой [data-feed-calc] (главная) и сам добавляется в окно товара для сухих кормов (каталог).
-// Нормы — ориентировочные (взрослые животные, средняя активность); точная таблица — на упаковке.
+// Виджет ставится в любой [data-feed-calc] (главная) и сам добавляется в окно товара корма (каталог): сухого и влажного,
+// для взрослых — по весу питомца, для щенков и котят — по возрасту и ожидаемому весу взрослого (таблицы — js/np-official.js).
+// Нормы — ориентировочные; точная таблица — на упаковке.
 (function () {
   'use strict';
   // [вес от, вес до, г/день от, г/день до]
@@ -15,15 +16,30 @@
   const PACKS = { dogs: [1.5, 2, 7.5, 10, 12, 15], cats: [2, 7, 15] };
   const I18N = {
     ru: { title: 'Сколько корма нужно?', tipTitle: 'Подбор корма по весу', tipText: 'Узнайте суточную норму для вашего питомца и на сколько дней хватит упаковки.', tipBtn: 'Рассчитать', close: 'Закрыть', weight: 'Вес питомца', kg: 'кг', g: 'г', dose: 'суточная доза', doseHint: 'Расчётная рекомендуемая доза',
-      format: 'Выберите формат', dogs: 'Собака', cats: 'Кошка', days: n => n + ' ' + plural(n, 'день', 'дня', 'дней'),
+      format: 'Выберите формат', dogs: 'Собака', cats: 'Кошка', days: (n, s) => (s || n) + ' ' + (Number.isInteger(n) ? plural(n, 'день', 'дня', 'дней') : 'дня'),
+      perDay: s => s + ' шт. в день', ageDogs: 'Возраст щенка', ageCats: 'Возраст котёнка', months: n => n + ' мес.',
+      weightJ: 'Вес во взрослом возрасте (ожидаемый)', tableWJ: 'Вес взрослого (кг)',
+      noteJdogs: 'Для щенка — ориентировочно, по возрасту и ожидаемому весу взрослой собаки. Точная норма — в таблице на упаковке.',
+      noteJcats: 'Для котёнка — ориентировочно, по возрасту и ожидаемому весу взрослой кошки. Точная норма — в таблице на упаковке.',
+      noteWet: 'Если кормить только этим влажным кормом; вместе с сухим — меньше. Ориентировочно, точная норма — в таблице на упаковке.',
       note: 'Ориентировочно для взрослого питомца со средней активностью. Точная норма — в таблице на упаковке.',
       tableW: 'Вес (кг)', tableG: 'Дневная норма (г / день)', table: 'Таблица кормления', pack: 'Упаковка' },
     az: { title: 'Nə qədər yem lazımdır?', tipTitle: 'Çəkiyə görə yem seçimi', tipText: 'Heyvanınız üçün gündəlik normanı və qablaşdırmanın neçə günə çatacağını öyrənin.', tipBtn: 'Hesabla', close: 'Bağla', weight: 'Heyvanın çəkisi', kg: 'kq', g: 'q', dose: 'gündəlik doza', doseHint: 'Hesablanmış tövsiyə olunan doza',
-      format: 'Qablaşdırmanı seçin', dogs: 'İt', cats: 'Pişik', days: n => n + ' gün',
+      format: 'Qablaşdırmanı seçin', dogs: 'İt', cats: 'Pişik', days: (n, s) => (s || n) + ' gün',
+      perDay: s => 'gündə ' + s + ' ədəd', ageDogs: 'Balanın yaşı', ageCats: 'Balanın yaşı', months: n => n + ' ay',
+      weightJ: 'Böyüyəndə gözlənilən çəkisi', tableWJ: 'Yetkin çəkisi (kq)',
+      noteJdogs: 'Bala üçün təxminidir: yaşına və böyüyəndə gözlənilən çəkisinə görə. Dəqiq norma qablaşdırmadakı cədvəldədir.',
+      noteJcats: 'Bala üçün təxminidir: yaşına və böyüyəndə gözlənilən çəkisinə görə. Dəqiq norma qablaşdırmadakı cədvəldədir.',
+      noteWet: 'Yalnız bu yaş qida ilə yemləyəndə; quru qida ilə birgə verəndə norma azalır. Təxminidir — dəqiq norma qablaşdırmadakı cədvəldədir.',
       note: 'Orta aktivlikli yetkin heyvan üçün təxminidir. Dəqiq norma qablaşdırmadakı cədvəldədir.',
       tableW: 'Çəki (kq)', tableG: 'Gündəlik norma (q / gün)', table: 'Yemləmə cədvəli', pack: 'Qablaşdırma' },
     en: { title: 'How much food is needed?', tipTitle: 'Food by pet weight', tipText: 'Find the daily portion for your pet and how many days a bag will last.', tipBtn: 'Calculate', close: 'Close', weight: 'Pet weight', kg: 'kg', g: 'g', dose: 'daily portion', doseHint: 'Estimated recommended portion',
-      format: 'Choose a bag size', dogs: 'Dog', cats: 'Cat', days: n => n + ' ' + (n === 1 ? 'day' : 'days'),
+      format: 'Choose a bag size', dogs: 'Dog', cats: 'Cat', days: (n, s) => (s || n) + ' ' + (n === 1 ? 'day' : 'days'),
+      perDay: s => s + ' per day', ageDogs: "Puppy's age", ageCats: "Kitten's age", months: n => n + ' mo',
+      weightJ: 'Expected adult weight', tableWJ: 'Adult weight (kg)',
+      noteJdogs: 'For a puppy — approximate, by age and expected adult weight. The exact amount is in the table on the bag.',
+      noteJcats: 'For a kitten — approximate, by age and expected adult weight. The exact amount is in the table on the bag.',
+      noteWet: 'When fed only this wet food; less if mixed with dry food. Approximate — the exact amount is in the table on the package.',
       note: 'Approximate, for an adult pet with average activity. The exact amount is in the table on the bag.',
       tableW: 'Weight (kg)', tableG: 'Daily amount (g / day)', table: 'Feeding table', pack: 'Bag' }
   };
@@ -33,12 +49,43 @@
   const fmtKg = (v, l) => (l === 'en' ? v.toFixed(1) : v.toFixed(1).replace('.', ','));
   const packLabel = (p, t) => p < 1 ? Math.round(p * 1000) + ' ' + t.g : String(p).replace('.', lang() === 'en' ? '.' : ',') + ' ' + t.kg;
 
+  // Таблица «сплошная» (конец строки = начало следующей): доза идёт по строке от «г от» к «г до».
+  // Иначе «г от–до» — разброс нормы для веса (интервалы перекрываются или строка — одна точка веса «4–4 кг»,
+  // раньше это давало NaN): берём середину разброса в середине интервала веса и ведём линию между такими точками.
   function dose(sp, w, table) {
     const rows = table || TABLE[sp], last = rows[rows.length - 1];
-    if (w > last[1]) return Math.round(last[3] * Math.pow(w / last[1], 0.75));
-    const r = rows.find(x => w <= x[1]) || rows[rows.length - 1];
-    const k = Math.max(0, Math.min(1, (w - r[0]) / (r[1] - r[0])));
-    return Math.round(r[2] + (r[3] - r[2]) * k);
+    const solid = rows.every((r, i) => r[1] > r[0] && (i === rows.length - 1 || (r[1] === rows[i + 1][0] && r[3] === rows[i + 1][2])));
+    if (solid) {
+      if (w > last[1]) return Math.round(last[3] * Math.pow(w / last[1], 0.75));
+      const r = rows.find(x => w <= x[1]) || last;
+      const k = Math.max(0, Math.min(1, (w - r[0]) / (r[1] - r[0])));
+      return Math.round(r[2] + (r[3] - r[2]) * k);
+    }
+    const pts = rows.map(r => [(r[0] + r[1]) / 2, (r[2] + r[3]) / 2]), a = pts[0], z = pts[pts.length - 1];
+    if (w <= a[0]) return Math.round(a[1] * Math.pow(w / a[0], 0.75));
+    if (w >= z[0]) return Math.round(z[1] * Math.pow(w / z[0], 0.75));
+    const i = pts.findIndex(p => w <= p[0]), p = pts[i - 1], q = pts[i];
+    return Math.round(p[1] + (q[1] - p[1]) * (w - p[0]) / (q[0] - p[0]));
+  }
+  // щенки и котята: { месяц: таблица } — между месяцами таблицы доза идёт плавно
+  const monthsOf = jr => Object.keys(jr).map(Number).filter(n => n > 0).sort((a, b) => a - b);
+  function doseJ(sp, jr, m, w) {
+    const ms = monthsOf(jr);
+    if (m <= ms[0]) return dose(sp, w, jr[ms[0]]);
+    if (m >= ms[ms.length - 1]) return dose(sp, w, jr[ms[ms.length - 1]]);
+    const hi = ms.find(x => x >= m), lo = ms[ms.indexOf(hi) - 1];
+    if (hi === m) return dose(sp, w, jr[hi]);
+    const a = dose(sp, w, jr[lo]), b = dose(sp, w, jr[hi]);
+    return Math.round(a + (b - a) * (m - lo) / (hi - lo));
+  }
+  // хватит упаковки: на дни, а если доза больше упаковки (банка, пауч) — сколько штук в день
+  function lasts(t, packKg, d) {
+    const g = packKg * 1000, num = v => String(v).replace('.', lang() === 'en' ? '.' : ',');
+    if (!(d > 0)) return '';
+    if (d > g) return t.perDay(num(Math.max(0.5, Math.round(d / g * 2) / 2)));
+    const days = g / d;
+    if (days < 3) { const n = Math.max(1, Math.floor(days * 2) / 2); return t.days(n, num(n)); }
+    return t.days(Math.floor(days));
   }
 
   const BOWL = '<svg viewBox="0 0 64 48" aria-hidden="true"><path d="M8 26h48l-4 16a4 4 0 0 1-4 3H16a4 4 0 0 1-4-3z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M14 26c0-7 8-12 18-12s18 5 18 12" fill="none" stroke="currentColor" stroke-width="2.4"/><g fill="currentColor"><circle cx="32" cy="34" r="3.2"/><circle cx="26.5" cy="29.5" r="1.7"/><circle cx="30" cy="27.5" r="1.7"/><circle cx="34" cy="27.5" r="1.7"/><circle cx="37.5" cy="29.5" r="1.7"/></g></svg>';
@@ -50,8 +97,16 @@
     o = o || {};
     const id = 'fc' + (++uid);
     // o.table — официальная таблица товара [[кг от, кг до, г от, г до], …] (js/np-official.js): с ней шкала веса и нормы — как на упаковке
-    const st = { sp: o.species || 'dogs', fixed: !!o.species, packs: o.packs, table: o.table || null, w: 0, pack: 0, showTable: false };
+    // o.junior — таблица щенков / котят по месяцам { месяц: таблица }: вес на шкале — ожидаемый вес взрослого
+    // o.wet — влажный корм: банка / пауч (норма — «если кормить только им», упаковок может быть несколько в день)
+    const st = { sp: o.species || 'dogs', fixed: !!o.species, packs: o.packs, table: o.table || null, junior: o.junior || null, wet: !!o.wet, w: 0, m: 0, pack: 0, showTable: false };
+    const months = st.junior ? monthsOf(st.junior) : [];
+    const jrTable = () => st.junior[months.slice().reverse().find(x => x <= st.m) || months[0]];
     const rangeOf = sp => {
+      if (st.junior) {
+        const t = st.junior[months[0]], lo = t[0][0], hi = Math.max(lo + 1, Math.min(MAX_KG, t[t.length - 1][1]));
+        return { min: lo, max: hi, step: 0.1, def: Math.min(hi, Math.max(lo, RANGE[sp].def)) };
+      }
       const lo = Math.min(st.table ? st.table[0][0] : RANGE[sp].min, MAX_KG - 1);
       return { min: lo, max: MAX_KG, step: 0.1, def: Math.min(MAX_KG, Math.max(lo, RANGE[sp].def)) };
     };
@@ -61,6 +116,11 @@
         <div class="fcalc__sp" role="radiogroup"></div>
       </div>
       <div class="fcalc__grid">
+        <div class="fcalc__weight fcalc__age"${st.junior ? '' : ' hidden'}>
+          <label class="fcalc__lbl" for="${id}-a"></label>
+          <input class="fcalc__range" type="range" id="${id}-a">
+          <output class="fcalc__wval" for="${id}-a"><b data-av></b></output>
+        </div>
         <div class="fcalc__weight">
           <label class="fcalc__lbl" for="${id}-w"></label>
           <input class="fcalc__range" type="range" id="${id}-w">
@@ -83,7 +143,12 @@
       <p class="fcalc__note" data-t="note"></p>
       <details class="fcalc__more"><summary data-t="table"></summary><table class="fcalc__table"><thead><tr><th data-t="tableW"></th><th data-t="tableG"></th></tr></thead><tbody></tbody></table></details>`;
     const $ = s => host.querySelector(s);
-    const range = $('.fcalc__range');
+    const range = $('#' + id + '-w'), ageRange = $('#' + id + '-a');
+    if (st.junior) {
+      ageRange.min = months[0]; ageRange.max = months[months.length - 1]; ageRange.step = 1;
+      st.m = Math.min(months[months.length - 1], Math.max(months[0], 4));
+      ageRange.value = st.m;
+    }
 
     function setSpecies(sp, keepW) {
       st.sp = sp;
@@ -100,29 +165,46 @@
     function labels() {
       const t = T(), l = lang();
       host.querySelectorAll('[data-t]').forEach(el => { el.textContent = t[el.getAttribute('data-t')]; });
-      $('.fcalc__lbl').textContent = t.weight;
+      $('label[for="' + id + '-w"]').textContent = st.junior ? t.weightJ : t.weight;
+      if (st.junior) {
+        $('label[for="' + id + '-a"]').textContent = st.sp === 'cats' ? t.ageCats : t.ageDogs;
+        $('.fcalc__note').textContent = st.sp === 'cats' ? t.noteJcats : t.noteJdogs;
+        $('.fcalc__table th[data-t="tableW"]').textContent = t.tableWJ;
+      } else if (st.wet) $('.fcalc__note').textContent = t.noteWet;
       $('[data-u]').textContent = t.kg; $('[data-gu]').textContent = t.g;
       const sp = $('.fcalc__sp');
       sp.hidden = st.fixed;
       sp.innerHTML = ['dogs', 'cats'].map(s => `<button type="button" role="radio" aria-checked="${s === st.sp}" data-sp="${s}">${t[s]}</button>`).join('');
       const packs = st.packs && st.packs.length ? st.packs : PACKS[st.sp];
       $('.fcalc__packs').innerHTML = packs.map(p => `<button type="button" role="radio" aria-checked="${p === st.pack}" data-pack="${p}" aria-label="${t.pack} ${packLabel(p, t)}">${BAG}<span>${packLabel(p, t)}</span></button>`).join('');
-      $('.fcalc__table tbody').innerHTML = (st.table || TABLE[st.sp]).map(r => `<tr><td>${r[0]}–${r[1]}</td><td>${r[2]}–${r[3]}</td></tr>`).join('');
+      tableRows();
       range.setAttribute('aria-valuetext', fmtKg(st.w, l) + ' ' + t.kg);
+    }
+    // таблица под «Yemləmə cədvəli»: у малышей — для выбранного месяца
+    function tableRows() {
+      const t = T(), rows = st.junior ? jrTable() : (st.table || TABLE[st.sp]);
+      $('.fcalc__table tbody').innerHTML = rows.map(r => `<tr><td>${r[0] === r[1] ? r[0] : r[0] + '–' + r[1]}</td><td>${r[2]}–${r[3]}</td></tr>`).join('');
+      if (st.junior) $('.fcalc__more summary').textContent = t.table + ' — ' + t.months(months.slice().reverse().find(x => x <= st.m) || months[0]);
     }
     function setNum(el, text, quiet) {
       if (!quiet && window.NPSpring && NPSpring.num) NPSpring.num(el, text); else { el.textContent = text; el._numText = text; }
     }
     function update(quiet) {
       const t = T(), l = lang(), R = rangeOf(st.sp);
-      const d = dose(st.sp, st.w, st.table);
+      const d = st.junior ? doseJ(st.sp, st.junior, st.m, st.w) : dose(st.sp, st.w, st.table);
       setNum($('[data-v]'), fmtKg(st.w, l), true);
+      if (st.junior) {
+        setNum($('[data-av]'), t.months(st.m), true);
+        ageRange.style.setProperty('--p', ((st.m - months[0]) / Math.max(1, months[months.length - 1] - months[0]) * 100).toFixed(2) + '%');
+        ageRange.setAttribute('aria-valuetext', t.months(st.m));
+      }
       setNum($('[data-dose]'), String(d), quiet);
-      setNum($('[data-days]'), t.days(Math.max(1, Math.floor(st.pack * 1000 / d))), quiet);
+      setNum($('[data-days]'), lasts(t, st.pack, d), quiet);
       range.style.setProperty('--p', ((st.w - R.min) / (R.max - R.min) * 100).toFixed(2) + '%');
       range.setAttribute('aria-valuetext', fmtKg(st.w, l) + ' ' + t.kg);
     }
     range.addEventListener('input', () => { st.w = +range.value; update(false); });
+    ageRange.addEventListener('input', () => { st.m = +ageRange.value; tableRows(); update(false); });
     host.addEventListener('click', e => {
       const s = e.target.closest('[data-sp]'), p = e.target.closest('[data-pack]');
       if (s && s.getAttribute('data-sp') !== st.sp) setSpecies(s.getAttribute('data-sp'));
@@ -146,31 +228,37 @@
   document.addEventListener('np:lang', () => document.querySelectorAll('.fcalc').forEach(h => h._fcLang && h._fcLang()));
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 
-  // ---------- каталог: окно товара сухого корма ----------
-  // Есть официальная таблица кормления товара (js/np-official.js) — калькулятор считает по ней и с официальными
-  // фасовками (и для влажных кормов тоже); нет — по общей ориентировочной таблице, только для сухих кормов.
-  const DRY = { np: ['dry', 'superior-care'], araton: ['dry'] };
+  // ---------- каталог: окно товара корма ----------
+  // Таблица кормления товара (js/np-official.js): своя официальная (feed / feedJunior) или похожего корма (feedLike /
+  // feedJuniorLike) — калькулятор считает по ней и с фасовками товара (сухие и влажные корма). Таблицы нет — по общей
+  // ориентировочной таблице, только для сухих кормов взрослых. Щенки и котята — только по своей таблице (по месяцам).
+  const DRY = { np: ['dry'], araton: ['dry'] };
+  const WET = ['wet', 'pouches'];
   const official = (brand, sp, item) => {
     if (typeof NP_OFFICIAL === 'undefined' || !item.en) return null;
     return (brand === 'np' && NP_OFFICIAL[sp + '||' + (item.en.cat || '') + '||' + (item.en.name || '')])
       || (window.NP && NP.productId && NP_OFFICIAL[NP.productId(item, brand)]) || null;
   };
-  const kgOf = s => { const m = /([\d.,]+)\s*(kg|g)\b/i.exec(s || ''); if (!m) return 0; const v = parseFloat(m[1].replace(',', '.')); return m[2].toLowerCase() === 'g' ? v / 1000 : v; };
+  const kgOf = s => { const m = /([\d.,]+)\s*(kg|g|ml)\b/i.exec(s || ''); if (!m) return 0; const v = parseFloat(m[1].replace(',', '.')); return m[2].toLowerCase() === 'kg' ? v : v / 1000; };
   document.addEventListener('np:modal-open', e => {
     const d = e.detail || {}, item = d.item, brand = d.brand;
-    if (!item || item.baby || !window.NP || !NP.catalog) return;   // нормы — для взрослых: у щенков и котят своя таблица на упаковке
+    if (!item || !window.NP || !NP.catalog) return;
     const g = (NP.catalog()[brand] || []).find(x => (x.items || []).indexOf(item) >= 0);
     if (!g) return;
     const off = official(brand, g.species || 'both', item);
-    const table = off && off.feed && off.feed.length > 1 ? off.feed : null;
-    if (!table && (!DRY[brand] || DRY[brand].indexOf(g.sectionId) < 0)) return;
+    const ok = t => (t && t.length > 1 ? t : null);
+    const junior = item.baby && off ? (off.feedJunior || off.feedJuniorLike || null) : null;
+    if (item.baby && !junior) return;   // щенкам и котятам нормы взрослых не подходят — нужна таблица по возрасту
+    const table = junior ? null : (off && (ok(off.feed) || ok(off.feedLike))) || null;
+    if (!junior && !table && (!DRY[brand] || DRY[brand].indexOf(g.sectionId) < 0)) return;
+    const wet = WET.indexOf(g.sectionId) >= 0;
     const sp = g.species === 'cats' || g.species === 'dogs' ? g.species : null;
     const txt = ['ru', 'en'].map(l => item[l] ? [item[l].cat, item[l].name, item[l].desc].join(' ') : '').join(' ');
     let packs = Array.from(new Set((txt.match(/\d+(?:[.,]\d+)?\s*(?:kg|кг)\b/gi) || []).map(s => parseFloat(s.replace(',', '.')))))
       .filter(v => v >= 0.3 && v <= 25).sort((a, b) => a - b);
-    if (off && off.packs && off.packs.length) { const op = off.packs.map(kgOf).filter(v => v > 0).sort((a, b) => a - b); if (op.length) packs = op; }
-    // Исключаем 400 г после обоих источников: описания товара и официальных фасовок (в кг или г).
-    packs = packs.filter(v => v !== 0.4);
+    if (off && off.packs && off.packs.length) { const op = Array.from(new Set(off.packs.map(kgOf).filter(v => v > 0))).sort((a, b) => a - b); if (op.length) packs = op; }
+    // Сухой корм: 400 г исключаем после обоих источников (описания товара и официальных фасовок); у консервов 400 г — настоящая банка.
+    if (!wet) packs = packs.filter(v => v !== 0.4);
     const info = d.dialog && d.dialog.querySelector('.pmodal__info');
     if (!info) return;
     const box = document.createElement('section');
@@ -180,7 +268,7 @@
     box.append(h, w);
     const tags = info.querySelector('.product__tags');
     info.insertBefore(box, tags || null);
-    mount(w, { species: sp, packs: packs.length ? packs : null, table });
+    mount(w, { species: sp, packs: packs.length ? packs : null, table, junior, wet });
   });
   // ---------- каталог: всплывающая подсказка «подбор корма по весу» + калькулятор в окне ----------
   // Раз за сессию, через ~1.5с после входа в каталог (не поверх открытого товара). «Рассчитать» открывает калькулятор

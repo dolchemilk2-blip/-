@@ -1,6 +1,6 @@
 // ===== Каталог: «собачки возраста» над линейками Superior Care + иконки плиток групп =====
 // Полоска-линия, на ней стоят собаки по мере взросления: Starter → Junior → Adult → All Life Stage, у каждого
-// возраста своя собака. Нажатие показывает в колонках (белая / рыжая / тёмная шерсть) корма этого возраста.
+// возраста своя собака. Нажатие показывает в колонках (белая / рыжая / тёмная шерсть) и под ними корма этого возраста.
 // main.js рисует разметку через NPAge.track(); здесь — иллюстрации, подписи на трёх языках и переключение.
 (function () {
   'use strict';
@@ -60,11 +60,13 @@
     block.setAttribute('data-age', age);
     chosen = age;
     block.querySelectorAll('.age-dog').forEach(b => b.setAttribute('aria-pressed', String(b.getAttribute('data-age') === age)));
+    // main.js: прячет цвета без кормов этого возраста (переключатель на телефоне)
+    document.dispatchEvent(new CustomEvent('np:age', { detail: { block, age } }));
     if (reduce()) return;
     const fig = from && from.querySelector('.age-dog__fig');
     if (fig && fig.animate) fig.animate([{ transform: 'translateY(0) scale(1,1)' }, { transform: 'translateY(2px) scale(1.06,.92)', offset: .18 },
       { transform: 'translateY(-7px) scale(.97,1.04)', offset: .5 }, { transform: 'translateY(0) scale(1,1)' }], { duration: 560, easing: 'cubic-bezier(.3,.7,.3,1)' });
-    const shown = Array.from(block.querySelectorAll('.product[data-age="' + age + '"], .coat-col__empty')).filter(el => el.offsetParent);
+    const shown = Array.from(block.querySelectorAll('.product[data-age="' + age + '"]')).filter(el => el.offsetParent);
     if (window.NPSpring && NPSpring.ok && NPSpring.ok() && NPSpring.stagger) NPSpring.stagger(shown, 45, { opacity: 0, transform: 'translateY(12px) scale(0.98)' }, [0.88, 0.42]);
     else shown.forEach((el, i) => el.animate && el.animate([{ opacity: 0, transform: 'translateY(12px)' }, { opacity: 1, transform: 'none' }], { duration: 320, delay: i * 45, easing: 'cubic-bezier(.2,.8,.2,1)', fill: 'backwards' }));
   }
