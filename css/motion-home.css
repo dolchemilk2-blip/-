@@ -62,10 +62,8 @@
   opacity: clamp(.25, calc(.25 + (var(--mh-p) * (var(--mh-n, 1) + 3) - var(--i, 0)) * .375), 1);
 }
 
-/* ---------- 4. Coat chapter: the bag and the pouch drift at different rates ---------- */
+/* ---------- 4. Coat chapter: products drift at different rates (per-item depth: css/showcase.css) ---------- */
 .mh-js .coat { --mh-a: 0; --mh-b: 1; }   /* timeline on .coat: overflow:hidden makes it the stage's scroll container */
-.mh-js .coat__cat { translate: 0 calc((.5 - var(--mh-p)) * 24px); }
-.mh-js .coat__dog { translate: 0 calc((.5 - var(--mh-p)) * 72px); }
 
 /* ---------- 5. Brand tiles: every product image grows in with its card ---------- */
 .mh-js.home-js main [data-reveal].is-in .tile__item {
@@ -123,7 +121,7 @@
   .hero--home, .coat, .mh-words, .journey { animation: none !important; --mh-p: 1; }
   .hero--home { --mh-p: 0; }
   .mh-line__in, .hero-home__title, .hero--home .hero-bg, .tile__item { animation: none !important; transform: none; }
-  .hero--home .hero-bg, .hero--home .hero-home__inner, .coat__cat, .coat__dog { transform: none !important; translate: none !important; opacity: 1 !important; }
+  .hero--home .hero-bg, .hero--home .hero-home__inner, .coat__item { transform: none !important; translate: none !important; opacity: 1 !important; }
   [data-mh-wipe] { clip-path: none !important; }
   .mh-w { opacity: 1 !important; }
 }

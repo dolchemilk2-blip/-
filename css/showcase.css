@@ -1,0 +1,127 @@
+/* ===== Главная · витрины: «Цвет шерсти» (#coat) и плитки брендов (#brands). Подключается последним на index.html =====
+   #coat: у каждого цвета своя сцена — цветная арка, «солнце», следы лап и 6–7 товаров этого цвета
+   (сухой корм для кошек и собак, пауч, паштет, снек / крем, шампунь Tauro для белой шерсти).
+   Товары стоят по переменным на <img>: --x (слева, % ширины сцены), --w (ширина, %), --b (от низа, % высоты),
+   --z (слой), --r (наклон), --i (порядок появления), --d (глубина для параллакса при прокрутке).
+   Пропорция сцены одна на всех экранах — композиция не разъезжается. */
+
+/* ---------- 1. Фон главы: три оттенка, ярче прежнего ---------- */
+.coat { background-color: #edf3f9; }
+.coat::before { background-color: #fde8d7; }   /* рыжая */
+.coat::after  { background-color: #1d1918; }   /* тёмная */
+
+/* ---------- 2. Сцена ---------- */
+@media (min-width: 861px) {
+  .coat__inner { grid-template-columns: minmax(0, .95fr) minmax(0, 1.1fr); gap: 48px; }
+}
+.coat__stage { position: relative; aspect-ratio: 1 / .92; }
+.coat__floor {
+  position: absolute; left: 3%; right: 3%; bottom: -1%; height: 13%; border-radius: 50%; z-index: 0;
+  background: radial-gradient(closest-side, rgba(52, 40, 28, .20), rgba(52, 40, 28, 0));
+  transition: opacity var(--dur-tint) var(--ease-in-out);
+}
+.coat__pack { z-index: 1; }
+
+.coat__pack[data-coat="white"] { --arch-a: #c2daf1; --arch-b: #f0f7fd; --ring: rgba(110, 150, 195, .4); --sun-a: #ffffff; --sun-b: #cde1f5; --paw: #7fa6cc; --shade: rgba(40, 58, 80, .22); }
+.coat__pack[data-coat="red"]   { --arch-a: #f5a76c; --arch-b: #fcd9bd; --ring: rgba(214, 120, 60, .38); --sun-a: #fff1df; --sun-b: #ffc48e; --paw: #d6773a; --shade: rgba(110, 50, 15, .24); }
+.coat__pack[data-coat="dark"]  { --arch-a: #3c3331; --arch-b: #282221; --ring: rgba(217, 181, 122, .55); --sun-a: #f6dcae; --sun-b: #b98a4a; --paw: #d9b57a; --shade: rgba(0, 0, 0, .55); }
+
+/* арка: полукруг сверху, мягкий градиент, тонкий контур чуть больше */
+.coat__arch {
+  position: absolute; left: 9%; width: 82%; bottom: 7%; height: 90%; z-index: 0;
+  border-radius: 1000px 1000px 36px 36px;
+  background: linear-gradient(180deg, var(--arch-a), var(--arch-b));
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, .45);
+}
+.coat__arch::after {
+  content: ''; position: absolute; inset: -3.5% -3.5% 6%; border-radius: inherit;
+  border: 1.5px solid var(--ring); border-bottom: 0;
+  -webkit-mask: linear-gradient(#000 55%, transparent); mask: linear-gradient(#000 55%, transparent);
+}
+.coat__sun {
+  position: absolute; right: 1%; top: 1%; width: 20%; aspect-ratio: 1; border-radius: 50%; z-index: 0;
+  background: radial-gradient(circle at 34% 30%, var(--sun-a), var(--sun-b) 78%);
+  box-shadow: 0 10px 30px var(--shade);
+}
+.coat__pack[data-coat="dark"] .coat__sun { box-shadow: 0 0 60px rgba(217, 181, 122, .35); }
+.coat__paw {
+  position: absolute; left: var(--px); top: var(--py); width: var(--ps); aspect-ratio: 1; z-index: 0;
+  background-color: var(--paw); opacity: .45; transform: rotate(var(--pr, 0deg));
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='42' rx='15' ry='13'/%3E%3Cellipse cx='13' cy='26' rx='6.5' ry='8.5' transform='rotate(-20 13 26)'/%3E%3Cellipse cx='25' cy='14' rx='6.5' ry='8.5' transform='rotate(-6 25 14)'/%3E%3Cellipse cx='39' cy='14' rx='6.5' ry='8.5' transform='rotate(6 39 14)'/%3E%3Cellipse cx='51' cy='26' rx='6.5' ry='8.5' transform='rotate(20 51 26)'/%3E%3C/svg%3E") center / contain no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cellipse cx='32' cy='42' rx='15' ry='13'/%3E%3Cellipse cx='13' cy='26' rx='6.5' ry='8.5' transform='rotate(-20 13 26)'/%3E%3Cellipse cx='25' cy='14' rx='6.5' ry='8.5' transform='rotate(-6 25 14)'/%3E%3Cellipse cx='39' cy='14' rx='6.5' ry='8.5' transform='rotate(6 39 14)'/%3E%3Cellipse cx='51' cy='26' rx='6.5' ry='8.5' transform='rotate(20 51 26)'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* товары: стоят на «полу», тень по форме; при смене цвета въезжают снизу по очереди */
+.coat__item {
+  position: absolute; left: var(--x); bottom: var(--b); width: var(--w); height: auto; z-index: calc(var(--z, 1) + 1);
+  transform: translateY(22px) rotate(var(--r, 0deg)); transform-origin: 50% 100%;
+  filter: drop-shadow(0 16px 16px var(--shade)) drop-shadow(0 3px 3px rgba(30, 24, 18, .12));
+  transition: transform 520ms var(--ease-out);
+}
+.coat:has(#coatWhite:checked) .coat__pack[data-coat="white"] .coat__item,
+.coat:has(#coatRed:checked) .coat__pack[data-coat="red"] .coat__item,
+.coat:has(#coatDark:checked) .coat__pack[data-coat="dark"] .coat__item,
+.coat[data-coat="white"] .coat__pack[data-coat="white"] .coat__item,
+.coat[data-coat="red"] .coat__pack[data-coat="red"] .coat__item,
+.coat[data-coat="dark"] .coat__pack[data-coat="dark"] .coat__item {
+  transform: rotate(var(--r, 0deg));
+  transition: transform 640ms cubic-bezier(.2, .9, .25, 1.15); transition-delay: calc(60ms + var(--i, 0) * 55ms);
+}
+.coat:has(#coatDark:checked) .coat__floor, .coat[data-coat="dark"] .coat__floor { opacity: .4; }
+.coat.is-kbd .coat__item { transition: none !important; }
+
+/* параллакс: передние товары смещаются при прокрутке сильнее задних (motion-home.js пишет --mh-p) */
+.mh-js .coat__item { translate: 0 calc((.5 - var(--mh-p, .5)) * var(--d, .5) * 64px); }
+
+/* ---------- 3. Что есть в линейке: плашки с картинкой (ведут в раздел каталога) ---------- */
+.coat__kinds { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+.coat-kind {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 14px 4px 4px;
+  border-radius: var(--r-pill); background-color: rgba(255, 255, 255, .78); color: inherit; text-decoration: none;
+  font: 500 14px/1.2 var(--font); white-space: nowrap;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .05), inset 0 0 0 1px rgba(0, 0, 0, .05);
+  transition: background-color 200ms var(--ease-out), transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+}
+.coat-kind__pic {
+  display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%;
+  background: var(--kind-bg, #e4eef8);
+}
+.coat-kind__pic img { width: 26px; height: 26px; object-fit: contain; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .15)); }
+.coat__text[data-coat="red"] { --kind-bg: #fbd6b8; }
+.coat__text[data-coat="dark"] { --kind-bg: #4a403c; }
+.coat-kind:focus-visible { outline: var(--focus-width) solid var(--focus-color); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) {
+  .coat-kind:hover { background-color: #fff; transform: translateY(-2px); box-shadow: 0 6px 14px rgba(0, 0, 0, .08), inset 0 0 0 1px rgba(0, 0, 0, .04); }
+}
+.coat:has(#coatDark:checked) .coat-kind, .coat[data-coat="dark"] .coat-kind {
+  background-color: rgba(255, 255, 255, .08); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12);
+}
+@media (hover: hover) and (pointer: fine) {
+  .coat:has(#coatDark:checked) .coat-kind:hover, .coat[data-coat="dark"] .coat-kind:hover { background-color: rgba(255, 255, 255, .16); }
+}
+.coat__texts { min-height: 0; }
+
+/* ---------- 4. Плитки брендов: больше товаров в сцене (на телефоне пропорции сцены прежние — mobile-home.css) ---------- */
+@media (min-width: 721px) {
+  .tile__scene { aspect-ratio: 1.9 / 1; }
+}
+
+/* ---------- 5. Планшет и телефон ---------- */
+@media (max-width: 860px) {
+  .coat__stage { width: min(100%, 520px); }
+}
+@media (max-width: 720px) {
+  .coat__stage { width: min(100%, 400px); aspect-ratio: 1 / .92; margin: 14px auto 0; }
+  .coat__texts { margin: 14px 0 18px; }
+  .coat__kinds { gap: 6px; margin-top: 12px; }
+  .coat-kind { min-height: 40px; padding: 3px 12px 3px 3px; gap: 6px; font-size: 13.5px; }
+  .coat-kind__pic { width: 34px; height: 34px; }
+  /* узкая плитка: свои места товаров (--mx / --mw, высота от земли --mb); самые мелкие прячутся */
+  .tile__item { bottom: var(--mb, var(--b, 6%)); }
+  .tile__item--more { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coat__item { transform: rotate(var(--r, 0deg)) !important; translate: none !important; transition: none !important; }
+  .coat-kind { transition: none; }
+}

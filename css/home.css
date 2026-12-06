@@ -175,17 +175,9 @@ html:not(.spr) .hero-ctl:active, html:not(.spr) .hero-home__controls .hero-bg__t
 .coat__cta { min-height: 48px; }
 .coat:has(#coatDark:checked) .coat__cta, .coat[data-coat="dark"] .coat__cta { background-color: #fff; color: var(--ink); }
 
-/* Stage: matching NP Superior Care packs crossfade */
+/* Stage: a scene per coat colour crossfades (arch, products, decor — css/showcase.css) */
 .coat__stage { position: relative; aspect-ratio: 1 / .92; }
-.coat__glow {
-  position: absolute; inset: 8% 6%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,246,238,.95), transparent);
-  transition: opacity var(--dur-tint) var(--ease-in-out);
-}
-.coat[data-coat="dark"] .coat__glow, .coat:has(#coatDark:checked) .coat__glow { opacity: .1; }
 .coat__pack { position: absolute; inset: 0; margin: 0; opacity: 0; transform: scale(.97); transition: opacity 300ms var(--ease-out), transform 300ms var(--ease-out); }
-.coat__cat { position: absolute; left: 4%; top: 2%; width: 66%; height: auto; filter: drop-shadow(0 24px 30px rgba(40,30,20,.22)); }
-/* пауч — вырезанное фото (assets/coat/pouch-*.webp, прозрачный фон) без белой подложки; тень по форме, как у пачки */
-.coat__dog { position: absolute; right: 7%; bottom: 6%; width: 25%; height: auto; filter: drop-shadow(0 20px 26px rgba(40,30,20,.24)); }
 
 /* Active coat: CSS :has is the engine; [data-coat] is the JS fallback */
 .coat:not(:has(input:checked)) .coat__text[data-coat="white"],
