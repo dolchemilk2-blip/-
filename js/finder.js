@@ -588,7 +588,7 @@
     if (extraLoading) return extraLoading;
     extraLoading = new Promise(res => {
       const s = document.createElement('script');
-      s.src = 'js/catalog.js?v=20';
+      s.src = 'js/catalog.js?v=21';
       s.onload = s.onerror = () => { INDEX = null; res(); };
       document.head.appendChild(s);
       setTimeout(res, 4000);

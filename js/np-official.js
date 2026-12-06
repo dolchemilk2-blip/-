@@ -22857,3 +22857,574 @@ NP_OFFICIAL["dogs||Superior Care · Hypoallergenic||Hypoallergenic Grain Free �
   "feeding": "Cədvəldə göstərilən miqdar yalnız tövsiyə xarakterlidir və hər ev heyvanının fərdi ehtiyaclarına görə tənzimlənməlidir. Gündəlik norma havanın temperaturundan, həyat tərzindən, temperamentdən və aktivlikdən asılı olaraq dəyişə bilər. Təmiz, təzə su həmişə əlçatan olmalıdır. Yemləmə normaları: cədvələ baxın."
  }
 };
+
+// ===== Новые товары из магазина дистрибьютора =====
+NP_OFFICIAL["cats||Superior Care · Creamy snacks||Digestive Care Cream — Chicken & Salmon"] = {
+ "url": "/product/complementary-wet-pet-food-for-adult-cats-for-digestive-support-with-chicken-and-salmon/",
+ "sku": "KIKNPSC70700",
+ "packs": [
+  "4 × 15 g"
+ ],
+ "feed": [],
+ "ru": {
+  "full": [
+   "NATURE’S PROTECTION SUPERIOR CARE Digestive Adult Cats with Chicken and Salmon — функциональное крем-лакомство, созданное для ежедневной поддержки комфортного пищеварения у кошек с чувствительной пищеварительной системой. Нежная кремовая текстура понравится даже привередливым кошкам: предлагайте лакомство прямо из пакетика, добавляйте в корм или угощайте с ладони.",
+   "Для комфортного пищеварения. Пребиотик инулин может способствовать питанию полезных кишечных бактерий, а волокна целлюлозы помогают поддерживать нормальную работу кишечника и формирование оформленного стула. Натуральный минерал MicroZeoGen активно стимулирует микрофлору кишечника и усвоение питательных веществ.",
+   "Белки животного происхождения. Основные источники белка — курица (27 %) и лосось (20 %). Кошки по природе плотоядны, поэтому животные белки особенно важны: они помогают поддерживать крепкие мышцы, здоровую кожу и шерсть и обеспечивают энергией для ежедневной активности.",
+   "Для здоровой кожи и блестящей шерсти. Лососевое масло — источник жирных кислот омега-3 и омега-6, важных для поддержания защитного барьера кожи, мягкости и блеска шерсти. Биотин (витамин B7) помогает поддерживать здоровье кожи и рост шерсти, а цинк важен для здоровья кожи и нормальной работы иммунной системы.",
+   "Поддержка физического здоровья. Таурин — незаменимая для кошек аминокислота: организм кошки вырабатывает её в недостаточном количестве, поэтому она должна поступать с кормом. Таурин важен для нормальной работы сердца и хорошего зрения.",
+   "Для взрослых кошек в дополнение к полнорационному корму. 4 пакетика по 15 г. В линейке шесть вкусов, все с пребиотиком инулином."
+  ],
+  "composition": "Куриный бульон, курица 27 %, лосось 20 %, тапиоковый крахмал, гидролизованная курица, целлюлоза, лососевое масло, пивные дрожжи, минералы, инулин (источник FOS), сушёные водоросли Schizochytrium sp. 0,16 %, рыбный коллаген 0,1 %.",
+  "additives": "Пищевые добавки/1 кг: витамин A (3a672a) – 1 000 МЕ, витамин E (3a700) – 100 мг, оксид цинка (3b603) – 10 мг, биотин (3a880) – 0,1 мг, таурин (3a370) – 1 000 мг. Технологические добавки: желирующие вещества, клиноптилолит осадочного происхождения (1g568).",
+  "analysis": [
+   {
+    "name": "Сырой протеин",
+    "value": "7,6 %"
+   },
+   {
+    "name": "Сырая клетчатка",
+    "value": "1,0 %"
+   },
+   {
+    "name": "Сырой жир",
+    "value": "1,8 %"
+   },
+   {
+    "name": "Сырая зола",
+    "value": "1,7 %"
+   },
+   {
+    "name": "Влажность",
+    "value": "88 %"
+   },
+   {
+    "name": "Омега-3 жирные кислоты",
+    "value": "0,1 %"
+   },
+   {
+    "name": "Омега-6 жирные кислоты",
+    "value": "0,45 %"
+   }
+  ],
+  "feeding": "Предназначено только для дополнительного кормления: давайте вместе с полнорационным кормом для сбалансированного питания. Количество является рекомендательным и корректируется с учётом индивидуальных потребностей кошки. У кошки всегда должна быть чистая свежая вода. Хранить в прохладном сухом месте, защищённом от прямых солнечных лучей; после вскрытия пакетик использовать сразу."
+ },
+ "en": {
+  "full": [
+   "NATURE’S PROTECTION SUPERIOR CARE Digestive Adult Cats with Chicken and Salmon is a functional creamy treat designed to help support smooth everyday digestion in cats with sensitive digestive systems. The smooth, creamy texture appeals even to picky eaters: serve it straight from the sachet, add it to food in the bowl or offer it from your palm.",
+   "For smooth digestion. The prebiotic inulin may help nourish beneficial gut bacteria, while cellulose fibre helps maintain normal intestinal function and well-formed stools. The natural mineral MicroZeoGen actively stimulates gut microflora and nutrient absorption.",
+   "Animal protein. The main protein sources are chicken (27 %) and salmon (20 %). Cats are naturally carnivorous, so animal protein is particularly important: it helps maintain strong muscles, healthy skin and coat and provides energy for daily activities.",
+   "For healthy skin and a shiny coat. Salmon oil is a source of omega-3 and omega-6 fatty acids, important for maintaining the skin barrier and a soft, shiny coat. Biotin (vitamin B7) helps maintain healthy skin and hair growth, while zinc is important for skin health and normal immune function.",
+   "Physical health. Taurine is an essential amino acid for cats: their bodies cannot produce enough of it, so it must be obtained through food. Taurine is important for normal heart function and good vision.",
+   "For adult cats, alongside complete food. 4 sachets of 15 g. The range includes six flavours, all with the prebiotic inulin."
+  ],
+  "composition": "Chicken broth, chicken 27 %, salmon 20 %, tapioca starch, hydrolysed chicken, cellulose, salmon oil, brewer’s yeast, minerals, inulin (source of FOS), dried algae Schizochytrium sp. 0.16 %, fish collagen 0.1 %.",
+  "additives": "Additives/1 kg: nutritional additives: vitamin A (3a672a) – 1,000 IU, vitamin E (3a700) – 100 mg, zinc oxide (3b603) – 10 mg, biotin (3a880) – 0.1 mg, taurine (3a370) – 1,000 mg. Technological additives: gelling agents, clinoptilolite of sedimentary origin (1g568).",
+  "analysis": [
+   {
+    "name": "Crude protein",
+    "value": "7,6 %"
+   },
+   {
+    "name": "Crude fibre",
+    "value": "1,0 %"
+   },
+   {
+    "name": "Crude fat",
+    "value": "1,8 %"
+   },
+   {
+    "name": "Crude ash",
+    "value": "1,7 %"
+   },
+   {
+    "name": "Moisture",
+    "value": "88 %"
+   },
+   {
+    "name": "Omega-3 fatty acids",
+    "value": "0,1 %"
+   },
+   {
+    "name": "Omega-6 fatty acids",
+    "value": "0,45 %"
+   }
+  ],
+  "feeding": "For supplementary feeding only: feed alongside a complete food to ensure a balanced diet. The amounts are guidelines only and should be adjusted to your cat’s individual needs. Fresh, clean water should always be available. Store in a cool, dry place away from direct sunlight; use the sachet immediately after opening."
+ },
+ "az": {
+  "full": [
+   "NATURE’S PROTECTION SUPERIOR CARE Digestive Adult Cats with Chicken and Salmon — həssas həzm sistemi olan pişiklərdə gündəlik rahat həzmi dəstəkləmək üçün hazırlanmış funksional kremli qəlyanaltıdır. Zərif kremli tekstura hətta seçici pişiklərin də xoşuna gəlir: qəlyanaltını birbaşa paketdən verə, qabdakı yemə əlavə edə və ya ovucunuzdan təklif edə bilərsiniz.",
+   "Rahat həzm üçün. Prebiotik inulin faydalı bağırsaq bakteriyalarının qidalanmasına kömək edə bilər, sellüloza lifi isə bağırsağın normal fəaliyyətini və formalaşmış nəcisi qorumağa yardım edir. Təbii mineral MicroZeoGen bağırsaq mikroflorasını və qida maddələrinin mənimsənilməsini fəal şəkildə stimullaşdırır.",
+   "Heyvan zülalı. Əsas zülal mənbələri toyuq (27 %) və qızılbalıqdır (20 %). Pişiklər təbiətcə ətyeyəndir, buna görə heyvan zülalı xüsusilə vacibdir: güclü əzələləri, sağlam dərini və tükü qorumağa kömək edir və gündəlik aktivlik üçün enerji verir.",
+   "Sağlam dəri və parlaq tük üçün. Qızılbalıq yağı dərinin qoruyucu baryerini, tükün yumşaqlığını və parlaqlığını qorumaq üçün vacib olan Omeqa-3 və Omeqa-6 yağ turşularının mənbəyidir. Biotin (B7 vitamini) dərinin sağlamlığını və tükün böyüməsini dəstəkləyir, sink isə dərinin sağlamlığı və immun sistemin normal fəaliyyəti üçün vacibdir.",
+   "Fiziki sağlamlıq. Taurin pişiklər üçün əvəzolunmaz amin turşusudur: orqanizm onu kifayət qədər istehsal edə bilmir, buna görə o, yemlə qəbul edilməlidir. Taurin ürəyin normal işi və yaxşı görmə üçün vacibdir.",
+   "Tam rasionlu yemə əlavə olaraq yetkin pişiklər üçün. 4 paket, hər biri 15 q. Seriyada altı dad var, hamısı prebiotik inulinlə."
+  ],
+  "composition": "Toyuq bulyonu, toyuq 27 %, qızılbalıq 20 %, tapioka nişastası, hidrolizə olunmuş toyuq, sellüloza, qızılbalıq yağı, pivə mayası, minerallar, inulin (FOS mənbəyi), qurudulmuş Schizochytrium sp. yosunu 0,16 %, balıq kollageni 0,1 %.",
+  "additives": "Əlavələr/1 kq: qidalandırıcı əlavələr: A vitamini (3a672a) – 1 000 BV, E vitamini (3a700) – 100 mq, sink oksidi (3b603) – 10 mq, biotin (3a880) – 0,1 mq, taurin (3a370) – 1 000 mq. Texnoloji əlavələr: jelləşdiricilər, çöküntü mənşəli klinoptilolit (1g568).",
+  "analysis": [
+   {
+    "name": "Xam protein",
+    "value": "7,6 %"
+   },
+   {
+    "name": "Xam lif",
+    "value": "1,0 %"
+   },
+   {
+    "name": "Xam yağ",
+    "value": "1,8 %"
+   },
+   {
+    "name": "Xam kül",
+    "value": "1,7 %"
+   },
+   {
+    "name": "Nəmlik",
+    "value": "88 %"
+   },
+   {
+    "name": "Omeqa-3 yağ turşuları",
+    "value": "0,1 %"
+   },
+   {
+    "name": "Omeqa-6 yağ turşuları",
+    "value": "0,45 %"
+   }
+  ],
+  "feeding": "Yalnız əlavə qidalanma üçün: balanslı rasion üçün tam rasionlu yemlə birlikdə verin. Miqdar tövsiyə xarakterlidir və pişiyin fərdi ehtiyaclarına görə tənzimlənməlidir. Təmiz, təzə su həmişə əlçatan olmalıdır. Birbaşa günəş şüalarından qorunan sərin, quru yerdə saxlayın; açılmış paketi dərhal istifadə edin."
+ }
+};
+NP_OFFICIAL["cats||Superior Care · Creamy snacks||Urinary Cream — Chicken & Cranberries"] = {
+ "url": "https://kika.ee/products/kreemjad-taiendsoot-kana-ja-johvikatega-taiskasvanud-kassidele-kuseteede-talitluse-toetamiseks",
+ "sku": "KIKNPSC70701",
+ "packs": [
+  "4 × 15 g"
+ ],
+ "feed": [],
+ "ru": {
+  "full": [
+   "NATURE’S PROTECTION SUPERIOR CARE Urinary кремовые функциональные лакомства для взрослых кошек с курицей и клюквой 4 × 15 г, предназначены только для дополнительного кормления.",
+   "Основу рецептуры составляют курица (42 %), сушёная клюква (4 %), L-карнитин, таурин и DL-метионин, которые помогают поддерживать здоровую работу мочевыводящих путей, способствуют хорошему самочувствию и дают владельцу возможность ежедневно радовать питомца вкусным и полезным перекусом.",
+   "Кремовая текстура позволяет давать лакомство прямо из пакетика – что особо удобно для поощрения во время дрессировки, укрепления эмоциональной связи, в путешествиях или при визите к ветеринару. Высокое содержание влаги (88 %) способствует оптимальному питьевому режиму, что особенно важно для кошек.",
+   "Клюква (4 %) традиционно связана с поддержкой здоровья мочевыводящих путей, DL-метионин помогает поддерживать pH мочи, а сниженное содержание магния (0,01 %) учитывает потребности мочевыводящей системы кошек.",
+   "Без зерновых, сои, искусственных красителей, ароматизаторов и ГМО – чистый состав для здорового ежедневного рациона. Произведено в Европейском союзе согласно самым высоким стандартам качества с использованием тщательно отобранных сертифицированных ингредиентов.",
+   "Для взрослых кошек всех пород, которым нужна дополнительная функциональная поддержка мочевыводящих путей, — особенно для кошек, которые мало пьют. Давать вместе с полнорационным кормом."
+  ],
+  "composition": "Куриный бульон, курица 42 %, сушёная клюква 4 %, тапиоковый крахмал, гидролизованная рыба, целлюлоза, пивные дрожжи, лососевое масло, минералы, шелуха семян псиллиума 0,2 %, инулин (источник FOS), сушёные водоросли Schizochytrium sp. 0,16 %, рыбный коллаген 0,1 %.",
+  "additives": "Пищевые добавки/1 кг: витамин A (3a672a) – 1 000 МЕ, витамин E (3a700) – 100 мг, оксид цинка (3b603) – 10 мг, биотин (3a880) – 0,1 мг, таурин (3a370) – 1 000 мг, DL-метионин (3c301) – 600 мг, L-карнитин (3a910) – 50 мг. Технологические добавки: желирующие вещества, клиноптилолит осадочного происхождения (1g568).",
+  "analysis": [
+   {
+    "name": "Сырой протеин",
+    "value": "7,3 %"
+   },
+   {
+    "name": "Сырая клетчатка",
+    "value": "1 %"
+   },
+   {
+    "name": "Сырой жир",
+    "value": "1,3 %"
+   },
+   {
+    "name": "Сырая зола",
+    "value": "1,7 %"
+   },
+   {
+    "name": "Влажность",
+    "value": "88 %"
+   },
+   {
+    "name": "Магний",
+    "value": "0,01 %"
+   },
+   {
+    "name": "Омега-3 жирные кислоты",
+    "value": "0,1 %"
+   },
+   {
+    "name": "Омега-6 жирные кислоты",
+    "value": "0,45 %"
+   }
+  ],
+  "feeding": "Предназначено только для дополнительного кормления. Рекомендуется давать вместе с полнорационным кормом для сбалансированного питания. Рекомендуемое количество в зависимости от веса кошки: 1–2 кг – 2–3 пакетика в день; 2–4 кг – 3–4 пакетика; свыше 4 кг – 4–5 пакетиков. У питомца всегда должна быть свежая и чистая вода. Количество является рекомендуемым – оно корректируется индивидуально согласно потребностям. Хранить в прохладном сухом месте, защищённом от прямых солнечных лучей; открытый пакетик использовать в тот же день."
+ },
+ "en": {
+  "full": [
+   "Nature’s Protection Superior Care Urinary creamy functional snacks for adult cats with chicken and cranberries is a convenient creamy functional snack in 4 × 15 g sachets for supplementary feeding only.",
+   "The recipe is built around chicken (42 %), dried cranberries (4 %), L-carnitine, taurine and DL-methionine. It helps support healthy urinary tract function, contributes to daily wellbeing and gives owners a chance to share a tasty, caring moment with their pet every day.",
+   "The creamy texture allows the snack to be fed straight from the sachet — a convenient choice for training rewards, bonding moments, travel or vet visits. The high moisture content (88 %) contributes to daily fluid intake, which is especially important for cats.",
+   "Cranberries (4 %) are traditionally associated with urinary tract support, DL-methionine helps support urine pH, and the reduced magnesium content (0.01 %) is adapted to cats’ urinary needs.",
+   "Free of grains, soy, artificial colours, flavours and GMO — a clean-label choice for daily routines. Made in the European Union to high quality standards, using carefully selected, certified ingredients.",
+   "For adult cats of all breeds that need extra functional support for the urinary tract — especially cats that drink little water. Feed alongside a complete food."
+  ],
+  "composition": "Chicken broth, chicken 42 %, dried cranberries 4 %, tapioca starch, hydrolysed fish, cellulose, brewer’s yeast, salmon oil, minerals, psyllium husk 0.2 %, inulin (source of FOS), dried algae Schizochytrium sp. 0.16 %, fish collagen 0.1 %.",
+  "additives": "Additives/1 kg: nutritional additives: vitamin A (3a672a) – 1,000 IU, vitamin E (3a700) – 100 mg, zinc oxide (3b603) – 10 mg, biotin (3a880) – 0.1 mg, taurine (3a370) – 1,000 mg, DL-methionine (3c301) – 600 mg, L-carnitine (3a910) – 50 mg. Technological additives: gelling agents, clinoptilolite of sedimentary origin (1g568).",
+  "analysis": [
+   {
+    "name": "Crude protein",
+    "value": "7,3 %"
+   },
+   {
+    "name": "Crude fibre",
+    "value": "1 %"
+   },
+   {
+    "name": "Crude fat",
+    "value": "1,3 %"
+   },
+   {
+    "name": "Crude ash",
+    "value": "1,7 %"
+   },
+   {
+    "name": "Moisture",
+    "value": "88 %"
+   },
+   {
+    "name": "Magnesium",
+    "value": "0,01 %"
+   },
+   {
+    "name": "Omega-3 fatty acids",
+    "value": "0,1 %"
+   },
+   {
+    "name": "Omega-6 fatty acids",
+    "value": "0,45 %"
+   }
+  ],
+  "feeding": "For supplementary feeding only. Recommended to feed alongside a complete food to keep the diet balanced. Suggested amounts by cat weight: 1–2 kg — 2–3 sachets per day; 2–4 kg — 3–4 sachets; over 4 kg — 4–5 sachets. Clean, fresh water should be available at all times. Amounts are guidelines only — adjust to individual needs. Store in a cool, dry place away from direct sunlight; once opened, use the same day."
+ },
+ "az": {
+  "full": [
+   "Nature’s Protection Superior Care Urinary — yetkin pişiklər üçün toyuq və mərcanı ilə kremli funksional qəlyanaltı; yalnız əlavə qidalanma üçün nəzərdə tutulmuş 4 × 15 q-lıq rahat paketlərdə.",
+   "Reseptin əsasını toyuq (42 %), qurudulmuş mərcanı (4 %), L-karnitin, taurin və DL-metionin təşkil edir. Sidik yollarının sağlam fəaliyyətini dəstəkləməyə kömək edir, gündəlik rifaha töhfə verir və sahibinə hər gün ev heyvanı ilə dadlı və qayğılı an bölüşmək imkanı yaradır.",
+   "Kremli tekstura qəlyanaltını birbaşa paketdən verməyə imkan verir — təlim zamanı mükafat, emosional bağ, səyahət və ya baytar ziyarəti üçün rahat seçimdir. Yüksək nəmlik (88 %) gündəlik maye qəbuluna töhfə verir; bu, pişiklər üçün xüsusilə vacibdir.",
+   "Mərcanı (4 %) ənənəvi olaraq sidik yollarının sağlamlığının dəstəklənməsi ilə əlaqələndirilir, DL-metionin sidiyin pH-ını dəstəkləməyə kömək edir, azaldılmış maqnezium miqdarı (0,01 %) isə pişiklərin sidik yollarının ehtiyaclarına uyğunlaşdırılıb.",
+   "Taxılsız, soyasız, süni boya, ətir və GMO-suz — gündəlik rasion üçün təmiz tərkib. Avropa İttifaqında yüksək keyfiyyət standartlarına uyğun olaraq, diqqətlə seçilmiş sertifikatlı inqrediyentlərdən istehsal olunur.",
+   "Sidik yollarına əlavə funksional dəstək tələb olunan bütün cinslərdən yetkin pişiklər üçün — xüsusilə az su içən pişiklərə. Tam rasionlu yemlə birlikdə verin."
+  ],
+  "composition": "Toyuq bulyonu, toyuq 42 %, qurudulmuş mərcanı 4 %, tapioka nişastası, hidrolizə olunmuş balıq, sellüloza, pivə mayası, qızılbalıq yağı, minerallar, psillium qabığı 0,2 %, inulin (FOS mənbəyi), qurudulmuş Schizochytrium sp. yosunu 0,16 %, balıq kollageni 0,1 %.",
+  "additives": "Əlavələr/1 kq: qidalandırıcı əlavələr: A vitamini (3a672a) – 1 000 BV, E vitamini (3a700) – 100 mq, sink oksidi (3b603) – 10 mq, biotin (3a880) – 0,1 mq, taurin (3a370) – 1 000 mq, DL-metionin (3c301) – 600 mq, L-karnitin (3a910) – 50 mq. Texnoloji əlavələr: jelləşdiricilər, çöküntü mənşəli klinoptilolit (1g568).",
+  "analysis": [
+   {
+    "name": "Xam protein",
+    "value": "7,3 %"
+   },
+   {
+    "name": "Xam lif",
+    "value": "1 %"
+   },
+   {
+    "name": "Xam yağ",
+    "value": "1,3 %"
+   },
+   {
+    "name": "Xam kül",
+    "value": "1,7 %"
+   },
+   {
+    "name": "Nəmlik",
+    "value": "88 %"
+   },
+   {
+    "name": "Maqnezium",
+    "value": "0,01 %"
+   },
+   {
+    "name": "Omeqa-3 yağ turşuları",
+    "value": "0,1 %"
+   },
+   {
+    "name": "Omeqa-6 yağ turşuları",
+    "value": "0,45 %"
+   }
+  ],
+  "feeding": "Yalnız əlavə qidalanma üçün. Balanslı rasion üçün tam rasionlu yemlə birlikdə verilməsi tövsiyə olunur. Pişiyin çəkisinə görə tövsiyə olunan miqdar: 1–2 kq — gündə 2–3 paket; 2–4 kq — 3–4 paket; 4 kq-dan çox — 4–5 paket. Təmiz, təzə su həmişə əlçatan olmalıdır. Miqdar tövsiyə xarakterlidir — fərdi ehtiyaclara görə tənzimləyin. Birbaşa günəş şüalarından qorunan sərin, quru yerdə saxlayın; açılmış paketi həmin gün istifadə edin."
+ }
+};
+NP_OFFICIAL["dogs||BOOST · Soft chews||BOOST Microbiome Support"] = {
+ "url": "/product/feed-supplement-for-adult-all-breed-dogs-for-digestive-support/",
+ "sku": "NPBOOST71053",
+ "packs": [
+  "180 g"
+ ],
+ "feed": [],
+ "ru": {
+  "full": [
+   "Микробиом кишечника играет ключевую роль в пищеварении, иммунитете и общем здоровье питомца. Мягкие жевательные добавки Nature’s Protection BOOST Microbiome Support разработаны для ежедневной поддержки этого хрупкого баланса.",
+   "В формуле используется пробиотик Bacillus velezensis, который помогает поддерживать микрофлору кишечника. Пребиотики MOS и FOS служат пищей для полезных бактерий, что способствует улучшению пищеварения.",
+   "L-глутамин — аминокислота, которая способствует восстановлению слизистой кишечника и эффективному усвоению питательных веществ. Ромашка известна своим мягким воздействием на пищеварительную систему, а льняное семя и масло лосося обеспечивают дополнительную питательную поддержку.",
+   "Клиноптилолит (Microzeogen®), входящий в состав добавки, помогает поддерживать внутренний баланс и общее здоровье питомца.",
+   "Форма в виде мягких жевательных таблеток облегчает приём добавки и делает ежедневную поддержку простой и бесстрессовой процедурой.",
+   "Это не просто добавка — это ежедневная система поддержания пищеварения, чтобы собака чувствовала себя лучше и была полна энергии."
+  ],
+  "composition": "Инактивированные пивные дрожжи, картофельный крахмал, растительный глицерин, сушёная яблочная масса, картофельные хлопья, мука тапиоки, рафинированное кокосовое масло, лососевое масло, гидролизованные животные белки, маннан-олигосахариды (MOS), фруктоолигосахариды (FOS), порошок ромашки, порошок льняного семени.",
+  "additives": "Технологические добавки: лецитины (1c322i) – 39,27 г, сорбиновая кислота (1a200) – 5 г, клиноптилолит (1g568) – 5 г, экстракты токоферола (1b306(i)) – 2 г. Зоотехнические добавки: Bacillus velezensis DSM 15544 – 3,33 × 10¹¹ КОЕ. Пищевые добавки: L-глутамин – 16667 мг.",
+  "analysis": [
+   {
+    "name": "Сырой протеин",
+    "value": "15,62 %"
+   },
+   {
+    "name": "Сырая клетчатка",
+    "value": "2,7 %"
+   },
+   {
+    "name": "Сырой жир",
+    "value": "10,40 %"
+   },
+   {
+    "name": "Сырая зола",
+    "value": "5,33 %"
+   },
+   {
+    "name": "Влажность",
+    "value": "12,38 %"
+   }
+  ],
+  "feeding": "Давать между основными кормлениями. Не превышать рекомендуемую суточную дозу. У питомца всегда должен быть доступ к чистой воде.\nРекомендуемая суточная доза:\n• До 10 кг – 1 мягкая жевательная таблетка\n• 10–30 кг – 2 мягкие жевательные таблетки\n• Свыше 30 кг – 3 мягкие жевательные таблетки"
+ },
+ "en": {
+  "full": [
+   "The gut microbiome plays a key role in digestion, immunity and overall health. Nature’s Protection BOOST Microbiome Support soft chew supplements are designed to help maintain this delicate balance every day.",
+   "The formula includes the probiotic Bacillus velezensis, which helps support a stable intestinal microflora. Prebiotics MOS and FOS act as a source of nourishment for beneficial bacteria, helping maintain their activity and digestive harmony.",
+   "L-glutamine is an important amino acid that contributes to the maintenance of intestinal lining function and efficient nutrient absorption. Chamomile is valued for its gentle effect on the digestive system, while linseed and salmon oil provide additional nutritional support.",
+   "Clinoptilolite (Microzeogen®) included in the formula helps support internal balance.",
+   "The soft chew format makes supplementation easy and stress-free, turning daily support into a simple routine.",
+   "This is more than a supplement – it is a daily digestive support system designed to help your dog feel lighter, more comfortable and full of energy."
+  ],
+  "composition": "Inactivated brewer’s yeast, potato starch, vegetable glycerin, dried apple pulp, potato flakes, tapioca flour, refined coconut oil, salmon oil, hydrolysed animal proteins, mannan-oligosaccharides (MOS), fructooligosaccharides (FOS), chamomile powder, linseed powder.",
+  "additives": "Technological additives: lecithins (1c322i) – 39.27 g, sorbic acid (1a200) – 5 g, clinoptilolite (1g568) – 5 g, tocopherol extracts (1b306(i)) – 2 g. Zootechnical additives: Bacillus velezensis DSM 15544 – 3.33 × 10¹¹ CFU. Nutritional additives: L-glutamine – 16667 mg.",
+  "analysis": [
+   {
+    "name": "Crude protein",
+    "value": "15,62 %"
+   },
+   {
+    "name": "Crude fibre",
+    "value": "2,7 %"
+   },
+   {
+    "name": "Crude fat",
+    "value": "10,40 %"
+   },
+   {
+    "name": "Crude ash",
+    "value": "5,33 %"
+   },
+   {
+    "name": "Moisture",
+    "value": "12,38 %"
+   }
+  ],
+  "feeding": "Give between regular meals. Do not exceed the recommended daily amount. Fresh, clean water should always be available.\nRecommended daily amount:\n• Up to 10 kg – 1 soft chew\n• 10–30 kg – 2 soft chews\n• Over 30 kg – 3 soft chews"
+ },
+ "az": {
+  "full": [
+   "Bağırsaq mikrobiomu həzmdə, immunitetdə və ümumi sağlamlıqda əsas rol oynayır. Nature’s Protection BOOST Microbiome Support yumşaq çeynənən əlavələri bu həssas balansı hər gün qorumağa kömək etmək üçün hazırlanıb.",
+   "Formulda bağırsaq mikroflorasının sabitliyini dəstəkləməyə kömək edən probiotik Bacillus velezensis var. MOS və FOS prebiotikləri faydalı bakteriyalar üçün qida mənbəyidir və onların fəallığını, həzmin ahəngini qorumağa kömək edir.",
+   "L-qlutamin bağırsağın selikli qişasının funksiyasının qorunmasına və qida maddələrinin səmərəli mənimsənilməsinə töhfə verən vacib amin turşusudur. Çobanyastığı həzm sisteminə yumşaq təsiri ilə qiymətləndirilir, kətan toxumu və qızılbalıq yağı isə əlavə qidalı dəstək verir.",
+   "Formuldakı klinoptilolit (Microzeogen®) daxili balansı dəstəkləməyə kömək edir.",
+   "Yumşaq çeynənən forma əlavənin qəbulunu asan və stressiz edir, gündəlik dəstəyi sadə vərdişə çevirir.",
+   "Bu, sadəcə əlavə deyil — itinizin özünü daha yüngül, rahat və enerji dolu hiss etməsinə kömək etmək üçün hazırlanmış gündəlik həzm dəstəyi sistemidir."
+  ],
+  "composition": "İnaktivləşdirilmiş pivə mayası, kartof nişastası, bitki qliserini, qurudulmuş alma püresi, kartof lopaları, tapioka unu, təmizlənmiş kokos yağı, qızılbalıq yağı, hidrolizə olunmuş heyvan zülalları, mannan-oliqosaxaridlər (MOS), fruktooliqosaxaridlər (FOS), çobanyastığı tozu, kətan toxumu tozu.",
+  "additives": "Texnoloji əlavələr: lesitinlər (1c322i) – 39,27 q, sorbin turşusu (1a200) – 5 q, klinoptilolit (1g568) – 5 q, tokoferol ekstraktları (1b306(i)) – 2 q. Zootexniki əlavələr: Bacillus velezensis DSM 15544 – 3,33 × 10¹¹ KƏV. Qidalandırıcı əlavələr: L-qlutamin – 16 667 mq.",
+  "analysis": [
+   {
+    "name": "Xam protein",
+    "value": "15,62 %"
+   },
+   {
+    "name": "Xam lif",
+    "value": "2,7 %"
+   },
+   {
+    "name": "Xam yağ",
+    "value": "10,40 %"
+   },
+   {
+    "name": "Xam kül",
+    "value": "5,33 %"
+   },
+   {
+    "name": "Nəmlik",
+    "value": "12,38 %"
+   }
+  ],
+  "feeding": "Əlavə yem əsas yemləmələrin arasında verilə bilər. Tövsiyə olunan gündəlik dozanı aşmayın. Təzə içməli su həmişə əlçatan olmalıdır.\nTövsiyə olunan gündəlik miqdar:\n• 10 kq-a qədər – 1 tablet\n• 10–30 kq – 2 tablet\n• 30 kq-dan çox – 3 tablet"
+ }
+};
+NP_OFFICIAL["dogs||Superior Care · Snacks||White Dogs — Hypoallergenic & Digestive Care"] = {
+ "url": "/product/complementary-grain-free-feed-snacks-for-adult-dogs-with-salmon-3/",
+ "sku": "KIKNPSC47199",
+ "packs": [
+  "110 g"
+ ],
+ "feed": [],
+ "ru": {
+  "full": [
+   "«Nature’s Protection Superior Care White Dogs Grain Free Hypoallergenic & Digestive Care» — пищевые добавки-лакомства с лососем высочайшего качества для взрослых собак всех пород с белой или светлой шерстью, созданные для общего благополучия питомца и поддержки пищеварения. Это прекрасный способ проявить любовь к собаке и одновременно обеспечить её суточной дозой необходимых витаминов, минералов, пребиотиков и пробиотиков.",
+   "Лакомства содержат формулу Tear Stains Off — тщательно подобранный комплекс аминокислот и полностью сбалансированные ингредиенты, которые помогают бороться с коричневыми пятнами от слёз вокруг глаз, пасти, на лапах и других частях тела. Источник белка — первый ингредиент в составе. Основной источник белка — лосось: хороший источник высококачественного легкоусвояемого белка, богатый жирными кислотами Омега-3, витаминами и минералами и считающийся гипоаллергенным источником белка; кроме того, лосось известен своей высокой вкусовой привлекательностью.",
+   "Пробиотики и пребиотики в составе помогают лёгкому расщеплению пищи и её превращению в энергию, а натуральная гороховая клетчатка и инулин способствуют хорошей работе пищеварительной системы. Морские водоросли — ценный природный источник витаминов A, C, K и B6, а также кальция, калия, меди, йода и марганца; они помогают поддерживать гигиену полости рта, предотвращая образование зубного налёта и камня.",
+   "Эти функциональные лакомства имеют более влажную и мягкую текстуру, чем обычные; во влажных продуктах сильнее раскрывается натуральный аромат, поэтому они нравятся даже самым привередливым питомцам. Лакомства обогащены MicroZeoGen — природным клиноптилолитом вулканического происхождения: он помогает выводить токсины из организма питомца, чтобы питательные вещества, витамины и минералы эффективно усваивались. Лакомства не содержат ингредиентов зернового происхождения, кукурузы и сои, способных вызывать аллергические реакции.",
+   "Nature’s Protection Superior Care — линейка лакомств класса супер-премиум, известная инновационными ингредиентами и новейшими технологиями в здоровом питании домашних животных; в составе лакомств — только источники белка и ингредиенты высочайшего качества. Удобная, легко открывающаяся упаковка содержит 110 г ароматных лакомств. Произведено в ЕС."
+  ],
+  "composition": "лосось мин. 24 % (высушенный и мелко измельчённый), сушёная картофельная мякоть, предварительно желатинизированный картофельный крахмал, гидролизованная перьевая мука, морские водоросли Ascophyllum nodosum, сорбит, глицерин, глюкозный сироп, гороховая клетчатка, динамически микронизированный клиноптилолит (1 %), хитозамин (из водных животных) (1 %), фруктоолигосахариды (ФОС) (0,9 %), экстракт зелёного чая (0,5 %), глюкозамин (500 мг/кг), хондроитинсульфат (250 мг/кг), сушёные водоросли Schizochytrium sp.",
+  "additives": "Пищевые добавки (на 1 кг): витамин D3 (3a671)* – 577 МЕ, витамин E (3a700) – 204 мг, биотин (3a880) – 0,08 мг. Технологические добавки: антиоксиданты, консерванты. Зоотехнические добавки: стабилизаторы кишечной флоры: Bacillus subtilis DSM 15544 (4b1820) – 1×10¹⁰ КОЕ. *Одновременное применение с витамином D2 не допускается.",
+  "analysis": [
+   {
+    "name": "Сырой протеин",
+    "value": "22 %"
+   },
+   {
+    "name": "Сырая клетчатка",
+    "value": "4,5 %"
+   },
+   {
+    "name": "Сырой жир",
+    "value": "3,7 %"
+   },
+   {
+    "name": "Сырая зола",
+    "value": "5,7 %"
+   },
+   {
+    "name": "Влажность",
+    "value": "20 %"
+   },
+   {
+    "name": "Крахмал",
+    "value": "13,5 %"
+   },
+   {
+    "name": "Натрий",
+    "value": "0,11 %"
+   },
+   {
+    "name": "Калий",
+    "value": "0,38 %"
+   },
+   {
+    "name": "Глицерол",
+    "value": "3,74 %"
+   },
+   {
+    "name": "Общий сахар",
+    "value": "4,52 %"
+   }
+  ],
+  "feeding": "Суточная доза может варьироваться в зависимости от температуры воздуха, образа жизни, темперамента и активности питомца. У питомца всегда должен быть доступ к чистой свежей воде. Рекомендуемая суточная норма в зависимости от массы тела: 1–5 кг – 1 шт.; 5–10 кг – 1–2 шт.; 10–15 кг – 2–3 шт.; 15–20 кг – 3–4 шт.; 20–30 кг – 4–6 шт.; 30–40 кг – 6–7 шт."
+ },
+ "en": {
+  "full": [
+   "Nature’s Protection Superior Care White Dogs Grain Free Hypoallergenic & Digestive Care supplemental snacks are the highest quality feed supplement designed for adult dogs of all breeds with a white or light coat, for the pet’s overall well-being and digestive care support. They are a perfect way to show love for your dog and at the same time provide the daily dose of essential vitamins, minerals, prebiotics and probiotics.",
+   "The snacks contain the Tear Stains Off formula – a carefully selected amino acid complex and fully balanced ingredients that may help fight brown tear stains around the eyes, mouth, paws and other parts of the body. The protein source is the first ingredient in the composition. The main source of protein is salmon – a good source of high-quality, easily digestible protein, rich in omega-3 fatty acids, vitamins and minerals and considered a hypoallergenic protein source; salmon is also known as a highly palatable protein source.",
+   "The composition contains probiotics and prebiotics that may help ensure the smooth breakdown of food and its conversion into energy; natural pea fibre and inulin contribute to the good functioning of the digestive system. Seaweed is a valuable natural source of vitamins A, C, K and B6, as well as calcium, potassium, copper, iodine and manganese, and helps maintain oral hygiene by preventing the formation of plaque and tartar.",
+   "These functional snacks have a wetter and softer texture than ordinary treats; wetter products reveal a more natural aroma, which makes them a favourite even of the pickiest pets. The snacks are enriched with MicroZeoGen – clinoptilolite of volcanic origin from nature: it helps remove toxins from the pet’s body, so that nutrients, vitamins and minerals are absorbed efficiently. The supplemental snacks do not contain ingredients of grain origin, corn or soy products that can cause allergic reactions.",
+   "Nature’s Protection Superior Care is a Super Premium line of supplemental snacks known for innovative ingredients and the newest technologies in healthy pet nutrition; the snacks contain only the highest quality ingredients and protein sources. The convenient, easy-to-open pack holds 110 g of tasty snacks. Made in the EU."
+  ],
+  "composition": "salmon min. 24 % (dried and finely ground), dried potato pulp, pregelatinised potato starch, hydrolysed feather meal, seaweed Ascophyllum nodosum, sorbitol, glycerine, glucose syrup, pea fibre, dynamic micronized clinoptilolite (1 %), chitosamine (from aquatic animals) (1 %), fructooligosaccharides (FOS) (0.9 %), green tea extract (0.5 %), glucosamine (500 mg/kg), chondroitin sulphate (250 mg/kg), dried algae Schizochytrium sp.",
+  "additives": "Nutritional additives (per 1 kg): vitamin D3 (3a671)* – 577 IU, vitamin E (3a700) – 204 mg, biotin (3a880) – 0.08 mg. Technological additives: antioxidants, preservatives. Zootechnical additives: gut flora stabilisers: Bacillus subtilis DSM 15544 (4b1820) – 1×10¹⁰ CFU. *Simultaneous use with vitamin D2 is not allowed.",
+  "analysis": [
+   {
+    "name": "Crude protein",
+    "value": "22 %"
+   },
+   {
+    "name": "Crude fibre",
+    "value": "4.5 %"
+   },
+   {
+    "name": "Crude fat",
+    "value": "3.7 %"
+   },
+   {
+    "name": "Crude ash",
+    "value": "5.7 %"
+   },
+   {
+    "name": "Moisture",
+    "value": "20 %"
+   },
+   {
+    "name": "Starch",
+    "value": "13.5 %"
+   },
+   {
+    "name": "Sodium",
+    "value": "0.11 %"
+   },
+   {
+    "name": "Potassium",
+    "value": "0.38 %"
+   },
+   {
+    "name": "Glycerol",
+    "value": "3.74 %"
+   },
+   {
+    "name": "Total sugars",
+    "value": "4.52 %"
+   }
+  ],
+  "feeding": "The daily dose may vary according to the outdoor temperature and the pet’s lifestyle, temperament and activity. Clean, fresh water should be available at all times. Recommended daily amount by body weight: 1–5 kg – 1 piece; 5–10 kg – 1–2 pieces; 10–15 kg – 2–3 pieces; 15–20 kg – 3–4 pieces; 20–30 kg – 4–6 pieces; 30–40 kg – 6–7 pieces."
+ },
+ "az": {
+  "full": [
+   "Nature’s Protection Superior Care White Dogs Grain Free Hypoallergenic & Digestive Care – ağ və ya açıq rəngli tükü olan bütün cinslərdən yetkin itlər üçün qızılbalıqla hazırlanmış ən yüksək keyfiyyətli qəlyanaltı-əlavələrdir; ev heyvanının ümumi rifahı və həzminin dəstəklənməsi üçün yaradılıb. Bu, itinizə sevginizi göstərmək və eyni zamanda onu vacib vitamin, mineral, prebiotik və probiotiklərin gündəlik dozası ilə təmin etmək üçün mükəmməl üsuldur.",
+   "Qəlyanaltıların tərkibində Tear Stains Off formulu var – diqqətlə seçilmiş amin turşuları kompleksi və tam balanslaşdırılmış inqrediyentlər gözlərin, ağzın, pəncələrin və bədənin digər hissələrinin ətrafındakı qəhvəyi göz yaşı ləkələri ilə mübarizəyə kömək edə bilər. Protein mənbəyi tərkibdə birinci inqrediyentdir. Əsas protein mənbəyi qızılbalıqdır – yüksək keyfiyyətli, asan həzm olunan proteinin yaxşı mənbəyi olub Omeqa-3 yağ turşuları, vitaminlər və minerallarla zəngindir və hipoallergen protein mənbəyi hesab olunur; bundan əlavə, qızılbalıq yüksək dad cəlbediciliyi ilə tanınır.",
+   "Tərkibdəki probiotik və prebiotiklər qidanın rahat parçalanmasına və enerjiyə çevrilməsinə kömək edə bilər; təbii noxud lifi və inulin həzm sisteminin yaxşı işləməsinə töhfə verir. Dəniz yosunu A, C, K və B6 vitaminlərinin, həmçinin kalsium, kalium, mis, yod və manqanın dəyərli təbii mənbəyidir və diş ərpinin və daşının əmələ gəlməsinin qarşısını alaraq ağız boşluğunun gigiyenasını qorumağa kömək edir.",
+   "Bu funksional qəlyanaltılar adi ləzzətlərdən daha nəm və yumşaq teksturaya malikdir; nəm məhsullarda təbii aroma daha yaxşı açılır, buna görə də onları hətta ən seçici ev heyvanları da sevir. Qəlyanaltılar MicroZeoGen – vulkanik mənşəli təbii klinoptilolit ilə zənginləşdirilib: o, toksinlərin ev heyvanının orqanizmindən çıxarılmasına kömək edir ki, qida maddələri, vitaminlər və minerallar səmərəli mənimsənilsin. Qəlyanaltıların tərkibində allergik reaksiyalara səbəb ola bilən dənli mənşəli inqrediyentlər, qarğıdalı və soya məhsulları yoxdur.",
+   "Nature’s Protection Superior Care – innovativ inqrediyentləri və ev heyvanlarının sağlam qidalanmasında ən yeni texnologiyaları ilə tanınan super premium sinifli qəlyanaltı-əlavələr xəttidir; qəlyanaltıların tərkibində yalnız ən yüksək keyfiyyətli inqrediyentlər və protein mənbələri var. Rahat, asan açılan qablaşdırmada 110 q ətirli qəlyanaltı var. Aİ-də istehsal olunub."
+  ],
+  "composition": "qızılbalıq min. 24 % (qurudulmuş və narın üyüdülmüş), qurudulmuş kartof pulpası, əvvəlcədən jelatinləşdirilmiş kartof nişastası, hidroliz olunmuş lələk unu, dəniz yosunu Ascophyllum nodosum, sorbit, qliserin, qlükoza şərbəti, noxud lifi, dinamik mikronlaşdırılmış klinoptilolit (1 %), xitozamin (su heyvanlarından) (1 %), fruktooliqosaxaridlər (FOS) (0,9 %), yaşıl çay ekstraktı (0,5 %), qlükozamin (500 mq/kq), xondroitin sulfat (250 mq/kq), qurudulmuş yosun Schizochytrium sp.",
+  "additives": "Qida əlavələri (1 kq üçün): D3 vitamini (3a671)* – 577 BV, E vitamini (3a700) – 204 mq, biotin (3a880) – 0,08 mq. Texnoloji əlavələr: antioksidantlar, konservantlar. Zootexniki əlavələr: bağırsaq florasının stabilizatorları: Bacillus subtilis DSM 15544 (4b1820) – 1×10¹⁰ KƏV. *D2 vitamini ilə eyni vaxtda istifadəsinə icazə verilmir.",
+  "analysis": [
+   {
+    "name": "Xam protein",
+    "value": "22 %"
+   },
+   {
+    "name": "Xam lif",
+    "value": "4,5 %"
+   },
+   {
+    "name": "Xam yağ",
+    "value": "3,7 %"
+   },
+   {
+    "name": "Xam kül",
+    "value": "5,7 %"
+   },
+   {
+    "name": "Nəmlik",
+    "value": "20 %"
+   },
+   {
+    "name": "Nişasta",
+    "value": "13,5 %"
+   },
+   {
+    "name": "Natrium",
+    "value": "0,11 %"
+   },
+   {
+    "name": "Kalium",
+    "value": "0,38 %"
+   },
+   {
+    "name": "Qliserol",
+    "value": "3,74 %"
+   },
+   {
+    "name": "Ümumi şəkər",
+    "value": "4,52 %"
+   }
+  ],
+  "feeding": "Gündəlik doza havanın temperaturundan, ev heyvanının həyat tərzindən, temperamentindən və aktivliyindən asılı olaraq dəyişə bilər. Təmiz, təzə su həmişə əlçatan olmalıdır. Bədən çəkisinə görə tövsiyə olunan gündəlik norma: 1–5 kq – 1 əd.; 5–10 kq – 1–2 əd.; 10–15 kq – 2–3 əd.; 15–20 kq – 3–4 əd.; 20–30 kq – 4–6 əd.; 30–40 kq – 6–7 əd."
+ }
+};
