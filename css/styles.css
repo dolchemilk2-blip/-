@@ -77,6 +77,9 @@ body.modal-open .header, body.modal-open .catalog-bar { -webkit-backdrop-filter:
 .logo { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
 .logo__img { height: 44px; width: auto; display: block; }
 .logo--light .logo__img { height: 48px; }
+/* подвал: логотип-флажок 2026 — крупнее (перебивает .home .logo__img и телефонные 32px) */
+.footer .logo--light .logo__img { height: 64px; }
+@media (max-width: 720px) { .footer .logo--light .logo__img { height: 54px; } }
 .logo__text { font-family: var(--head); font-weight: 600; font-size: 19px; color: var(--ink); letter-spacing: -0.015em; }
 .logo__text strong { color: var(--accent); }
 .logo--light .logo__text { color: #fff; }
