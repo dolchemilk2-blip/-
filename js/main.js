@@ -454,7 +454,7 @@ function productCard(item, lang, id, uid, attrs) {
   const more = `<span class="product__more">${dict['products.more'] || 'Подробнее'}<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
   return `
     <article class="product${coat ? ' product--coat product--coat-' + coat : ''} is-clickable spr-glare"${pid}${did}${attrs || ''}>
-      <div class="product__img">${ribbon}${media}<div class="product__actions"></div></div>
+      <div class="product__img">${ribbon}${media}${kibChip(item, lang)}<div class="product__actions"></div></div>
       <div class="product__body">
         ${catHtml(t)}
         <h4 class="product__name">${hasPid ? `<button class="product__open" type="button">${t.name}</button>` : t.name}</h4>
@@ -463,6 +463,61 @@ function productCard(item, lang, id, uid, attrs) {
         ${more}
       </div>
     </article>`;
+}
+
+// ===== Данные каталога Superior Care 2026 (js/np-sc.js → item.sc) =====
+// Плашка на карточке сухого корма: фото гранулы и её диаметр
+function kibChip(item, lang) {
+  const sc = item && item.sc;
+  if (!sc || !sc.kibble) return '';
+  const mm = lang === 'ru' ? 'мм' : 'mm';
+  return `<span class="kib-chip"><span class="kib-chip__pic"><img src="${sc.kibbleImg}" alt="" loading="lazy" decoding="async"></span>Ø ${sc.kibble} ${mm}</span>`;
+}
+// Блок в окне товара: линия, ключевые цифры, гранула со шкалой, три преимущества, фасовки, артикулы и EAN
+function scHtml(sc, lang, dict) {
+  const L = { az: 0, ru: 1, en: 2 }[lang] || 0;
+  const tx = o => (o && (o[lang] || o.en)) || '';
+  const esc = v => String(v == null ? '' : v).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+  // единицы и дробная запятая по языку: az — kq / q / mm, ru — кг / г / мм
+  const U = { az: { kg: 'kq', g: 'q', mm: 'mm' }, ru: { kg: 'кг', g: 'г', mm: 'мм' }, en: { kg: 'kg', g: 'g', mm: 'mm' } }[lang] || { kg: 'kg', g: 'g', mm: 'mm' };
+  const dec = v => (lang === 'en' ? String(v) : String(v).replace(/(\d)\.(\d)/g, '$1,$2'));
+  const unit = v => dec(String(v).replace(/(\d)\s*kg\b/i, '$1 ' + U.kg).replace(/(\d)\s*g\b/i, '$1 ' + U.g));
+  // возраст (Starter / Junior / Adult / Kitten) — первой и выделенной плашкой
+  const AGES = ['Starter', 'Junior', 'Adult', 'Kitten'];
+  const lineParts = (sc.line || []).slice().sort((a, b) => (AGES.includes(b[2]) ? 1 : 0) - (AGES.includes(a[2]) ? 1 : 0));
+  const line = lineParts.map(x => `<span${AGES.includes(x[2]) ? ' class="is-age"' : ''}>${esc(x[L])}</span>`).join('');
+  const facts = (sc.stats || []).map(([v, k]) => `<div class="pm-fact"><b>${esc(dec(v))}</b><span>${esc(dict['sc.' + k] || k)}</span></div>`);
+  if (sc.badge) facts.push(`<div class="pm-fact pm-fact--wide"><b>${esc(dec(sc.badge[0]))}</b><span>${esc(dict['sc.badge.' + sc.badge[1]] || '')}</span></div>`);
+  let kib = '';
+  if (sc.kibble) {
+    const nums = sc.kibble.split(/[–-]/).map(parseFloat);
+    const lo = nums[0], hi = nums[1] || nums[0], mid = (lo + hi) / 2;
+    const cls = mid <= 10 ? 's' : mid < 13 ? 'm' : 'l';
+    const pct = v => (Math.min(22, Math.max(0, v)) / 22 * 100).toFixed(1) + '%';
+    facts.push(`<div class="pm-fact pm-fact--kib"><b>Ø ${esc(sc.kibble)}</b><span>${esc(dict['sc.kibble'] || '')}, ${U.mm}</span></div>`);
+    kib = `<div class="pm-kib" style="--kib-mm:${mid}">
+      <div class="pm-kib__pic"><img src="${sc.kibbleImg}" alt="" loading="lazy" decoding="async"></div>
+      <div class="pm-kib__info">
+        <p class="pm-kib__t">${esc(dict['sc.kibbleSize'] || '')}: <b>Ø ${esc(sc.kibble)} ${U.mm}</b> <span class="pm-kib__cls pm-kib__cls--${cls}">${esc(dict['sc.size.' + cls] || '')}</span></p>
+        <div class="pm-kib__scale" role="img" aria-label="${esc((dict['sc.kibbleSize'] || '') + ' ' + sc.kibble + ' ' + U.mm)}">
+          <span class="pm-kib__band" style="left:${pct(lo)};width:calc(${pct(hi)} - ${pct(lo)})"></span>
+          ${[0, 5, 10, 15, 20].map(v => `<span class="pm-kib__tick" style="left:${pct(v)}"><i>${v}</i></span>`).join('')}
+        </div>
+      </div>
+    </div>`;
+  }
+  const ben = (sc.ben || []).map(([a, b]) => `<li><b>${esc(tx(a))}</b><span>${esc(tx(b))}</span></li>`).join('');
+  const packs = Array.from(new Set((sc.codes || []).map(r => r[2]))).map(p => `<span>${esc(unit(p))}</span>`).join('');
+  const codes = (sc.codes || []).filter(r => r[0] || r[1]);
+  return `<div class="pm-sc">
+    ${sc.tag ? `<p class="pm-sc__tag">${esc(tx(sc.tag))}</p>` : ''}
+    ${line ? `<div class="pm-sc__line">${line}</div>` : ''}
+    ${facts.length ? `<div class="pm-facts">${facts.join('')}</div>` : ''}
+    ${kib}
+    ${ben ? `<div class="pm-ben"><h4>${esc(dict['sc.benefits'] || '')}</h4><ul>${ben}</ul></div>` : ''}
+    ${packs ? `<div class="pm-packs"><h4>${esc(dict['sc.packs'] || '')}</h4><div class="pm-packs__list">${packs}</div></div>` : ''}
+    ${codes.length ? `<details class="pm-codes"><summary>${esc(dict['sc.codes'] || '')}</summary><table><thead><tr><th>${esc(dict['sc.code'] || '')}</th><th>EAN</th><th>${esc(dict['sc.pack'] || '')}</th></tr></thead><tbody>${codes.map(r => `<tr><td>${esc(r[0] || '—')}</td><td>${esc(r[1] || '—')}</td><td>${esc(unit(r[2]))}</td></tr>`).join('')}</tbody></table><p class="pm-codes__src">${esc(dict['sc.source'] || '')}</p></details>` : ''}
+  </div>`;
 }
 
 // Построение модального окна товара
@@ -510,6 +565,7 @@ function openProductModal(item, lang, key, opts) {
       <span class="product__cat">${t.cat}</span>
       <h3 class="pmodal__name" id="pmodalName">${t.name}</h3>
       <div class="pmodal__desc">${descHtml}</div>
+      ${item.sc ? scHtml(item.sc, lang, dict) : ''}
       ${sectionsHtml}
       ${off ? officialHtml(off, offAll, dict) : block('products.composition', comp)}
       ${block('products.feeding', feeding)}
