@@ -7,6 +7,28 @@
 - Сайт на GitHub Pages из этой ветки: главная https://dolchemilk2-blip.github.io/-/ · каталог …/products.html · админка …/admin/
 - Общаться по-русски. GitHub-токен никогда не класть в код сайта (админка хранит его только в браузере пользователя).
 
+## Домен naturesprotection.az — подключение (В РАБОТЕ)
+Состояние на 11.12.2026: домен куплен на online.az; DNS-серверы ещё не указаны (в зоне .az домен пока не виден).
+online.az (ответ поддержки): в зоне .AZ можно указать **только NS-серверы**, A/CNAME-записи у них не хранятся →
+записи держим на бесплатном **Cloudflare DNS**.
+
+Шаги (логины и пароли вводит только владелец, в чат их не просить):
+1. dash.cloudflare.com → аккаунт владельца → Add a domain `naturesprotection.az` → тариф Free.
+2. DNS → Records — 5 записей, у всех Proxy status = **DNS only** (серое облако, иначе GitHub не выдаст https):
+   - A `@` 185.199.108.153 · A `@` 185.199.109.153 · A `@` 185.199.110.153 · A `@` 185.199.111.153
+   - CNAME `www` → `dolchemilk2-blip.github.io`
+3. Cloudflare покажет 2 своих NS (`*.ns.cloudflare.com`, у каждого аккаунта свои).
+4. online.az → «Mənim hesabım» → список доменов → кнопка «DNS server» у naturesprotection.az →
+   DNS server 1 и 2 = эти два NS, поля 3 и 4 пустые (никаких IP) → «Yaddaşa ver». Расходится 4–24 ч,
+   менять повторно можно не чаще раза в час.
+5. Проверка (из облака работает через DoH): `curl -s "https://dns.google/resolve?name=naturesprotection.az&type=A"` —
+   должны прийти 4 адреса 185.199.10x.153; для `www` — CNAME на dolchemilk2-blip.github.io.
+6. **Только после того, как п.5 показал правильные записи**: добавить в корень ветки файл `CNAME` с одной строкой
+   `www.naturesprotection.az`, закоммитить и запушить (или владелец: GitHub → Settings → Pages → Custom domain).
+   Раньше нельзя — GitHub начнёт перенаправлять github.io на ещё не работающий домен, и сайт пропадёт.
+7. GitHub → Settings → Pages → дождаться проверки домена → включить **Enforce HTTPS**.
+Ссылки в сайте относительные — на своём домене ничего менять не нужно; админка: `/admin/`.
+
 ## Устройство сайта
 - `index.html`, `products.html`, `admin/index.html`.
 - `js/main.js` — каталог (рендер частями для скорости на телефоне), окно товара.
