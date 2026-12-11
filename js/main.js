@@ -1188,6 +1188,18 @@ function railHtml(inner, lead, grid) {
         <div class="rail__bar" aria-hidden="true"><span class="rail__thumb"></span></div>
       </div>`;
 }
+// Блок небольших групп: у каждой заголовок «Название · N» над её карточками; группы плотно укладываются по строкам
+// сетки (столько колонок, сколько карточек в ряду на этом экране; маленькая группа занимает дырку в строке выше) —
+// premium.css, «Небольшие группы вместе»
+const PACK_MAX = 4;
+function packHtml(list) {
+  return `
+      <div class="rail rail--pack">
+        <div class="products rail__track">${list.map(r => `
+          <div class="pack__seg pack__seg--n${Math.min(r.n, PACK_MAX)}"><div class="pack__head"><h4 class="pack__t">${r.title}</h4><span class="pack__n">${r.n}</span></div><div class="pack__cards">${r.html}</div></div>`).join('')}
+        </div>
+      </div>`;
+}
 // Раздел (или раздел одного вида — o.sp): заголовок, заметки, блок шерсти и/или ряд карточек.
 // blocks — куски раздела для порционной отрисовки. o.band — перед разделом заголовок вида («Для собак»).
 function sectionParts(s, brand, lang, dict, mk, o) {
@@ -1232,12 +1244,21 @@ function sectionParts(s, brand, lang, dict, mk, o) {
     rows.push({ title: name, n: items.length, html: cards(g, items) });
   });
   if (oneRow && oneRow.n) rows.push({ title: '', n: oneRow.n, html: oneRow.html });
+  // Небольшие группы (1–4 товара) не стоят полупустыми рядами: если их в разделе две и больше, они идут одним
+  // блоком (на месте первой из них), у каждой свой заголовок
+  const small = rows.filter(r => r.title && r.n <= PACK_MAX);
+  if (small.length > 1) {
+    const at = rows.indexOf(small[0]);
+    const rest = rows.filter(r => small.indexOf(r) < 0);
+    rest.splice(at, 0, { pack: small, n: small.reduce((a, r) => a + r.n, 0) });
+    rows.length = 0; rows.push.apply(rows, rest);
+  }
   // Заголовок полки «Название · N · Hamısı ›»; «Hamısı» раскрывает ряд сеткой. Один раздел на экране (выбран чип) —
   // ряды сразу сеткой. Ряд в разделе один — кнопка стоит в заголовке раздела.
   const solo = currentSection !== 'all';
   const single = rows.length === 1;
-  rows.forEach(r => blocks.push((single ? '' : shelfHead(r.title, r.n, solo)) + railHtml(r.html, false, solo)));
-  const secAll = single && !solo && rows[0].n > 2 ? shelfAllBtn() : '';
+  rows.forEach(r => blocks.push(r.pack ? packHtml(r.pack) : (single ? '' : shelfHead(r.title, r.n, solo)) + railHtml(r.html, false, solo)));
+  const secAll = single && !solo && !rows[0].pack && rows[0].n > 2 ? shelfAllBtn() : '';
   const pid = sp ? sp + '-' + s.id : s.id;
   const band = o.band ? `
       <div class="sp-band sp-band--${sp}">${window.NPAge ? `<span class="sp-band__ico">${NPAge.icon(sp)}</span>` : ''}
