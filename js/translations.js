@@ -4,8 +4,8 @@
 
 const TRANSLATIONS = {
   az: {
-    "meta.title": "Nature's Protection — Ev heyvanları üçün premium qida",
-    "meta.description": "Pişiklər və itlər üçün premium qida və qulluq: Nature's Protection, Araton, Tauro Pro Line, Misoko.",
+    "meta.title": "Kataloq — Nature's Protection Azərbaycan: pişik və itlər üçün qida və qulluq",
+    "meta.description": "Nature's Protection, Araton, Tauro Pro Line və Misoko kataloqu: 260+ məhsul, tərkib, yemləmə norması və granul ölçüsü. Bakıda sifariş — WhatsApp.",
     "nav.home": "Ana səhifə",
     "nav.products": "Məhsullar",
     "nav.about": "Brend haqqında",
@@ -154,8 +154,8 @@ const TRANSLATIONS = {
   },
 
   ru: {
-    "meta.title": "Nature's Protection — Премиум-питание для животных",
-    "meta.description": "Премиальный корм и уход для кошек и собак: Nature's Protection, Araton, Tauro Pro Line, Misoko.",
+    "meta.title": "Каталог — Nature's Protection Азербайджан: корма и уход для кошек и собак",
+    "meta.description": "Каталог Nature's Protection, Araton, Tauro Pro Line и Misoko: 260+ товаров, состав, нормы кормления и размер гранул. Заказ в Баку — WhatsApp.",
     "nav.home": "Главная",
     "nav.products": "Продукция",
     "nav.about": "О бренде",
@@ -304,8 +304,8 @@ const TRANSLATIONS = {
   },
 
   en: {
-    "meta.title": "Nature's Protection — Premium pet food",
-    "meta.description": "Premium food and care for cats and dogs: Nature's Protection, Araton, Tauro Pro Line, Misoko.",
+    "meta.title": "Catalogue — Nature's Protection Azerbaijan: food and care for cats and dogs",
+    "meta.description": "Nature's Protection, Araton, Tauro Pro Line and Misoko catalogue: 260+ products, composition, feeding guide and kibble size. Order in Baku via WhatsApp.",
     "nav.home": "Home",
     "nav.products": "Products",
     "nav.about": "About",
