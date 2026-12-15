@@ -205,78 +205,6 @@ const BRANDS_EXTRA = {
     },
     {
       "group": {
-        "az": "Balalar üçün — Puppy & Kitten",
-        "ru": "Для щенков и котят — Puppy & Kitten",
-        "en": "For puppies & kittens — Puppy & Kitten"
-      },
-      "species": "both",
-      "items": [
-        {
-          "img": "assets/products/tpl-pn-puppy.webp",
-          "baby": true,
-          "az": {
-            "cat": "Şampun",
-            "name": "Puppy & Kitten Shampoo",
-            "desc": "Balalar üçün incə efir yağı əsaslı şampun; həssas qulluq üçün, silikon, SLS, paraben və mineral yağsız.",
-            "tags": [
-              "Puppy",
-              "Kitten"
-            ]
-          },
-          "ru": {
-            "cat": "Шампунь",
-            "name": "Puppy & Kitten Shampoo",
-            "desc": "Деликатный шампунь на эфирных маслах для щенков и котят; для бережного ухода, без силиконов, SLS, парабенов и минеральных масел.",
-            "tags": [
-              "Puppy",
-              "Kitten"
-            ]
-          },
-          "en": {
-            "cat": "Shampoo",
-            "name": "Puppy & Kitten Shampoo",
-            "desc": "Delicate essential-oil shampoo for puppies and kittens; for gentle care, no silicones, SLS, parabens or mineral oils.",
-            "tags": [
-              "Puppy",
-              "Kitten"
-            ]
-          }
-        },
-        {
-          "img": "assets/products/tpl-pn-puppy-cond.webp",
-          "baby": true,
-          "az": {
-            "cat": "Kondisioner",
-            "name": "Puppy & Kitten Conditioner",
-            "desc": "Balalar üçün incə efir yağı əsaslı kondisioner; həssas qulluq üçün, silikon, SLS, paraben və mineral yağsız.",
-            "tags": [
-              "Puppy",
-              "Kitten"
-            ]
-          },
-          "ru": {
-            "cat": "Кондиционер",
-            "name": "Puppy & Kitten Conditioner",
-            "desc": "Деликатный кондиционер на эфирных маслах для щенков и котят; для бережного ухода, без силиконов, SLS, парабенов и минеральных масел.",
-            "tags": [
-              "Puppy",
-              "Kitten"
-            ]
-          },
-          "en": {
-            "cat": "Conditioner",
-            "name": "Puppy & Kitten Conditioner",
-            "desc": "Delicate essential-oil conditioner for puppies and kittens; for gentle care, no silicones, SLS, parabens or mineral oils.",
-            "tags": [
-              "Puppy",
-              "Kitten"
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "group": {
         "az": "Pəncə və burun balzamları",
         "ru": "Бальзамы для лап и носа",
         "en": "Paw & nose balms"
@@ -2198,8 +2126,7 @@ const CATALOG_SECTIONS = {
   add("tpl", "both", "coat", {"az": "Pure Nature", "ru": "Pure Nature", "en": "Pure Nature"}, {"img": "assets/products/tpl-pn-elixir3.webp", "az": {"cat": "Eliksir", "name": "Calming Hair Elixir No. 3", "desc": "18 təbii aktiv komponentli sakitləşdirici eliksir — lavanda, nanə, çay ağacı və hindqozu yağları; qaşınan, qıcıqlanmış dərini sakitləşdirir və tükü nəmləndirir. 30 ml.", "tags": ["Eliksir", "Sakitləşdirici"]}, "ru": {"cat": "Эликсир", "name": "Calming Hair Elixir No. 3", "desc": "Успокаивающий эликсир с 18 натуральными активными компонентами — масла лаванды, мяты, чайного дерева и кокоса; снимает зуд и раздражение кожи, увлажняет шерсть. 30 мл.", "tags": ["Эликсир", "Успокаивающий"]}, "en": {"cat": "Elixir", "name": "Calming Hair Elixir No. 3", "desc": "Calming elixir with 18 natural active ingredients — lavender, peppermint, tea tree and coconut oils; soothes itchy, irritated skin and moisturises the coat. 30 ml.", "tags": ["Elixir", "Calming"]}});
   add("tpl", "both", "coat", {"az": "Pure Nature", "ru": "Pure Nature", "en": "Pure Nature"}, {"img": "assets/products/tpl-pn-elixir4.webp", "az": {"cat": "Eliksir", "name": "Energizing Hair Elixir No. 4", "desc": "16 təbii aktiv komponentli enerji verən eliksir — lavanda, sidr ağacı, evkalipt və rozmarin yağları; daha möhkəm və sıx tükün böyüməsini stimullaşdırır. 30 ml.", "tags": ["Eliksir", "Tük böyüməsi"]}, "ru": {"cat": "Эликсир", "name": "Energizing Hair Elixir No. 4", "desc": "Тонизирующий эликсир с 16 натуральными активными компонентами — масла лаванды, кедра, эвкалипта и розмарина; стимулирует рост более крепкой и густой шерсти. 30 мл.", "tags": ["Эликсир", "Рост шерсти"]}, "en": {"cat": "Elixir", "name": "Energizing Hair Elixir No. 4", "desc": "Energizing elixir with 16 natural active ingredients — lavender, cedarwood, eucalyptus and rosemary oils; stimulates the growth of a stronger, thicker coat. 30 ml.", "tags": ["Elixir", "Fur growth"]}});
   add("tpl", "both", "coat", {"az": "Ultra Natural Care", "ru": "Ultra Natural Care", "en": "Ultra Natural Care"}, {"img": "assets/products/tpl-un-keratin.webp", "az": {"cat": "Şampun · Step 2", "name": "Keratin & Gloss Shampoo", "desc": "Bütün tük tipləri üçün keratinli şampun; solğun və zədələnmiş tükə elastiklik və parıltı qaytarır, qırılmanın qarşısını alır. Keratin, pantenol və 7 bitki ilə, 96% təbii.", "tags": ["Şampun", "Keratin"]}, "ru": {"cat": "Шампунь · Step 2", "name": "Keratin & Gloss Shampoo", "desc": "Кератиновый шампунь для всех типов шерсти; возвращает эластичность и блеск тусклой, повреждённой шерсти, предотвращает ломкость. С кератином, пантенолом и 7 травами, 96% натуральных компонентов.", "tags": ["Шампунь", "Кератин"]}, "en": {"cat": "Shampoo · Step 2", "name": "Keratin & Gloss Shampoo", "desc": "Keratin shampoo for all coat types; restores elasticity and shine to a dull, damaged coat and prevents breakage. With keratin, panthenol and 7 herbs, 96% natural.", "tags": ["Shampoo", "Keratin"]}});
-  add("tpl", "both", "coat", {"az": "Ultra Natural Care", "ru": "Ultra Natural Care", "en": "Ultra Natural Care"}, {"img": "assets/products/tpl-un-claymask.webp", "az": {"cat": "Maska · Gil", "name": "Ultimate Repair Clay Mask", "desc": "Bütün tük tipləri üçün seolit və təbii gillərlə maska; çirki və artıq yağı təmizləyir, zədələnmiş dərini canlandırır, solğun tükü bərpa edir. 450 q.", "tags": ["Maska", "Gil"]}, "ru": {"cat": "Маска · Глина", "name": "Ultimate Repair Clay Mask", "desc": "Глиняная маска с цеолитом и натуральными глинами для всех типов шерсти; удаляет загрязнения и излишки жира, оживляет повреждённую кожу и тусклую шерсть. 450 г.", "tags": ["Маска", "Глина"]}, "en": {"cat": "Mask · Clay", "name": "Ultimate Repair Clay Mask", "desc": "Clay mask with zeolite and natural clays for all coat types; removes impurities and excess oil, revitalises damaged skin and restores a dull coat. 450 g.", "tags": ["Mask", "Clay"]}});
-  add("tpl", "both", "coat", {"az": "Derma Care", "ru": "Derma Care", "en": "Derma Care"}, {"img": "assets/products/tpl-dc-growth-cream.webp", "az": {"cat": "Krem · Step 3", "name": "Coat Growth Recovery Cream", "desc": "Kəhrəba efir yağı, qliserin, pantenol və kofeinli Derma Care kremi; zəifləmiş, zədələnmiş və ya tüksüz nahiyələri canlandırmağa kömək edir. 96% təbii, 75 ml.", "tags": ["Krem", "Tük böyüməsi"]}, "ru": {"cat": "Крем · Step 3", "name": "Coat Growth Recovery Cream", "desc": "Крем Derma Care с эфирным маслом янтаря, глицерином, пантенолом и кофеином; помогает восстановить ослабленные, повреждённые и облысевшие участки. 96% натуральных компонентов, 75 мл.", "tags": ["Крем", "Рост шерсти"]}, "en": {"cat": "Cream · Step 3", "name": "Coat Growth Recovery Cream", "desc": "Derma Care cream with amber essential oil, glycerin, panthenol and caffeine; helps revitalise weakened, damaged or bald coat areas. 96% natural, 75 ml.", "tags": ["Cream", "Coat growth"]}});
+  add("tpl", "both", "coat", {"az": "Gil maska — Ultimate Repair", "ru": "Глиняная маска — Ultimate Repair", "en": "Clay mask — Ultimate Repair"}, {"img": "assets/products/tpl-un-claymask.webp", "az": {"cat": "Maska · Gil", "name": "Ultimate Repair Clay Mask", "desc": "Bütün tük tipləri üçün seolit və təbii gillərlə maska; çirki və artıq yağı təmizləyir, zədələnmiş dərini canlandırır, solğun tükü bərpa edir. 450 q.", "tags": ["Maska", "Gil"]}, "ru": {"cat": "Маска · Глина", "name": "Ultimate Repair Clay Mask", "desc": "Глиняная маска с цеолитом и натуральными глинами для всех типов шерсти; удаляет загрязнения и излишки жира, оживляет повреждённую кожу и тусклую шерсть. 450 г.", "tags": ["Маска", "Глина"]}, "en": {"cat": "Mask · Clay", "name": "Ultimate Repair Clay Mask", "desc": "Clay mask with zeolite and natural clays for all coat types; removes impurities and excess oil, revitalises damaged skin and restores a dull coat. 450 g.", "tags": ["Mask", "Clay"]}});
   add("tpl", "both", "coat", {"az": "Gündəlik qulluq", "ru": "Ежедневный уход", "en": "Daily care"}, {"img": "assets/products/tpl-pn-powder.webp", "az": {"cat": "Toz", "name": "Skin Care Powder", "desc": "100% mikronlaşdırılmış seolitdən Pure Nature tozu; kiçik kəsik və cızıqlar üçün, məsələn dırnaq kəsimindən sonra; nəmi və dəri yağını hopdurur. Ələkli qapaq, 30 q.", "tags": ["Toz", "Dəri qulluğu"]}, "ru": {"cat": "Пудра", "name": "Skin Care Powder", "desc": "Пудра Pure Nature из 100% микронизированного цеолита для мелких порезов и царапин, например после стрижки когтей; впитывает влагу и кожный жир. С ситом-дозатором, 30 г.", "tags": ["Пудра", "Уход за кожей"]}, "en": {"cat": "Powder", "name": "Skin Care Powder", "desc": "Pure Nature powder of 100% micronised zeolite for minor cuts and scratches, e.g. after nail trimming; absorbs moisture and skin oil. With a sifter cap, 30 g.", "tags": ["Powder", "Skin care"]}});
   add("tpl", "both", "coat", {"az": "Gündəlik qulluq", "ru": "Ежедневный уход", "en": "Daily care"}, {"img": "assets/products/tpl-pn-wipes.webp", "az": {"cat": "Nəm salfetlər", "name": "Wet Wipes with Aloe Vera", "desc": "İt və pişiklərin tükünü və dərisini təmizləmək üçün aloe veralı Pure Nature nəm salfetləri; yaxalamaq lazım deyil, spirtsiz və boyasız, bağlanan qablaşdırma. 40 əd.", "tags": ["Salfet", "Aloe vera"]}, "ru": {"cat": "Влажные салфетки", "name": "Wet Wipes with Aloe Vera", "desc": "Влажные салфетки Pure Nature с алоэ вера для очищения шерсти и кожи собак и кошек; без смывания, без спирта и красителей, закрывающаяся упаковка. 40 шт.", "tags": ["Салфетки", "Алоэ вера"]}, "en": {"cat": "Wet wipes", "name": "Wet Wipes with Aloe Vera", "desc": "Pure Nature wet wipes with aloe vera for cleaning the coat and skin of dogs and cats; no rinsing, alcohol- and dye-free, resealable pack. 40 pcs.", "tags": ["Wipes", "Aloe vera"]}});
 })();

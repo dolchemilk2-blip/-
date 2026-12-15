@@ -1543,6 +1543,439 @@ const TPL_SYSTEMS = [
   },
   {
     "tag": {
+      "az": "Tauro Pro Line · Pure Nature",
+      "ru": "Tauro Pro Line · Pure Nature",
+      "en": "Tauro Pro Line · Pure Nature"
+    },
+    "title": {
+      "az": "Balalar üçün — Puppy & Kitten · Step 1·2·3",
+      "ru": "Для щенков и котят — Puppy & Kitten · Step 1·2·3",
+      "en": "For puppies & kittens — Puppy & Kitten · Step 1·2·3"
+    },
+    "intro": {
+      "az": "6 həftəlikdən küçük və pişik balaları üçün yumşaq üçmərhələli qulluq — ilk çimizdirmələr üçün. Balanın dərisi yetkin heyvanınkından daha nazik və həssasdır, buna görə vasitələr incə yuyur, nəmləndirir, tükü yumşaq və pırpız edir, çimizdirmə isə sakit keçir. Bütün tük tipləri üçün, o cümlədən yumşaq və dolaşmağa meylli tük üçün.",
+      "ru": "Мягкий трёхэтапный уход для щенков и котят с 6 недель — для самых первых купаний. Кожа малыша тоньше и чувствительнее, чем у взрослого питомца, поэтому средства моют деликатно, увлажняют и делают шерсть мягкой и пушистой, а купание — спокойным. Для всех типов шерсти, в том числе мягкой и склонной к спутыванию.",
+      "en": "Gentle three-step care for puppies and kittens from 6 weeks of age — for their very first baths. A young pet's skin is thinner and more sensitive than an adult's, so the products cleanse delicately, moisturise and leave the coat soft and fluffy, making bath time calm. For all coat types, including soft, delicate coats prone to tangling."
+    },
+    "note": {
+      "az": "Step 1 — Herbal Detox Shampoo dərini və tükü dərindən təmizləyir, Step 2 — Puppy & Kitten şampunu incə yuyur və qidalandırır, Step 3 — Puppy & Kitten kondisioneri nəmi bərpa edir və daranmanı asanlaşdırır. Şampunu ayrıca da istifadə etmək olar.",
+      "ru": "Step 1 — Herbal Detox Shampoo тщательно очищает кожу и шерсть, Step 2 — шампунь Puppy & Kitten мягко моет и питает, Step 3 — кондиционер Puppy & Kitten возвращает влагу и облегчает расчёсывание. Шампунь можно использовать и отдельно.",
+      "en": "Step 1 — Herbal Detox Shampoo thoroughly cleanses the skin and coat, Step 2 — Puppy & Kitten Shampoo gently washes and nourishes, Step 3 — Puppy & Kitten Conditioner restores moisture and makes combing easier. The shampoo can also be used on its own."
+    },
+    "badges": {
+      "az": [
+        "6 həftəlikdən",
+        "Silikonsuz",
+        "SLS və parabensiz",
+        "96–97% təbii tərkib"
+      ],
+      "ru": [
+        "С 6 недель",
+        "Без силиконов",
+        "Без SLS и парабенов",
+        "96–97% натуральных компонентов"
+      ],
+      "en": [
+        "From 6 weeks",
+        "Silicone-free",
+        "SLS- & paraben-free",
+        "96–97% natural ingredients"
+      ]
+    },
+    "steps": [
+      {
+        "step": 1,
+        "color": "#5aa46a",
+        "img": "assets/products/tpl-pn-detox.webp",
+        "short": {
+          "az": "Yuyur və dərindən təmizləyir — çirki, yağı və qoxunu aparır.",
+          "ru": "Моет и глубоко очищает — убирает грязь, жир и запах.",
+          "en": "Washes and deep-cleans — removes dirt, grease and odour."
+        },
+        "item": {
+          "emoji": "🌿",
+          "img": "assets/products/tpl-pn-detox.webp",
+          "az": {
+            "cat": "Pure Nature · STEP 1",
+            "name": "Herbal Detox Shampoo",
+            "desc": "Addım 1 — dərin təmizləmə. Pure Nature peşəkar qulluğunun birinci mərhələsi.",
+            "sections": [
+              {
+                "title": "Kimə uyğundur",
+                "list": [
+                  "Həssas dəri",
+                  "Qıcıqlanma",
+                  "Qızartı",
+                  "Pullanma",
+                  "Kəpək",
+                  "Yağlı dəri",
+                  "Peşəkar qulluqdan əvvəl tükün hazırlanması"
+                ]
+              },
+              {
+                "title": "Tük tipi",
+                "list": [
+                  "Qısa",
+                  "Orta",
+                  "Uzun",
+                  "Düz",
+                  "Qıvrım",
+                  "Sərt"
+                ]
+              },
+              {
+                "title": "Təsvir",
+                "text": "Peşəkar qulluğun birinci mərhələsi. Şampun dəri və tükü çirkdən, dəri yağından, kosmetika qalıqlarından və xoşagəlməz qoxulardan dərindən təmizləyir. Təbii bitki tərkibləri sayəsində dərini onun təbii balansını pozmadan yumşaq təmizləyir və tükü növbəti mərhələlərə hazırlayır."
+              },
+              {
+                "title": "İstifadə qaydası",
+                "text": "Şampunu su ilə 1:10 nisbətində qarışdırın. Güclü çirklənmə və ya yüksək yağlılıqda 1:5 tövsiyə olunur. Nəm tükə çəkin, masaj hərəkətləri ilə yaxşı köpükləndirin, 3–5 dəqiqə saxlayın və ilıq su ilə diqqətlə yuyun."
+              }
+            ],
+            "tags": [
+              "Detoks",
+              "Dərin təmizləmə",
+              "Step 1"
+            ]
+          },
+          "ru": {
+            "cat": "Pure Nature · STEP 1",
+            "name": "Herbal Detox Shampoo",
+            "desc": "Шаг 1 — глубокое очищение. Первый этап профессионального ухода Pure Nature.",
+            "sections": [
+              {
+                "title": "Кому подходит",
+                "list": [
+                  "Чувствительная кожа",
+                  "Раздражение",
+                  "Покраснение",
+                  "Шелушение",
+                  "Перхоть",
+                  "Жирная кожа",
+                  "Подготовка шерсти перед профессиональным уходом"
+                ]
+              },
+              {
+                "title": "Тип шерсти",
+                "list": [
+                  "Короткая",
+                  "Средняя",
+                  "Длинная",
+                  "Прямая",
+                  "Кудрявая",
+                  "Жёсткая"
+                ]
+              },
+              {
+                "title": "Описание",
+                "text": "Первый этап профессионального ухода. Шампунь глубоко очищает кожу и шерсть от загрязнений, кожного жира, остатков косметики и неприятных запахов. Благодаря натуральным растительным компонентам мягко очищает кожу, не нарушая её естественный баланс, и подготавливает шерсть к последующим этапам ухода."
+              },
+              {
+                "title": "Способ применения",
+                "text": "Развести шампунь водой в пропорции 1:10. При сильных загрязнениях или повышенной жирности кожи рекомендуется 1:5. Нанести на влажную шерсть, хорошо вспенить массажными движениями, оставить на 3–5 минут и тщательно смыть тёплой водой."
+              }
+            ],
+            "tags": [
+              "Детокс",
+              "Глубокое очищение",
+              "Step 1"
+            ]
+          },
+          "en": {
+            "cat": "Pure Nature · STEP 1",
+            "name": "Herbal Detox Shampoo",
+            "desc": "Step 1 — deep cleansing. The first stage of Pure Nature professional care.",
+            "sections": [
+              {
+                "title": "Who it's for",
+                "list": [
+                  "Sensitive skin",
+                  "Irritation",
+                  "Redness",
+                  "Flaking",
+                  "Dandruff",
+                  "Oily skin",
+                  "Prepping the coat before professional grooming"
+                ]
+              },
+              {
+                "title": "Coat type",
+                "list": [
+                  "Short",
+                  "Medium",
+                  "Long",
+                  "Straight",
+                  "Curly",
+                  "Wiry"
+                ]
+              },
+              {
+                "title": "Description",
+                "text": "The first stage of professional care. The shampoo deeply cleanses skin and coat of dirt, sebum, cosmetic residue and unpleasant odours. Thanks to natural plant-based ingredients it gently cleanses the skin without disturbing its natural balance and prepares the coat for the following steps."
+              },
+              {
+                "title": "How to use",
+                "text": "Dilute the shampoo with water at a ratio of 1:10. For heavy soiling or very oily skin, 1:5 is recommended. Apply to wet coat, lather well with massaging movements, leave for 3–5 minutes and rinse thoroughly with warm water."
+              }
+            ],
+            "tags": [
+              "Detox",
+              "Deep cleanse",
+              "Step 1"
+            ]
+          }
+        }
+      },
+      {
+        "step": 2,
+        "color": "#d4a62a",
+        "img": "assets/products/tpl-pn-puppy-cut.webp",
+        "short": {
+          "az": "İncə dərini yumşaq yuyur və qidalandırır — tük yumşaq və pırpız olur.",
+          "ru": "Мягко моет и питает нежную кожу — шерсть мягкая и пушистая.",
+          "en": "Gently washes and nourishes delicate skin — a soft, fluffy coat."
+        },
+        "item": {
+          "emoji": "🐾",
+          "img": "assets/products/tpl-pn-puppy-cut.webp",
+          "baby": true,
+          "az": {
+            "cat": "Pure Nature · STEP 2",
+            "name": "Puppy & Kitten Shampoo",
+            "desc": "Addım 2 — incə yuma. 6 həftəlikdən küçük və pişik balaları üçün.",
+            "sections": [
+              {
+                "title": "Kimə uyğundur",
+                "list": [
+                  "6 həftəlikdən balalar",
+                  "İlk çimizdirmələr",
+                  "İncə, həssas dəri",
+                  "Dolaşmağa meylli yumşaq tük"
+                ]
+              },
+              {
+                "title": "Tük tipi",
+                "list": [
+                  "Bütün tük tipləri",
+                  "Bütün rənglər"
+                ]
+              },
+              {
+                "title": "Təsvir",
+                "text": "Şampun xüsusi olaraq küçük və pişik balaları üçün hazırlanıb və ilk çimizdirmələr üçün uyğundur. Hindqozu və bitki mənşəli yumşaq yuyucu komponentlər qatı kremli köpük yaradır, aloe vera, kalendula və allantoin dəriyə incə qulluq edir, günəbaxan və soya yağları tükü ipək kimi yumşaq edir. Zərif ətir — çobanyastığı, şirin portağal, bal mirti və lavanda. Çimizdirmədən sonra tük yumşaq və pırpız olur, az elektriklənir və asan daranır. Tərkibin 97%-i təbii mənşəlidir."
+              },
+              {
+                "title": "İstifadə qaydası",
+                "text": "Step 1-dən sonra şampunu yaş tükə çəkin, köpükləndirin, yüngülcə masaj edin və ilıq su ilə diqqətlə yuyun. Sonra — Step 3 kondisioneri. Şampunu ayrıca da istifadə etmək olar."
+              }
+            ],
+            "tags": [
+              "Puppy",
+              "Kitten",
+              "Step 2"
+            ]
+          },
+          "ru": {
+            "cat": "Pure Nature · STEP 2",
+            "name": "Puppy & Kitten Shampoo",
+            "desc": "Шаг 2 — бережное мытьё. Для щенков и котят с 6 недель.",
+            "sections": [
+              {
+                "title": "Кому подходит",
+                "list": [
+                  "Щенки и котята с 6 недель",
+                  "Первые купания",
+                  "Нежная чувствительная кожа",
+                  "Мягкая шерсть, склонная к спутыванию"
+                ]
+              },
+              {
+                "title": "Тип шерсти",
+                "list": [
+                  "Все типы шерсти",
+                  "Все окрасы"
+                ]
+              },
+              {
+                "title": "Описание",
+                "text": "Шампунь создан специально для щенков и котят и подходит для самых первых купаний. Мягкие моющие компоненты из кокоса и растений дают густую кремовую пену, алоэ вера, календула и аллантоин бережно ухаживают за кожей, масла подсолнечника и сои делают шерсть шелковистой. Деликатный аромат — ромашка, сладкий апельсин, медовый мирт и лаванда. После купания шерсть мягкая, пушистая, меньше электризуется и легко расчёсывается. 97% компонентов натурального происхождения."
+              },
+              {
+                "title": "Способ применения",
+                "text": "После Step 1 нанести шампунь на влажную шерсть, вспенить, мягко помассировать и тщательно смыть тёплой водой. Затем — кондиционер Step 3. Шампунь можно использовать и отдельно."
+              }
+            ],
+            "tags": [
+              "Puppy",
+              "Kitten",
+              "Step 2"
+            ]
+          },
+          "en": {
+            "cat": "Pure Nature · STEP 2",
+            "name": "Puppy & Kitten Shampoo",
+            "desc": "Step 2 — gentle washing. For puppies and kittens from 6 weeks.",
+            "sections": [
+              {
+                "title": "Who it's for",
+                "list": [
+                  "Puppies and kittens from 6 weeks",
+                  "First baths",
+                  "Delicate, sensitive skin",
+                  "Soft coat prone to tangling"
+                ]
+              },
+              {
+                "title": "Coat type",
+                "list": [
+                  "All coat types",
+                  "All colours"
+                ]
+              },
+              {
+                "title": "Description",
+                "text": "Specially formulated for puppies and kittens and ideal for their very first baths. Mild coconut- and plant-derived cleansers create a rich, creamy lather, aloe vera, calendula and allantoin gently care for the skin, and sunflower and soybean oils leave the coat silky-soft. A delicate scent of Roman chamomile, sweet orange, honey myrtle and lavender. After bathing the coat is soft, fluffy, less static and easy to comb. 97% ingredients of natural origin."
+              },
+              {
+                "title": "How to use",
+                "text": "After Step 1, apply the shampoo to the wet coat, work into a lather, massage gently and rinse thoroughly with warm water. Follow with the Step 3 conditioner. The shampoo can also be used on its own."
+              }
+            ],
+            "tags": [
+              "Puppy",
+              "Kitten",
+              "Step 2"
+            ]
+          }
+        }
+      },
+      {
+        "step": 3,
+        "color": "#dfb83c",
+        "img": "assets/products/tpl-pn-puppy-cond-cut.webp",
+        "short": {
+          "az": "Nəmi bərpa edir — dəri sakit, tük asan daranır.",
+          "ru": "Возвращает влагу — кожа спокойная, шерсть легко расчёсывается.",
+          "en": "Restores moisture — calm skin and a coat that combs easily."
+        },
+        "item": {
+          "emoji": "🐾",
+          "img": "assets/products/tpl-pn-puppy-cond-cut.webp",
+          "baby": true,
+          "az": {
+            "cat": "Pure Nature · STEP 3",
+            "name": "Puppy & Kitten Conditioner",
+            "desc": "Addım 3 — nəmin bərpası. 6 həftəlikdən balalar üçün yüngül kondisioner.",
+            "sections": [
+              {
+                "title": "Kimə uyğundur",
+                "list": [
+                  "6 həftəlikdən balalar",
+                  "Nazik, həssas dəri",
+                  "Yumadan sonra quruluq",
+                  "Tükün dolaşması"
+                ]
+              },
+              {
+                "title": "Tük tipi",
+                "list": [
+                  "Bütün tük tipləri",
+                  "Bütün rənglər"
+                ]
+              },
+              {
+                "title": "Təsvir",
+                "text": "Balaya ilk qulluq üçün yüngül kondisioner: gənc heyvanın dərisi yetkin heyvanınkından daha nazik və həssasdır. Aloe vera, çobanyastığı və kalendula dəriyə incə qulluq edir, qliserin və pantenol nəmi saxlayır və dərinin qoruyucu baryerini dəstəkləyir, soya, günəbaxan və jojoba yağları tükü ağırlaşdırmadan dərini yumşaldır. Portağal və lavanda ətri. Tük yumşaq olur və asan daranır — bala qulluğa xoşagəlməz hisslər olmadan alışır. Tərkibin 96%-i təbii mənşəlidir."
+              },
+              {
+                "title": "İstifadə qaydası",
+                "text": "Şampundan sonra kondisioneri su ilə 1:10 nisbətində durulaşdırın, tükə yüngülcə hopdurun və masaj edin. Təxminən 3 dəqiqədən sonra darayın və ilıq su ilə diqqətlə yuyun."
+              }
+            ],
+            "tags": [
+              "Puppy",
+              "Kitten",
+              "Step 3"
+            ]
+          },
+          "ru": {
+            "cat": "Pure Nature · STEP 3",
+            "name": "Puppy & Kitten Conditioner",
+            "desc": "Шаг 3 — возвращает влагу. Лёгкий кондиционер для малышей с 6 недель.",
+            "sections": [
+              {
+                "title": "Кому подходит",
+                "list": [
+                  "Щенки и котята с 6 недель",
+                  "Тонкая чувствительная кожа",
+                  "Сухость после мытья",
+                  "Спутывание шерсти"
+                ]
+              },
+              {
+                "title": "Тип шерсти",
+                "list": [
+                  "Все типы шерсти",
+                  "Все окрасы"
+                ]
+              },
+              {
+                "title": "Описание",
+                "text": "Лёгкий кондиционер для первого ухода за малышом: кожа молодого питомца тоньше и чувствительнее, чем у взрослого. Алоэ вера, ромашка и календула бережно ухаживают за кожей, глицерин и пантенол удерживают влагу и поддерживают защитный барьер кожи, масла сои, подсолнечника и жожоба смягчают кожу, не утяжеляя шерсть. Аромат апельсина и лаванды. Шерсть мягкая и легко расчёсывается — малыш привыкает к уходу без неприятных ощущений. 96% компонентов натурального происхождения."
+              },
+              {
+                "title": "Способ применения",
+                "text": "После шампуня развести кондиционер водой 1:10, мягко втереть в шерсть и помассировать. Примерно через 3 минуты расчесать и тщательно смыть тёплой водой."
+              }
+            ],
+            "tags": [
+              "Puppy",
+              "Kitten",
+              "Step 3"
+            ]
+          },
+          "en": {
+            "cat": "Pure Nature · STEP 3",
+            "name": "Puppy & Kitten Conditioner",
+            "desc": "Step 3 — restores moisture. A light conditioner for young pets from 6 weeks.",
+            "sections": [
+              {
+                "title": "Who it's for",
+                "list": [
+                  "Puppies and kittens from 6 weeks",
+                  "Thin, sensitive skin",
+                  "Dryness after washing",
+                  "Tangling"
+                ]
+              },
+              {
+                "title": "Coat type",
+                "list": [
+                  "All coat types",
+                  "All colours"
+                ]
+              },
+              {
+                "title": "Description",
+                "text": "A light conditioner for a young pet's first grooming: their skin is thinner and more sensitive than an adult's. Aloe vera, chamomile and calendula gently care for the skin, glycerin and panthenol retain moisture and support the skin's protective barrier, and soybean, sunflower and jojoba oils soften the skin without weighing the coat down. An orange and lavender scent. The coat is soft and easy to comb, so the young pet gets used to grooming without unpleasant sensations. 96% ingredients of natural origin."
+              },
+              {
+                "title": "How to use",
+                "text": "After the shampoo, dilute the conditioner with water 1:10, gently work it into the coat and massage. Comb through after about 3 minutes and rinse thoroughly with warm water."
+              }
+            ],
+            "tags": [
+              "Puppy",
+              "Kitten",
+              "Step 3"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "tag": {
       "az": "Tauro Pro Line · White Coat",
       "ru": "Tauro Pro Line · White Coat",
       "en": "Tauro Pro Line · White Coat"
@@ -2767,18 +3200,18 @@ const TPL_SYSTEMS = [
     },
     "title": {
       "az": "Tük tökülməyə qarşı və tük böyüməsi üçün",
-      "ru": "Против выпадения и для роста шерсти — Fur Growth · Step 1·2·3",
-      "en": "Anti-shedding & fur-growth system — Step 1·2·3"
+      "ru": "Против выпадения и для роста шерсти — Fur Growth · Step 1–4",
+      "en": "Anti-shedding & fur-growth system — Step 1–4"
     },
     "intro": {
-      "az": "Alopesiya (tükün tökülməsi), həddindən artıq tük tökülməsi, kövrəklik və yavaş tük böyüməsindən əziyyət çəkən it və pişiklər üçün xüsusi hazırlanmış peşəkar üçmərhələli baxım sistemi. Kompleks tük follikullarını gücləndirməyə kömək edir, dərinin vəziyyətini yaxşılaşdırır, yeni tükün böyüməsini stimullaşdırır və tük örtüyünün sıxlığını və həcmini bərpa etməyə kömək edir. Bütün cinsdən olan it və pişiklər üçün uyğundur.",
-      "ru": "Профессиональная трехэтапная система ухода, разработанная специально для собак и кошек, страдающих алопецией (облысением), чрезмерной линькой, ломкостью и замедленным ростом шерсти. Комплекс способствует укреплению волосяных фолликулов, улучшает состояние кожи, стимулирует рост новой шерсти и помогает восстановить густоту и объем шерстного покрова. Подходит для собак и кошек всех пород.",
-      "en": "A professional three-step care system developed specifically for dogs and cats suffering from alopecia (baldness), excessive shedding, brittleness and slow fur growth. The system helps strengthen the hair follicles, improves skin condition, stimulates the growth of new fur and helps restore the density and volume of the coat. Suitable for dogs and cats of all breeds."
+      "az": "Alopesiya (tükün tökülməsi), həddindən artıq tük tökülməsi, kövrəklik və yavaş tük böyüməsindən əziyyət çəkən it və pişiklər üçün xüsusi hazırlanmış peşəkar dördmərhələli baxım sistemi. Kompleks tük follikullarını gücləndirməyə kömək edir, dərinin vəziyyətini yaxşılaşdırır, yeni tükün böyüməsini stimullaşdırır və tük örtüyünün sıxlığını və həcmini bərpa etməyə kömək edir. Bütün cinsdən olan it və pişiklər üçün uyğundur.",
+      "ru": "Профессиональная четырёхэтапная система ухода, разработанная специально для собак и кошек, страдающих алопецией (облысением), чрезмерной линькой, ломкостью и замедленным ростом шерсти. Комплекс способствует укреплению волосяных фолликулов, улучшает состояние кожи, стимулирует рост новой шерсти и помогает восстановить густоту и объем шерстного покрова. Подходит для собак и кошек всех пород.",
+      "en": "A professional four-step care system developed specifically for dogs and cats suffering from alopecia (baldness), excessive shedding, brittleness and slow fur growth. The system helps strengthen the hair follicles, improves skin condition, stimulates the growth of new fur and helps restore the density and volume of the coat. Suitable for dogs and cats of all breeds."
     },
     "note": {
-      "az": "Fur Growth kompleksi alopesiyanın, ocaqlı keçəlliyin, həddindən artıq tük tökülməsinin, yavaş tük böyüməsinin ilk əlamətlərində, həmçinin xəstəliklərdən və qırxımdan sonra tövsiyə olunur. Ən yaxşı nəticəyə nail olmaq üçün kompleksin hər üç mərhələsindən istifadə etmək və çimizdirmələr arasında yuyulmayan kondisionerdən müntəzəm istifadə etmək tövsiyə olunur. Vacibdir: əgər tükün tökülməsi hər hansı bir xəstəliklə bağlıdırsa, mütləq baytar həkimi ilə məsləhətləşin.",
-      "ru": "Комплекс Fur Growth рекомендуется при первых признаках алопеции, очагового облысения, чрезмерной линьки, замедленного роста шерсти и после заболеваний или стрижек. Для достижения наилучшего результата рекомендуется использовать все три этапа комплекса и регулярно применять несмываемый кондиционер между купаниями. Важно: если выпадение шерсти связано с заболеванием, обязательно проконсультируйтесь с ветеринаром.",
-      "en": "The Fur Growth system is recommended at the first signs of alopecia, patchy baldness, excessive shedding, slow fur growth, and after illness or grooming. For the best result, we recommend using all three steps of the system and regularly applying the leave-in conditioner between baths. Important: if the shedding is related to an underlying illness, be sure to consult a veterinarian."
+      "az": "Fur Growth kompleksi alopesiyanın, ocaqlı keçəlliyin, həddindən artıq tük tökülməsinin, yavaş tük böyüməsinin ilk əlamətlərində, həmçinin xəstəliklərdən və qırxımdan sonra tövsiyə olunur. Ən yaxşı nəticəyə nail olmaq üçün kompleksin bütün mərhələlərindən istifadə etmək və çimizdirmələr arasında yuyulmayan kondisionerdən müntəzəm istifadə etmək tövsiyə olunur. Vacibdir: əgər tükün tökülməsi hər hansı bir xəstəliklə bağlıdırsa, mütləq baytar həkimi ilə məsləhətləşin.",
+      "ru": "Комплекс Fur Growth рекомендуется при первых признаках алопеции, очагового облысения, чрезмерной линьки, замедленного роста шерсти и после заболеваний или стрижек. Для достижения наилучшего результата рекомендуется использовать все этапы комплекса и регулярно применять несмываемый кондиционер между купаниями. Важно: если выпадение шерсти связано с заболеванием, обязательно проконсультируйтесь с ветеринаром.",
+      "en": "The Fur Growth system is recommended at the first signs of alopecia, patchy baldness, excessive shedding, slow fur growth, and after illness or grooming. For the best result, we recommend using all steps of the system and regularly applying the leave-in conditioner between baths. Important: if the shedding is related to an underlying illness, be sure to consult a veterinarian."
     },
     "badges": {
       "az": [
@@ -3187,6 +3620,128 @@ const TPL_SYSTEMS = [
               "Nourishment",
               "Moisturizing",
               "Anti-brittleness"
+            ]
+          }
+        }
+      },
+      {
+        "step": 4,
+        "color": "#bf6f5f",
+        "img": "assets/products/tpl-dc-growth-cream-cut.webp",
+        "short": {
+          "az": "Tükün yenidən çıxdığı nahiyələrə nöqtəvi qulluq — yuyulmur.",
+          "ru": "Точечный уход за участками, где шерсть отрастает, — не смывается.",
+          "en": "Targeted care where the coat is regrowing — leave-in, no rinsing."
+        },
+        "item": {
+          "emoji": "🧴",
+          "img": "assets/products/tpl-dc-growth-cream-cut.webp",
+          "az": {
+            "cat": "Derma Care · STEP 4",
+            "name": "Coat Growth Recovery Cream",
+            "desc": "Addım 4 — nöqtəvi qulluq. Tükün yenidən çıxdığı nahiyələr üçün yuyulmayan krem.",
+            "sections": [
+              {
+                "title": "Kimə uyğundur",
+                "list": [
+                  "Tük tökülməsi",
+                  "Qırxımdan sonra yenidən çıxan tük",
+                  "Zəifləmiş və seyrəlmiş nahiyələr",
+                  "Həssas dəri",
+                  "Çimizdirmələr arasında qulluq"
+                ]
+              },
+              {
+                "title": "Tük tipi",
+                "list": [
+                  "Bütün tük tipləri"
+                ]
+              },
+              {
+                "title": "Təsvir",
+                "text": "İt və pişiklər üçün yuyulmayan Derma Care kremi — tük tökülməsi zamanı həssas dəriyə və yenidən çıxan tükə qulluq üçün. Qatı teksturası axmır və çəkildiyi yerdə qalır, buna görə kiçik nahiyələrə dəqiq çəkmək rahatdır. Kofein dəriyə və tük köklərinə qulluq edir, kəhrəba yağı dərini yumşaq saxlayır, hindqozu yağı tükün möhkəmliyini və elastikliyini qoruyur, E vitamini və qliserin dərinin elastikliyini və nəmini saxlayır; 15 efir yağı. Silikon və parabensiz, tərkibin 96%-i təbii mənşəlidir. Kosmetik vasitədir, dərman deyil."
+              },
+              {
+                "title": "İstifadə qaydası",
+                "text": "Kremi nazik qatla birbaşa problemli nahiyənin dərisinə çəkin — çimizdirmədən sonra (Step 3-dən sonra) və ya çimizdirmələr arasında. Yumayın."
+              }
+            ],
+            "tags": [
+              "Krem",
+              "Tük böyüməsi",
+              "Step 4"
+            ]
+          },
+          "ru": {
+            "cat": "Derma Care · STEP 4",
+            "name": "Coat Growth Recovery Cream",
+            "desc": "Шаг 4 — точечный уход. Несмываемый крем для участков, где шерсть отрастает.",
+            "sections": [
+              {
+                "title": "Кому подходит",
+                "list": [
+                  "Линька",
+                  "Отрастающая шерсть после стрижки",
+                  "Ослабленные и поредевшие участки",
+                  "Чувствительная кожа",
+                  "Уход между купаниями"
+                ]
+              },
+              {
+                "title": "Тип шерсти",
+                "list": [
+                  "Все типы шерсти"
+                ]
+              },
+              {
+                "title": "Описание",
+                "text": "Несмываемый крем Derma Care для собак и кошек — уход за чувствительной кожей и отрастающей шерстью во время линьки. Плотная текстура не растекается и остаётся точно там, где нанесена, поэтому крем удобно наносить на небольшие участки. Кофеин ухаживает за кожей и корнями волос, масло янтаря делает кожу мягкой, кокосовое масло поддерживает прочность и эластичность волоса, витамин Е и глицерин сохраняют упругость и влагу кожи; 15 эфирных масел. Без силиконов и парабенов, 96% компонентов натурального происхождения. Косметическое средство, не лекарство."
+              },
+              {
+                "title": "Способ применения",
+                "text": "Нанести тонкий слой крема прямо на кожу проблемного участка — после купания (после Step 3) или между купаниями. Не смывать."
+              }
+            ],
+            "tags": [
+              "Крем",
+              "Рост шерсти",
+              "Step 4"
+            ]
+          },
+          "en": {
+            "cat": "Derma Care · STEP 4",
+            "name": "Coat Growth Recovery Cream",
+            "desc": "Step 4 — targeted care. A leave-in cream for areas where the coat is regrowing.",
+            "sections": [
+              {
+                "title": "Who it's for",
+                "list": [
+                  "Shedding",
+                  "Coat regrowing after clipping",
+                  "Weakened, thinning areas",
+                  "Sensitive skin",
+                  "Care between baths"
+                ]
+              },
+              {
+                "title": "Coat type",
+                "list": [
+                  "All coat types"
+                ]
+              },
+              {
+                "title": "Description",
+                "text": "A leave-in Derma Care cream for dogs and cats that cares for sensitive skin and regrowing coat during shedding. The rich texture does not run and stays exactly where it is applied, so it is easy to apply precisely to small areas. Caffeine cares for the skin and hair roots, amber oil keeps the skin soft, coconut oil helps maintain hair strength and elasticity, and vitamin E and glycerin keep the skin supple and hydrated; 15 essential oils. Silicone- and paraben-free, 96% ingredients of natural origin. A cosmetic care product, not a medicine."
+              },
+              {
+                "title": "How to use",
+                "text": "Spread a thin layer directly onto the skin of the problem area — after bathing (after Step 3) or between baths. No rinsing required."
+              }
+            ],
+            "tags": [
+              "Cream",
+              "Coat growth",
+              "Step 4"
             ]
           }
         }
