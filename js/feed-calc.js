@@ -10,8 +10,10 @@
       [30, 40, 317, 393], [40, 50, 393, 464], [50, 60, 464, 532], [60, 70, 532, 598], [70, 80, 598, 660]],
     cats: [[2, 3, 30, 45], [3, 4, 45, 55], [4, 5, 55, 65], [5, 6, 65, 75], [6, 7, 75, 85], [7, 8, 85, 95]]
   };
-  // шкала веса везде до 10 кг (и с официальной таблицей тоже); выше конца таблицы доза — по обменной массе (w^0.75)
-  const MAX_KG = 10;
+  // шкала веса до 10 кг; у кормов для всех пород (таблица товара идёт дальше 15 кг) — до 60 кг.
+  // Выше конца таблицы доза — по обменной массе (w^0.75)
+  const MAX_KG = 10, BIG_KG = 60, BIG_DEF = 10;
+  const isBig = t => !!(t && t.length && t[t.length - 1][1] > 15);
   const RANGE = { dogs: { min: 2, def: 5 }, cats: { min: 2, def: 4 } };
   const PACKS = { dogs: [1.5, 2, 7.5, 10, 12, 15], cats: [2, 7, 15] };
   const I18N = {
@@ -104,11 +106,13 @@
     const jrTable = () => st.junior[months.slice().reverse().find(x => x <= st.m) || months[0]];
     const rangeOf = sp => {
       if (st.junior) {
-        const t = st.junior[months[0]], lo = t[0][0], hi = Math.max(lo + 1, Math.min(MAX_KG, t[t.length - 1][1]));
-        return { min: lo, max: hi, step: 0.1, def: Math.min(hi, Math.max(lo, RANGE[sp].def)) };
+        const t = st.junior[months[0]], big = isBig(t), lo = t[0][0];
+        const hi = big ? BIG_KG : Math.max(lo + 1, Math.min(MAX_KG, t[t.length - 1][1]));
+        return { min: lo, max: hi, step: 0.1, def: Math.min(hi, Math.max(lo, big ? BIG_DEF : RANGE[sp].def)) };
       }
-      const lo = Math.min(st.table ? st.table[0][0] : RANGE[sp].min, MAX_KG - 1);
-      return { min: lo, max: MAX_KG, step: 0.1, def: Math.min(MAX_KG, Math.max(lo, RANGE[sp].def)) };
+      const big = isBig(st.table), max = big ? BIG_KG : MAX_KG;
+      const lo = Math.min(st.table ? st.table[0][0] : RANGE[sp].min, max - 1);
+      return { min: lo, max, step: 0.1, def: Math.min(max, Math.max(lo, big ? BIG_DEF : RANGE[sp].def)) };
     };
     host.classList.add('fcalc');
     host.innerHTML = `
