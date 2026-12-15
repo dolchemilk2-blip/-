@@ -13589,7 +13589,6 @@ const NP_OFFICIAL = {
   "url": "/product/dry-food-for-junior-all-breed-dogs-with-lamb/",
   "sku": null,
   "packs": [
-   "500 g",
    "2 kg",
    "7.5 kg"
   ],
