@@ -1274,12 +1274,14 @@ function sectionParts(s, brand, lang, dict, mk, o) {
     // NP / Araton — короткое имя: «Prime», «Superior Care» (раздел над рядом и так называется «Паучи», «Ветдиета»),
     // «Сухой корм»; Tauro / Misoko — полное имя группы
     const name = named ? shortGroupLabel(g, lang).replace(/^[^\p{L}\p{N}]+/u, '') : fullName(g);
-    rows.push({ title: name, n: items.length, html: cards(g, items) });
+    // g.note — короткий текст под заголовком группы (напр. подгузники Misoko: чем они лучше)
+    const note = g.note ? (g.note[lang] || g.note.ru || '') : '';
+    rows.push({ title: name, n: items.length, html: cards(g, items), note });
   });
   if (oneRow && oneRow.n) rows.push({ title: '', n: oneRow.n, html: oneRow.html });
   // Небольшие группы (1–4 товара) не стоят полупустыми рядами: если их в разделе две и больше, они идут одним
   // блоком (на месте первой из них), у каждой свой заголовок
-  const small = rows.filter(r => r.title && r.n <= PACK_MAX);
+  const small = rows.filter(r => r.title && r.n <= PACK_MAX && !r.note);
   if (small.length > 1) {
     const at = rows.indexOf(small[0]);
     const rest = rows.filter(r => small.indexOf(r) < 0);
@@ -1290,7 +1292,8 @@ function sectionParts(s, brand, lang, dict, mk, o) {
   // ряды сразу сеткой. Ряд в разделе один — кнопка стоит в заголовке раздела.
   const solo = currentSection !== 'all';
   const single = rows.length === 1;
-  rows.forEach(r => blocks.push(r.pack ? packHtml(r.pack) : (single ? '' : shelfHead(r.title, r.n, solo)) + railHtml(r.html, false, solo)));
+  rows.forEach(r => blocks.push(r.pack ? packHtml(r.pack) : (single ? '' : shelfHead(r.title, r.n, solo)) +
+    (r.note ? `<p class="shelf-note">${r.note}</p>` : '') + railHtml(r.html, false, solo)));
   const secAll = single && !solo && !rows[0].pack && rows[0].n > 2 ? shelfAllBtn() : '';
   const pid = sp ? sp + '-' + s.id : s.id;
   const band = o.band ? `
