@@ -514,6 +514,9 @@ body.modal-open .catalog-bar { transform: translateY(calc(-1 * var(--sticky-offs
 .coat-ribbon--white { --coat:#1f7fa0; --coat-soft:#d6ecf4; --coat-border:rgba(31,127,160,.3); }
 .coat-ribbon--red   { --coat:#b5561f; --coat-soft:#f7e2d2; --coat-border:rgba(181,86,31,.3); }
 .coat-ribbon--dark  { --coat:#3a3f4a; --coat-soft:#e0e3e9; --coat-border:rgba(58,63,74,.3); }
+/* любой цвет шерсти (пауч Junior): точка из трёх цветов линейки */
+.coat-ribbon--any   { --coat:#6a4c9c; --coat-soft:#ebe4f5; --coat-border:rgba(106,76,156,.3); }
+.coat-ribbon--any .coat-ribbon__dot { background: conic-gradient(#1f7fa0 0 33.3%, #b5561f 0 66.6%, #3a3f4a 0); }
 
 .product--coat-white, .product--coat-red, .product--coat-dark { box-shadow: inset 0 3px 0 var(--coat-line); }
 .product--coat-white { --coat-line: #1f7fa0; }

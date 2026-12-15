@@ -199,7 +199,7 @@ let MODAL_KEYS = [];        // ключи для поиска полного о�
 // Ключ полного описания: только для Nature's Protection (наш сайт-источник)
 function descKeyFor(brand, species, item) {
   if (brand !== 'np' || !item.en) return null;
-  return species + '||' + (item.en.cat || '') + '||' + (item.en.name || '');
+  return (item.keySp || species) + '||' + (item.en.cat || '') + '||' + (item.en.name || '');
 }
 
 // ===== Разделы каталога (см. CATALOG_SECTIONS в js/catalog.js) =====
@@ -277,13 +277,34 @@ function buildCatalog() {
   const extra = (typeof BRANDS_EXTRA !== 'undefined') ? BRANDS_EXTRA : {};
   patchAzProducts();
   CATALOG_CACHE = {
-    np: stageSorted(prefixGroups(PRODUCTS.cats, '🐱 ', 'cats').concat(prefixGroups(PRODUCTS.dogs, '🐶 ', 'dogs'))),
+    np: stageSorted(sharedSupplements(prefixGroups(PRODUCTS.cats, '🐱 ', 'cats').concat(prefixGroups(PRODUCTS.dogs, '🐶 ', 'dogs')))),
     araton: stageSorted(extra.araton || []),
     tpl: extra.tpl || [],
     misoko: extra.misoko || []
   };
   mergeAdded(CATALOG_CACHE);
   return CATALOG_CACHE;
+}
+
+// Добавки NP: товары, у которых на упаковке и кошка, и собака (фото assets/products/supp-…), стоят не в рядах
+// «Для собак» и «Для кошек», а одной группой «Для кошек и собак» (раздел «Добавки и витамины», вид both).
+// keySp — вид, под которым товар записан в np-official.js / descriptions.js
+function sharedSupplements(groups) {
+  const shared = [], seen = new Set();
+  const out = groups.map(g => {
+    if (g.sectionId !== 'supplements') return g;
+    const own = g.items.filter(it => {
+      if (!/(^|\/)supp-[^/]*$/.test(it.img || '')) return true;
+      if (!seen.has(it.img)) { seen.add(it.img); shared.push(Object.assign({}, it, { keySp: it.keySp || g.species })); }
+      return false;
+    });
+    return own.length === g.items.length ? g : Object.assign({}, g, { items: own });
+  }).filter(g => g.items.length);
+  if (shared.length) {
+    const src = groups.find(g => g.sectionId === 'supplements' && !/BOOST/.test(g.sub.en)) || groups.find(g => g.sectionId === 'supplements');
+    out.push(Object.assign({}, src, { group: { az: '🐾 ' + src.sub.az, ru: '🐾 ' + src.sub.ru, en: '🐾 ' + src.sub.en }, species: 'both', items: shared }));
+  }
+  return out;
 }
 
 // Товары, добавленные через admin/ (js/catalog-added.js → window.NP_ADDED): каждый встаёт в свой раздел —
@@ -421,6 +442,14 @@ function coatOf(item) {
   return null;
 }
 
+// Метка цвета шерсти на карточке и в окне товара. anyCoat — товар линейки для любого цвета шерсти (пауч Junior)
+function coatRibbon(item, dict) {
+  const coat = coatOf(item) || (item.anyCoat ? 'any' : null);
+  if (!coat) return '';
+  const label = coat === 'any' ? tr('coat.any.label') : (dict['coat.' + coat + '.label'] || '');
+  return `<span class="coat-ribbon coat-ribbon--${coat}"><span class="coat-ribbon__dot"></span>${label}</span>`;
+}
+
 // Короткая подпись карточки для телефона: последняя часть «A · B · C»; пусто, если она повторяет название
 function shortCat(cat, name) {
   const parts = String(cat || '').split(' · ').map(s => s.trim()).filter(Boolean);
@@ -437,9 +466,7 @@ function productCard(item, lang, id, uid, attrs) {
   const tags = (t.tags || []).map(x => `<span>${x}</span>`).join('');
   const fallback = item.emoji || '🐾';
   const coat = coatOf(item);
-  const ribbon = coat
-    ? `<span class="coat-ribbon coat-ribbon--${coat}"><span class="coat-ribbon__dot"></span>${dict['coat.' + coat + '.label'] || ''}</span>`
-    : '';
+  const ribbon = coatRibbon(item, dict);
   // первые 8 карточек выдачи грузим сразу: они попадают в снимок View Transition (NP.swap ждёт их декодирования)
   const eager = typeof id === 'number' && id < 8;
   const media = item.img
@@ -529,10 +556,7 @@ function openProductModal(item, lang, key, opts) {
   const t = item[lang] || item.ru;
   const dict = TRANSLATIONS[lang] || TRANSLATIONS.ru;
   const fallback = item.emoji || '🐾';
-  const coat = coatOf(item);
-  const ribbon = coat
-    ? `<span class="coat-ribbon coat-ribbon--${coat}"><span class="coat-ribbon__dot"></span>${dict['coat.' + coat + '.label'] || ''}</span>`
-    : '';
+  const ribbon = coatRibbon(item, dict);
   const media = item.img
     ? `<img src="${item.img}" alt="${t.name}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'product__emoji',textContent:'${fallback}'}))">`
     : `<span class="product__emoji">${fallback}</span>`;
@@ -569,7 +593,7 @@ function openProductModal(item, lang, key, opts) {
       ${sectionsHtml}
       ${off ? officialHtml(off, offAll, dict) : block('products.composition', comp)}
       ${block('products.feeding', feeding)}
-      ${offAll && offAll.url ? (/^https?:/.test(offAll.url)
+      ${offAll && offAll.url && !/^https?:\/\/[^/]+\.ua(\/|$)/i.test(offAll.url) ? (/^https?:/.test(offAll.url)
         ? `<a class="pmodal__src" href="${offAll.url}" target="_blank" rel="noopener">${dict['products.source'] || ''}: ${offAll.url.replace(/^https?:\/\/(www\.)?/, '').split('/')[0]} <span aria-hidden="true">↗</span></a>`
         : `<a class="pmodal__src" href="https://www.naturesprotection.com${offAll.url}" target="_blank" rel="noopener">${dict['products.official'] || 'naturesprotection.com'} <span aria-hidden="true">↗</span></a>`) : ''}
       ${tags ? `<div class="product__tags">${tags}</div>` : ''}
@@ -1139,11 +1163,11 @@ const SP_ORDER = ['dogs', 'cats', 'both'];
 const spOf = g => g.species || 'both';
 // Телефон: заголовок полки и кнопка «Hamısı» (раскрыть ряд сеткой) — на компьютере скрыты, там плитка группы
 const SHELF_T = {
-  az: { 'coat.any.title': 'Hər tük rəngi üçün', 'sections.vet.dogs': 'İtlər üçün baytarlıq pəhrizi', 'sections.vet.cats': 'Pişiklər üçün baytarlıq pəhrizi',
+  az: { 'coat.any.label': 'Hər tük rəngi', 'coat.any.title': 'Hər tük rəngi üçün', 'sections.vet.dogs': 'İtlər üçün baytarlıq pəhrizi', 'sections.vet.cats': 'Pişiklər üçün baytarlıq pəhrizi',
     'shelf.all': 'Hamısı', 'shelf.less': 'Yığ', 'coat.pick': 'Tük rəngi', 'coatsw.white': 'Ağ', 'coatsw.red': 'Kürən', 'coatsw.dark': 'Tünd', 'order.wa': 'WhatsApp ilə sifariş et', 'order.msg': 'Salam! Bu məhsulu sifariş etmək istəyirəm: {name}' },
-  ru: { 'coat.any.title': 'Для любого цвета шерсти', 'sections.vet.dogs': 'Ветеринарная диета для собак', 'sections.vet.cats': 'Ветеринарная диета для кошек',
+  ru: { 'coat.any.label': 'Любой цвет шерсти', 'coat.any.title': 'Для любого цвета шерсти', 'sections.vet.dogs': 'Ветеринарная диета для собак', 'sections.vet.cats': 'Ветеринарная диета для кошек',
     'shelf.all': 'Все', 'shelf.less': 'Свернуть', 'coat.pick': 'Цвет шерсти', 'coatsw.white': 'Белая', 'coatsw.red': 'Рыжая', 'coatsw.dark': 'Тёмная', 'order.wa': 'Заказать в WhatsApp', 'order.msg': 'Здравствуйте! Хочу заказать: {name}' },
-  en: { 'coat.any.title': 'For any coat colour', 'sections.vet.dogs': 'Veterinary diet for dogs', 'sections.vet.cats': 'Veterinary diet for cats',
+  en: { 'coat.any.label': 'Any coat colour', 'coat.any.title': 'For any coat colour', 'sections.vet.dogs': 'Veterinary diet for dogs', 'sections.vet.cats': 'Veterinary diet for cats',
     'shelf.all': 'See all', 'shelf.less': 'Show less', 'coat.pick': 'Coat colour', 'coatsw.white': 'White', 'coatsw.red': 'Red', 'coatsw.dark': 'Dark', 'order.wa': 'Order on WhatsApp', 'order.msg': 'Hello! I would like to order: {name}' }
 };
 Object.keys(SHELF_T).forEach(l => { if (TRANSLATIONS[l]) Object.assign(TRANSLATIONS[l], SHELF_T[l]); });
@@ -1223,9 +1247,18 @@ function sectionParts(s, brand, lang, dict, mk, o) {
   const rows = [];   // группа (или подгруппа лакомств) — свой ряд с заголовком; плиток-коллажей перед рядом нет
   // Сухой корм NP: остальные сухие корма вида входят в блок шерсти (под колонками цветов), своего ряда у них нет
   const coatSp = new Set(brand === 'np' ? groups.filter(g => g.coat).map(spOf) : []);
-  // Паучи и лакомства NP — всё в одном ряду на вид (порядок прежний: группа за группой)
-  const oneRow = brand === 'np' && (s.id === 'pouches' || s.id === 'treats') ? { n: 0, html: '' } : null;
-  groups.forEach(g => {
+  // Лакомства NP — всё в одном ряду на вид (порядок прежний: группа за группой)
+  const oneRow = brand === 'np' && s.id === 'treats' ? { n: 0, html: '' } : null;
+  // Паучи NP: Superior Care и Prime — каждый своим рядом, Superior Care первым; в нём сначала паучи по цвету шерсти
+  // (White → Red → Dark), потом для любого цвета (Junior)
+  const pouches = brand === 'np' && s.id === 'pouches';
+  const ordered = pouches ? groups.slice().sort((a, b) => (/Superior/.test(b.sub && b.sub.en) ? 1 : 0) - (/Superior/.test(a.sub && a.sub.en) ? 1 : 0)) : groups;
+  const COAT_RANK = { white: 0, red: 1, dark: 2 };
+  const coatFirst = items => items.map((it, i) => [it, i]).sort((a, b) => {
+    const ra = COAT_RANK[coatOf(a[0])], rb = COAT_RANK[coatOf(b[0])];
+    return (ra == null ? 9 : ra) - (rb == null ? 9 : rb) || a[1] - b[1];
+  }).map(x => x[0]);
+  ordered.forEach(g => {
     if (g.coat) {
       const extra = groups.filter(x => !x.coat && spOf(x) === spOf(g)).reduce((a, x) => a.concat(x.items), []);
       blocks.push(coatBlock(g, dict, mk, lang, '', extra)); return;
@@ -1237,7 +1270,7 @@ function sectionParts(s, brand, lang, dict, mk, o) {
       oneRow.n += items.length; oneRow.html += cards(g, items); return;
     }
     if (subs) { subs.forEach(sg => rows.push({ title: sg.title, n: sg.items.length, html: cards(g, sg.items) })); return; }
-    const items = brand === 'np' && s.id === 'treats' ? byStage(g.items) : g.items;
+    const items = brand === 'np' && s.id === 'treats' ? byStage(g.items) : pouches ? coatFirst(g.items) : g.items;
     // NP / Araton — короткое имя: «Prime», «Superior Care» (раздел над рядом и так называется «Паучи», «Ветдиета»),
     // «Сухой корм»; Tauro / Misoko — полное имя группы
     const name = named ? shortGroupLabel(g, lang).replace(/^[^\p{L}\p{N}]+/u, '') : fullName(g);

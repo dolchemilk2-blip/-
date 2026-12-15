@@ -1104,7 +1104,7 @@ const PRODUCTS = {
     {
       group: { az: "Superior Care · Yaş qida (paket)", ru: "Superior Care · Влажный корм (паучи)", en: "Superior Care · Wet food (pouches)" },
       items: [
-        { emoji: "🐰", img: "assets/products/scp-dog-junior.webp", baby: true,
+        { emoji: "🐰", img: "assets/products/scp-dog-junior.webp", baby: true, anyCoat: true,
           az: { cat: "Superior Care · Junior", name: "Junior — Rabbit & Krill", desc: "Bala itlər üçün sousda fileto: dovşan və kril, hipoallergen protein mənbəyi, sağlam böyümə. 85 q.", tags: ["Dovşan", "Kril", "Junior"] },
           ru: { cat: "Superior Care · Junior", name: "Junior — Кролик и криль", desc: "Филе в соусе для щенков: кролик и криль, гипоаллергенный источник белка, здоровый рост. 85 г.", tags: ["Кролик", "Криль", "Junior"] },
           en: { cat: "Superior Care · Junior", name: "Junior — Rabbit & Krill", desc: "Fillets in gravy for puppies: rabbit and krill, hypoallergenic protein source, healthy growth. 85 g.", tags: ["Rabbit", "Krill", "Junior"] } },
