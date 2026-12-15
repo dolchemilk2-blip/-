@@ -529,7 +529,6 @@
     { b: 'np', sp: 'cats', k: 'wet', n: 'Chicken & Duck', st: A, req: ['sterilised'], base: 1, f: { sterilised: 4 } },
     { b: 'np', sp: 'cats', k: 'wet', n: 'Prime Weight Control — Chicken, Salmon & Tuna', st: A, req: ['weight'], base: 3, f: { weight: 6 }, why2: 'why.prime' },
     { b: 'np', sp: 'cats', k: 'wet', n: 'Weight Control — Herring, Chicken breast', st: A, req: ['weight'], base: 2, f: { weight: 5 } },
-    { b: 'np', sp: 'cats', k: 'wet', n: 'White Fish', st: A, req: ['digestion'], base: 2, f: { digestion: 6 } },
     { b: 'np', sp: 'cats', k: 'wet', n: 'Prime Skin & Coat — Chicken & White Fish', st: A, base: 1, f: { skin: 5, picky: 1 }, why2: 'why.prime' },
     { b: 'np', sp: 'cats', k: 'wet', n: 'Beef & Lamb — Adult cat', st: A, base: 2, f: { picky: 2 } },
     { b: 'np', sp: 'cats', k: 'wet', n: 'Chicken & Cheese', st: A, base: 2, f: { picky: 2 } },

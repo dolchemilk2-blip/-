@@ -3445,114 +3445,6 @@ const NP_OFFICIAL = {
    "feeding": "Yemi otaq temperaturunda verin. Ev heyvanının həmişə təmiz və təzə su olan qabı olmalıdır. Gündəlik norma: cədvələ baxın. Açılmış qablaşdırmanı sərin yerdə saxlayın və 24 saat ərzində istifadə edin."
   }
  },
- "cats||Wet food (can)||White Fish": {
-  "url": "/product/canned-pet-food-for-adult-cats-with-white-fish/",
-  "sku": "KIK45609",
-  "packs": [
-   "375 g"
-  ],
-  "feed": [],
-  "feedLike": [[1,2,128,212],[2,4,212,298],[4,6,298,425]],
-  "feedFrom": "araton:assets/products/art-cat-pouch-salmon.webp",
-  "ru": {
-   "full": [
-    "Nature’s Protection Cat Sensitive Digestion with White Fish — полнорационный консервированный корм с белой рыбой для кошек старше 12 месяцев с чувствительной пищеварительной системой и/или непереносимостью злаков. Сбалансированный, особенно любимый кошками корм изготовлен из тщательно отобранных продуктов высшего класса и обогащён витаминами и минералами, необходимыми организму домашнего животного. Он превосходно усваивается, поэтому экскременты питомца будут необильными и твёрдыми.",
-    "В основе корма — белая рыба, источник гипоаллергенного, легкоусвояемого и высокоценного белка. Корм не содержит ингредиентов зернового происхождения и глютена, поэтому отлично подходит кошкам с чувствительной пищеварительной системой и/или склонностью к пищевой аллергии, а также кошкам с аллергией на курятину. Не содержит искусственных красителей и усилителей вкуса.",
-    "Таурин — незаменимая аминокислота, улучшающая и поддерживающая нормальную работу сердца и остроту зрения питомца. Льняное масло богато полиненасыщенными кислотами Омега-3 и Омега-6, которые положительно влияют на кожу, шерсть и работу мозга домашнего животного. Натуральный минерал MicroZeoGen — динамически микронизированный клиноптилолит — активно стимулирует микрофлору кишечника и тем самым улучшает усвояемость питательных веществ; благодаря особой микроструктуре он помогает выводить из организма токсины и укрепляет иммунную систему.",
-    "Специализированный корм помогает наладить работу пищеварительной системы и гарантирует безупречное состояние кожи и шерсти питомца. Консервы Nature’s Protection — легкоусвояемые корма супер-премиум класса, которые особенно любят кошки: при их производстве используется только самое свежее и качественное сырьё, обогащённое витаминами и минералами, а мягкие, легко пережёвываемые кусочки подаются в изысканном соусе. Произведено в ЕС."
-   ],
-   "composition": "рыба и рыбные продукты (65 % треска), овощи (5 % картофель), минералы 1 % (0,1 % клиноптилолит), масла и жиры (0,1 % льняное масло).",
-   "additives": "Пищевые добавки: витамин D3 (3a671)* — 200 МЕ, витамин E (3a700) — 20 мг, витамин B1 (3a821) — 10 мг, витамин B2 (3a825ii) — 6 мг, витамин B6 (3a831) — 2 мг, витамин B12 — 75 мкг, ниацинамид (3a315) — 15 мг, D-пантотенат кальция (3a841) — 9 мг, фолиевая кислота (3a316) — 0,35 мг, биотин (3a880) — 300 мкг, хлорид холина (3a890) — 1200 мг, безводный йодат кальция (3b202) — 0,75 мг, пентагидрат сульфата меди (II) (3b405) — 1 мг, марганец сульфат моногидрат (3b503) — 1,4 мг, сульфат цинка моногидрат (3b605) — 25 мг, таурин (3a370) — 1500 мг. * Одновременное применение с витамином D2 не допускается.",
-   "analysis": [
-    {
-     "name": "Сырой протеин",
-     "value": "10,40 %"
-    },
-    {
-     "name": "Сырая клетчатка",
-     "value": "0,40 %"
-    },
-    {
-     "name": "Сырой жир",
-     "value": "5 %"
-    },
-    {
-     "name": "Сырая зола",
-     "value": "2,40 %"
-    },
-    {
-     "name": "Влажность",
-     "value": "80 %"
-    }
-   ],
-   "feeding": "Корм давать комнатной температуры. У питомца всегда должна быть миска с чистой и свежей водой. Суточная норма: смотреть таблицу. Открытую упаковку держать в прохладном месте и употребить в течение 24 ч."
-  },
-  "en": {
-   "full": [
-    "Nature’s Protection canned pet food for adult cats with white fish offers a highly nutritious and delicious meal option for your pet. Crafted with carefully selected ingredients, this wet food provides a perfect balance of protein from high-quality white fish, making it an ideal choice for adult cats. Gently cooked to preserve the natural taste and aroma, it retains its nutritional value, ensuring your pet gets the full benefits with every bite.",
-    "This canned food is a great complement to Nature’s Protection dry food and is available in ready-to-serve portions, making feeding easy and convenient whether at home, while traveling, or at exhibitions.",
-    "Designed to meet the needs of cats with sensitive stomachs or allergies, this soft and easily digestible food contains no cereal grains or harsh fillers, ensuring it’s gentle on your pet’s digestive system. The formula is enriched with natural supplements such as MicroZeoGen, which helps remove toxins and support a healthy immune system. Free from artificial additives, preservatives, and colorants, it offers a complete and balanced diet with a range of protein sources, ensuring optimal health and vitality for your cat."
-   ],
-   "composition": "fish and fish derivatives (65 % codfish), vegetables (5 % potatoes), minerals 1 % (0,1 % clinoptilolite), oils and fats (0,1 % linseed oil).",
-   "additives": "Nutritional additives: vitamin D3 (3a671)* – 200 IU, vitamin E (3a700) – 20 mg, vitamin B1 (3a821) – 10 mg, vitamin B2 (3a825ii) – 6 mg, vitamin B6 (3a831) – 2 mg, vitamin B12 – 75 µg, niacinamide (3a315) – 15 mg, calcium D-pantothenate (3a841) – 9 mg, folic acid (3a316) – 0,35 mg, biotin (3a880) – 300 µg, choline chloride (3a890) – 1200 mg, calcium iodate anhydrous (3b202) – 0,75 mg, copper (II) sulphate pentahydrate (3b405) – 1 mg, manganous sulphate monohydrate (3b503) – 1,4 mg, zinc sulphate monohydrate (3b605) – 25 mg, taurine (3a370) – 1500 mg. *Simultaneous use with Vitamin D2 is not allowed.",
-   "analysis": [
-    {
-     "name": "Crude protein",
-     "value": "10,40 %"
-    },
-    {
-     "name": "Crude fibre",
-     "value": "0,40 %"
-    },
-    {
-     "name": "Crude fat",
-     "value": "5 %"
-    },
-    {
-     "name": "Crude ash",
-     "value": "2,40 %"
-    },
-    {
-     "name": "Moisture",
-     "value": "80 %"
-    }
-   ],
-   "feeding": "Serve at room temperature. Clean, fresh water should be available at all times. Daily amount: see the table. Keep an opened can in a cool place and use within 24 hours."
-  },
-  "az": {
-   "full": [
-    "Nature’s Protection Cat Sensitive Digestion with White Fish — həssas həzm sistemi olan və/və ya dənli bitkilərə dözümsüzlüyü olan 12 aydan böyük pişiklər üçün ağ balıqlı tam rasionlu konservləşdirilmiş yemdir. Pişiklərin xüsusilə sevdiyi bu balanslaşdırılmış yem diqqətlə seçilmiş yüksək keyfiyyətli məhsullardan hazırlanıb və ev heyvanının orqanizmi üçün zəruri olan vitamin və minerallarla zənginləşdirilib. O, əla həzm olunur, buna görə də ev heyvanının nəcisi az həcmli və bərk olur.",
-    "Yemin əsasını hipoallergen, asan həzm olunan və yüksək dəyərli zülal mənbəyi olan ağ balıq təşkil edir. Yemdə taxıl mənşəli inqrediyentlər və qlüten yoxdur, buna görə də o, həssas həzm sistemi olan və/və ya qida allergiyasına meylli pişiklər, həmçinin toyuq ətinə allergiyası olan pişiklər üçün əla uyğundur. Tərkibində süni boyaqlar və dad gücləndiriciləri yoxdur.",
-    "Taurin ürəyin normal işini və görmə itiliyini yaxşılaşdıran və qoruyan əvəzolunmaz amin turşusudur. Kətan yağı ev heyvanının dərisinə, tüklərinə və beyin fəaliyyətinə müsbət təsir göstərən Omeqa-3 və Omeqa-6 çoxdoymamış turşuları ilə zəngindir. Təbii mineral MicroZeoGen — dinamik mikronlaşdırılmış klinoptilolit — bağırsaq mikroflorasını fəal şəkildə stimullaşdırır və bununla da qida maddələrinin mənimsənilməsini yaxşılaşdırır; xüsusi mikrostrukturu sayəsində orqanizmdən toksinlərin çıxarılmasına kömək edir və immun sistemini möhkəmləndirir.",
-    "Bu ixtisaslaşdırılmış yem həzm sisteminin işini tənzimləməyə kömək edir və ev heyvanının dərisinin və tüklərinin qüsursuz vəziyyətinə zəmanət verir. Nature’s Protection konservləri pişiklərin xüsusilə sevdiyi, asan həzm olunan super-premium sinif yemlərdir: onların istehsalında yalnız ən təzə və keyfiyyətli, vitamin və minerallarla zənginləşdirilmiş xammaldan istifadə olunur, yumşaq, asan çeynənən tikələr isə incə sousda təqdim edilir. Avropa İttifaqında istehsal olunub."
-   ],
-   "composition": "balıq və balıq məhsulları (65 % treska), tərəvəzlər (5 % kartof), minerallar 1 % (0,1 % klinoptilolit), yağlar və piylər (0,1 % kətan yağı).",
-   "additives": "Qida əlavələri: D3 vitamini (3a671)* — 200 BV, E vitamini (3a700) — 20 mq, B1 vitamini (3a821) — 10 mq, B2 vitamini (3a825ii) — 6 mq, B6 vitamini (3a831) — 2 mq, B12 vitamini — 75 mkq, niasinamid (3a315) — 15 mq, kalsium D-pantotenat (3a841) — 9 mq, fol turşusu (3a316) — 0,35 mq, biotin (3a880) — 300 mkq, xolin xlorid (3a890) — 1200 mq, susuz kalsium yodat (3b202) — 0,75 mq, mis (II) sulfat pentahidrat (3b405) — 1 mq, manqan sulfat monohidrat (3b503) — 1,4 mq, sink sulfat monohidrat (3b605) — 25 mq, taurin (3a370) — 1500 mq. * D2 vitamini ilə eyni vaxtda istifadəsinə icazə verilmir.",
-   "analysis": [
-    {
-     "name": "Xam protein",
-     "value": "10,40 %"
-    },
-    {
-     "name": "Xam lif",
-     "value": "0,40 %"
-    },
-    {
-     "name": "Xam yağ",
-     "value": "5 %"
-    },
-    {
-     "name": "Xam kül",
-     "value": "2,40 %"
-    },
-    {
-     "name": "Nəmlik",
-     "value": "80 %"
-    }
-   ],
-   "feeding": "Yemi otaq temperaturunda verin. Ev heyvanının həmişə təmiz və təzə su olan qabı olmalıdır. Gündəlik norma: cədvələ baxın. Açılmış qablaşdırmanı sərin yerdə saxlayın və 24 saat ərzində istifadə edin."
-  }
- },
  "cats||Wet food (can)||Chicken & Duck": {
   "url": "/product/canned-pet-food-for-sterilised-adult-cats-with-chicken-and-duck/",
   "sku": "KIK45611",
@@ -9297,7 +9189,7 @@ const NP_OFFICIAL = {
   "url": "/product/grain-free-complementary-feed-snacks-for-adult-dogs-of-all-breeds-with-white-fish/",
   "sku": "KIKNPSC47493TWKR",
   "packs": [
-   "150 g"
+   "110 g"
   ],
   "feed": [],
   "ru": {
@@ -19662,6 +19554,9 @@ const NP_OFFICIAL = {
 
 // Salmon Oil — для кошек и собак: у кошек та же запись, что у собак
 NP_OFFICIAL["cats||Oils||Salmon Oil"] = NP_OFFICIAL["dogs||Oils||Salmon Oil"];
+// Salmon Oil 100 мл — тот же продукт в маленьком флаконе
+NP_OFFICIAL["dogs||Oils||Salmon Oil 100 ml"] = Object.assign({}, NP_OFFICIAL["dogs||Oils||Salmon Oil"], { packs: ["100 ml"] });
+NP_OFFICIAL["cats||Oils||Salmon Oil 100 ml"] = NP_OFFICIAL["dogs||Oils||Salmon Oil 100 ml"];
 
 // ===== Новые лакомства (Lifestyle, Superior Care Long Lasting Snacks и др.): официальные страницы naturesprotection.com =====
 NP_OFFICIAL["dogs||Lifestyle snack||Lamb Sticks"] = {
@@ -20285,112 +20180,6 @@ NP_OFFICIAL["dogs||Lifestyle snack||Rabbit Sticks"] = {
    {
     "name": "Xam yağ",
     "value": "7 %"
-   },
-   {
-    "name": "Xam kül",
-    "value": "4 %"
-   },
-   {
-    "name": "Nəmlik",
-    "value": "23 %"
-   }
-  ],
-  "feeding": "Əsas yeməklər arasında ev heyvanının çəkisini, yaşını və aktivliyini nəzərə alaraq verin. 3 aylıqdan kiçik küçüklər üçün uyğun deyil. Təmiz, təzə su həmişə əlçatan olmalıdır."
- }
-};
-NP_OFFICIAL["dogs||Lifestyle snack||Duck Sticks"] = {
- "url": "/product/snack-for-dogs-duck-sticks/",
- "sku": "SNK46127",
- "packs": [
-  "75 g"
- ],
- "feed": [],
- "ru": {
-  "full": [
-   "Палочки из утятины — лакомства самого высокого качества для собак всех пород. Это вкусный, питательный и сбалансированный перекус, а также поощрение. Основной ингредиент — высококачественная утка, являющаяся диетическим, легкоусвояемым источником белка, который обеспечивает организм питомца важными питательными веществами для поддержания тонуса мышц, энергетического баланса и общего здоровья. Благодаря уникальному составу данные палочки особенно подходят для собак, склонных к набору избыточного веса или имеющих чувствительное пищеварение.",
-   "Приготовлены из натуральных, тщательно отобранных ингредиентов, не содержат искусственных красителей, антиокислителей и усилителей вкуса — чистый, полезный и ответственный выбор для тех владельцев, которые стремятся предложить питомцам что-то одновременно вкусное и здоровое. Натуральный вкус утки придаёт лакомствам выраженный аромат и приятный вкус, что делает их особо привлекательными даже для самых привередливых собак.",
-   "Палочки оптимально подходят в качестве поощрения во время дрессировок, как награда за хорошее поведение или просто для ежедневного удовольствия. Их мягкая, жевательная текстура дарит питомцу особое вкусовое удовольствие, а сбалансированная формула поддерживает его общее здоровье. Это оптимальный способ выразить заботу и любовь — каждый кусочек сочетает в себе натуральность, вкус и качество, обеспечивая питомцу активность и здоровье."
-  ],
-  "composition": "Утка 80,8%, крахмал 8%, глицерин 6%, растительный белок 3%, сорбитол 2%, соль 0,2%.",
-  "additives": "",
-  "analysis": [
-   {
-    "name": "Сырой протеин",
-    "value": "23 %"
-   },
-   {
-    "name": "Сырая клетчатка",
-    "value": "1 %"
-   },
-   {
-    "name": "Сырой жир",
-    "value": "5 %"
-   },
-   {
-    "name": "Сырая зола",
-    "value": "4 %"
-   },
-   {
-    "name": "Влажность",
-    "value": "23 %"
-   }
-  ],
-  "feeding": "Давать между основными кормлениями, исходя из веса, возраста и активности питомца. Не подходит для щенков младше 3 месяцев. У питомца всегда должен быть доступ к свежей воде."
- },
- "en": {
-  "full": [
-   "Duck Sticks – premium-quality treats crafted to provide your dog with a tasty, nutritious, and well-balanced reward. The main ingredient, high-quality duck, is a lean, easily digestible, and protein-rich source that supplies essential nutrients to help maintain muscle tone, energy balance, and overall wellbeing.",
-   "Thanks to their composition, these sticks are especially suitable for dogs prone to excess weight or with sensitive digestion. Made from natural, carefully selected ingredients and free from artificial colorants, antioxidants, and flavor enhancers, these treats are a clean, wholesome, and responsible choice for owners who want to offer their pets something both healthy and delicious.",
-   "The natural duck flavor delivers an exceptional aroma and pleasant taste, making them highly appealing even to the pickiest dogs. These sticks are ideal for training, as a reward for good behavior, or simply for everyday enjoyment. Their soft, chewable texture provides a satisfying experience, while the balanced formula supports your pet’s wellbeing.",
-   "A perfect way to show care and affection – every bite combines naturalness, flavor, and quality, keeping your dog happy, active, and healthy."
-  ],
-  "composition": "Duck 80.8%, starch 8%, glycerin 6%, vegetable protein 3%, sorbitol 2%, salt 0.2%.",
-  "additives": "",
-  "analysis": [
-   {
-    "name": "Crude protein",
-    "value": "23 %"
-   },
-   {
-    "name": "Crude fibre",
-    "value": "1 %"
-   },
-   {
-    "name": "Crude fat",
-    "value": "5 %"
-   },
-   {
-    "name": "Crude ash",
-    "value": "4 %"
-   },
-   {
-    "name": "Moisture",
-    "value": "23 %"
-   }
-  ],
-  "feeding": "Serve between main meals according to your pet’s weight, age, and activity level. Not suitable for puppies younger than 3 months. Fresh, clean water should always be available."
- },
- "az": {
-  "full": [
-   "Ördək əti çubuqları – itinizə dadlı, qidalı və balanslı mükafat vermək üçün hazırlanmış premium keyfiyyətli qəlyanaltılardır. Əsas tərkib – yüksək keyfiyyətli ördək əti – az yağlı, asan həzm olunan və proteinlə zəngin mənbədir: əzələ tonusunu, enerji balansını və ümumi rifahı qorumaq üçün vacib qida maddələri verir.",
-   "Tərkibinə görə bu çubuqlar xüsusilə artıq çəkiyə meyilli və ya həssas həzmli itlər üçün uyğundur. Təbii, diqqətlə seçilmiş tərkiblərdən hazırlanır, süni rəngləyicilər, antioksidantlar və dad gücləndiricilər yoxdur – heyvanına həm sağlam, həm də dadlı nəsə vermək istəyən sahiblər üçün təmiz və məsuliyyətli seçim.",
-   "Təbii ördək dadı əla ətir və xoş tam verir, buna görə hətta ən seçici itlər də onları sevir. Çubuqlar təlim, yaxşı davranışa görə mükafat və ya sadəcə gündəlik ləzzət üçün idealdır. Yumşaq, çeynənən teksturası xoş təcrübə yaradır, balanslı formula isə heyvanın rifahını dəstəkləyir.",
-   "Qayğı və sevgi göstərməyin mükəmməl yolu – hər tikədə təbiilik, dad və keyfiyyət birləşir, itiniz isə xoşbəxt, aktiv və sağlam qalır."
-  ],
-  "composition": "Ördək əti 80,8 %, nişasta 8 %, qliserin 6 %, bitki zülalı 3 %, sorbitol 2 %, duz 0,2 %.",
-  "additives": "",
-  "analysis": [
-   {
-    "name": "Xam protein",
-    "value": "23 %"
-   },
-   {
-    "name": "Xam lif",
-    "value": "1 %"
-   },
-   {
-    "name": "Xam yağ",
-    "value": "5 %"
    },
    {
     "name": "Xam kül",

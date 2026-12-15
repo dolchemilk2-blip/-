@@ -287,32 +287,6 @@ const FULL_DESC = {
    "comp": "Made with chicken and cheese in a grain-free, gluten-free recipe."
   }
  },
- "cats||Wet food (can)||White Fish": {
-  "az": {
-   "full": [
-    "Ağ balıq həssas həzmi olan yetkin pişiklər üçün ağ balıqla hazırlanmış zərif konserv qidadır. Yüngül və yaxşı həzm olunan ağ balıq mədəyə yumşaq təsir göstərir, şirəli teksturası isə iştahaçan və dadlı bir təcrübə yaradır. Həssas pişiklər üçün düşünülmüş incə seçimdir.",
-    "Dənsiz resept gündəlik qidalanmaya yüngüllük qatır və yüksək nəmlik maye balansını dəstəkləyir. Süni rəngləndiricilər və konservantlar olmadan, Aİ-də istehsal olunan bu qida həssas pişiyinizə qayğıkeş bir menyu təqdim edir."
-   ],
-   "feeding": "Qablaşdırmadakı qidalanma cədvəlinə əməl edin və miqdarı pişiyin yaşına, çəkisinə və aktivliyinə uyğunlaşdırın; daim təmiz içməli su olsun.",
-   "comp": "Yüngül və yaxşı həzm olunan ağ balıq əsasında, dənsiz resept ilə hazırlanıb."
-  },
-  "ru": {
-   "full": [
-    "Белая рыба — это деликатные консервы с белой рыбой для взрослых кошек с чувствительным пищеварением. Лёгкая и хорошо усваиваемая белая рыба мягко воздействует на желудок, а сочная текстура создаёт аппетитное и вкусное угощение. Это продуманный деликатный выбор для чувствительных питомцев.",
-    "Беззерновой рецепт добавляет лёгкости в ежедневное питание, а высокая влажность поддерживает водный баланс. Без искусственных красителей и консервантов, произведённые в ЕС, эти консервы дарят вашей чувствительной кошке заботливое меню."
-   ],
-   "feeding": "Следуйте таблице кормления на упаковке и корректируйте порцию с учётом возраста, веса и активности кошки; всегда обеспечивайте доступ к свежей воде.",
-   "comp": "Приготовлены на основе лёгкой и хорошо усваиваемой белой рыбы по беззерновой рецептуре."
-  },
-  "en": {
-   "full": [
-    "White Fish is a delicate canned food made with white fish for adult cats with a sensitive digestion. The light, easily digestible white fish is gentle on the stomach, while its juicy texture creates an appetising and tasty experience. It is a thoughtful, gentle choice for sensitive companions.",
-    "The grain-free recipe adds lightness to everyday feeding, and the high moisture content supports hydration. With no artificial colours or preservatives and made in the EU, this canned food offers your sensitive cat a caring menu."
-   ],
-   "feeding": "Follow the feeding table on the pack and adjust the portion to your cat's age, weight and activity; always keep fresh water available.",
-   "comp": "Made around light, easily digestible white fish in a grain-free recipe."
-  }
- },
  "cats||Wet food (can)||Beef & Turkey Hearts (Kitten)": {
   "az": {
    "full": [
@@ -2839,6 +2813,8 @@ const FULL_DESC = {
 
 // Salmon Oil — для кошек и собак: у кошек то же описание, что у собак
 FULL_DESC["cats||Oils||Salmon Oil"] = FULL_DESC["dogs||Oils||Salmon Oil"];
+FULL_DESC["dogs||Oils||Salmon Oil 100 ml"] = FULL_DESC["dogs||Oils||Salmon Oil"];
+FULL_DESC["cats||Oils||Salmon Oil 100 ml"] = FULL_DESC["dogs||Oils||Salmon Oil"];
 
 // ===== Новые лакомства (Lifestyle, Superior Care Long Lasting Snacks и др.): официальные страницы naturesprotection.com =====
 FULL_DESC["dogs||Lifestyle snack||Lamb Sticks"] = {
@@ -3023,37 +2999,6 @@ FULL_DESC["dogs||Lifestyle snack||Rabbit Sticks"] = {
   ],
   "feeding": "Serve between main meals according to your pet’s weight, age, and activity level. Not suitable for puppies younger than 3 months. Fresh, clean water should always be available.",
   "comp": "Rabbit 46.5%, chicken 30%, starch 13%, glycerin 6%, vegetable proteins 5%, sorbitol 4%, salt 0.5%."
- }
-};
-FULL_DESC["dogs||Lifestyle snack||Duck Sticks"] = {
- "az": {
-  "full": [
-   "Ördək əti çubuqları – itinizə dadlı, qidalı və balanslı mükafat vermək üçün hazırlanmış premium keyfiyyətli qəlyanaltılardır. Əsas tərkib – yüksək keyfiyyətli ördək əti – az yağlı, asan həzm olunan və proteinlə zəngin mənbədir: əzələ tonusunu, enerji balansını və ümumi rifahı qorumaq üçün vacib qida maddələri verir.",
-   "Tərkibinə görə bu çubuqlar xüsusilə artıq çəkiyə meyilli və ya həssas həzmli itlər üçün uyğundur. Təbii, diqqətlə seçilmiş tərkiblərdən hazırlanır, süni rəngləyicilər, antioksidantlar və dad gücləndiricilər yoxdur – heyvanına həm sağlam, həm də dadlı nəsə vermək istəyən sahiblər üçün təmiz və məsuliyyətli seçim.",
-   "Təbii ördək dadı əla ətir və xoş tam verir, buna görə hətta ən seçici itlər də onları sevir. Çubuqlar təlim, yaxşı davranışa görə mükafat və ya sadəcə gündəlik ləzzət üçün idealdır. Yumşaq, çeynənən teksturası xoş təcrübə yaradır, balanslı formula isə heyvanın rifahını dəstəkləyir.",
-   "Qayğı və sevgi göstərməyin mükəmməl yolu – hər tikədə təbiilik, dad və keyfiyyət birləşir, itiniz isə xoşbəxt, aktiv və sağlam qalır."
-  ],
-  "feeding": "Əsas yeməklər arasında ev heyvanının çəkisini, yaşını və aktivliyini nəzərə alaraq verin. 3 aylıqdan kiçik küçüklər üçün uyğun deyil. Təmiz, təzə su həmişə əlçatan olmalıdır.",
-  "comp": "Ördək əti 80,8 %, nişasta 8 %, qliserin 6 %, bitki zülalı 3 %, sorbitol 2 %, duz 0,2 %."
- },
- "ru": {
-  "full": [
-   "Палочки из утятины — лакомства самого высокого качества для собак всех пород. Это вкусный, питательный и сбалансированный перекус, а также поощрение. Основной ингредиент — высококачественная утка, являющаяся диетическим, легкоусвояемым источником белка, который обеспечивает организм питомца важными питательными веществами для поддержания тонуса мышц, энергетического баланса и общего здоровья. Благодаря уникальному составу данные палочки особенно подходят для собак, склонных к набору избыточного веса или имеющих чувствительное пищеварение.",
-   "Приготовлены из натуральных, тщательно отобранных ингредиентов, не содержат искусственных красителей, антиокислителей и усилителей вкуса — чистый, полезный и ответственный выбор для тех владельцев, которые стремятся предложить питомцам что-то одновременно вкусное и здоровое. Натуральный вкус утки придаёт лакомствам выраженный аромат и приятный вкус, что делает их особо привлекательными даже для самых привередливых собак.",
-   "Палочки оптимально подходят в качестве поощрения во время дрессировок, как награда за хорошее поведение или просто для ежедневного удовольствия. Их мягкая, жевательная текстура дарит питомцу особое вкусовое удовольствие, а сбалансированная формула поддерживает его общее здоровье. Это оптимальный способ выразить заботу и любовь — каждый кусочек сочетает в себе натуральность, вкус и качество, обеспечивая питомцу активность и здоровье."
-  ],
-  "feeding": "Давать между основными кормлениями, исходя из веса, возраста и активности питомца. Не подходит для щенков младше 3 месяцев. У питомца всегда должен быть доступ к свежей воде.",
-  "comp": "Утка 80,8%, крахмал 8%, глицерин 6%, растительный белок 3%, сорбитол 2%, соль 0,2%."
- },
- "en": {
-  "full": [
-   "Duck Sticks – premium-quality treats crafted to provide your dog with a tasty, nutritious, and well-balanced reward. The main ingredient, high-quality duck, is a lean, easily digestible, and protein-rich source that supplies essential nutrients to help maintain muscle tone, energy balance, and overall wellbeing.",
-   "Thanks to their composition, these sticks are especially suitable for dogs prone to excess weight or with sensitive digestion. Made from natural, carefully selected ingredients and free from artificial colorants, antioxidants, and flavor enhancers, these treats are a clean, wholesome, and responsible choice for owners who want to offer their pets something both healthy and delicious.",
-   "The natural duck flavor delivers an exceptional aroma and pleasant taste, making them highly appealing even to the pickiest dogs. These sticks are ideal for training, as a reward for good behavior, or simply for everyday enjoyment. Their soft, chewable texture provides a satisfying experience, while the balanced formula supports your pet’s wellbeing.",
-   "A perfect way to show care and affection – every bite combines naturalness, flavor, and quality, keeping your dog happy, active, and healthy."
-  ],
-  "feeding": "Serve between main meals according to your pet’s weight, age, and activity level. Not suitable for puppies younger than 3 months. Fresh, clean water should always be available.",
-  "comp": "Duck 80.8%, starch 8%, glycerin 6%, vegetable protein 3%, sorbitol 2%, salt 0.2%."
  }
 };
 FULL_DESC["cats||Lifestyle snack||Soft Duck Strips"] = {
