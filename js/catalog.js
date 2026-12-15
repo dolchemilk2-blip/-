@@ -466,32 +466,200 @@ const BRANDS_EXTRA = {
       "species": "both",
       "items": [
         {
-          "img": "assets/products/tpl-acc-towel.webp",
+          "img": "assets/products/tpl-acc-towel-cool.webp",
           "az": {
             "cat": "Aksesuar",
-            "name": "Microfiber Towel",
-            "desc": "Ultra-hopdurucu mikrofiber dəsmal; çimdikdən sonra tez qurutma üçün, bütün tük tipləri. Ölçülər 60×90 / 80×120 sm.",
+            "name": "Drying & Cooling Towel",
+            "desc": "Quruducu və sərinləşdirici PVA dəsmal, 64×43 sm; isti havada sərinlədir, tez hopdurur, yumşaqdır və təkrar istifadə olunur. Bənövşəyi, mavi, yaşıl, çəhrayı, sarı.",
             "tags": [
               "Dəsmal",
-              "Mikrofiber"
+              "Sərinləşdirici",
+              "5 rəng"
             ]
           },
           "ru": {
             "cat": "Аксессуар",
-            "name": "Microfiber Towel",
-            "desc": "Ультравпитывающее полотенце из микрофибры; для быстрой сушки после купания, для всех типов шерсти. Размеры 60×90 / 80×120 см.",
+            "name": "Drying & Cooling Towel",
+            "desc": "Сушащее и охлаждающее полотенце из PVA, 64×43 см; охлаждает в жару, быстро впитывает, мягкое и многоразовое. Фиолетовое, синее, зелёное, розовое, жёлтое.",
             "tags": [
               "Полотенце",
-              "Микрофибра"
+              "Охлаждение",
+              "5 цветов"
             ]
           },
           "en": {
             "cat": "Accessory",
-            "name": "Microfiber Towel",
-            "desc": "Ultra-absorbent microfiber towel; for quick drying after bathing, for all coat types. Sizes 60×90 / 80×120 cm.",
+            "name": "Drying & Cooling Towel",
+            "desc": "Drying and cooling PVA towel, 64×43 cm; cools in hot weather, absorbs fast, soft and reusable. Purple, blue, green, pink and yellow.",
             "tags": [
               "Towel",
-              "Microfiber"
+              "Cooling",
+              "5 colours"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-towel-60x90.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Microfiber Towel 60×90",
+            "desc": "Ultra-hopdurucu mikrofiber dəsmal, 60×90 sm; öz çəkisindən 10 dəfəyədək su hopdurur, tez quruyur, yüngüldür, maşında yuyulur. Boz, nanə rəngi və bənövşəyi.",
+            "tags": [
+              "Dəsmal",
+              "Mikrofiber",
+              "60×90"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Microfiber Towel 60×90",
+            "desc": "Ультравпитывающее полотенце из микрофибры 60×90 см; впитывает до 10 раз больше своего веса, быстро сохнет, лёгкое, стирается в машине. Серое, мятное, фиолетовое.",
+            "tags": [
+              "Полотенце",
+              "Микрофибра",
+              "60×90"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Microfiber Towel 60×90",
+            "desc": "Ultra-absorbent microfiber towel, 60×90 cm; soaks up to 10× its own weight, dries quickly, lightweight and machine-washable. Grey, mint and purple.",
+            "tags": [
+              "Towel",
+              "Microfiber",
+              "60×90"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-towel.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Microfiber Towel 80×120",
+            "desc": "Ultra-hopdurucu mikrofiber dəsmal, 80×120 sm; çimdikdən sonra tez qurutmaq üçün, bütün tük tipləri. Öz çəkisindən 10 dəfəyədək su hopdurur, maşında yuyulur. Bənövşəyi.",
+            "tags": [
+              "Dəsmal",
+              "Mikrofiber",
+              "80×120"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Microfiber Towel 80×120",
+            "desc": "Ультравпитывающее полотенце из микрофибры 80×120 см; для быстрой сушки после купания, для всех типов шерсти. Впитывает до 10 раз больше своего веса. Фиолетовое.",
+            "tags": [
+              "Полотенце",
+              "Микрофибра",
+              "80×120"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Microfiber Towel 80×120",
+            "desc": "Ultra-absorbent microfiber towel, 80×120 cm; for quick drying after bathing, all coat types. Soaks up to 10× its own weight, machine-washable. Purple.",
+            "tags": [
+              "Towel",
+              "Microfiber",
+              "80×120"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-towel-poodles.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Ultra-Absorbent Towel · Poodles",
+            "desc": "Premium mikrofiber dəsmal, 80×160 sm, pudellərin təsviri ilə unikal dizayn; nəmi çox yaxşı hopdurur, tez quruyur, yüngül və yığcamdır.",
+            "tags": [
+              "Dəsmal",
+              "Dizayn",
+              "80×160"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Ultra-Absorbent Towel · Poodles",
+            "desc": "Премиальное полотенце из микрофибры 80×160 см, уникальный дизайн с пуделями; отлично впитывает влагу, быстро сохнет, лёгкое и компактное.",
+            "tags": [
+              "Полотенце",
+              "Дизайн",
+              "80×160"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Ultra-Absorbent Towel · Poodles",
+            "desc": "Premium microfiber towel, 80×160 cm, unique design with poodles; highly absorbent, quick-drying, light and compact.",
+            "tags": [
+              "Towel",
+              "Design",
+              "80×160"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-towel-spitz.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Ultra-Absorbent Towel · Pomeranian",
+            "desc": "Premium mikrofiber dəsmal, 80×160 sm, pomeranian şpitslərin təsviri ilə unikal dizayn; nəmi çox yaxşı hopdurur, tez quruyur, yüngül və yığcamdır.",
+            "tags": [
+              "Dəsmal",
+              "Dizayn",
+              "80×160"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Ultra-Absorbent Towel · Pomeranian",
+            "desc": "Премиальное полотенце из микрофибры 80×160 см, уникальный дизайн с померанскими шпицами; отлично впитывает влагу, быстро сохнет, лёгкое и компактное.",
+            "tags": [
+              "Полотенце",
+              "Дизайн",
+              "80×160"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Ultra-Absorbent Towel · Pomeranian",
+            "desc": "Premium microfiber towel, 80×160 cm, unique design with Pomeranian spitz; highly absorbent, quick-drying, light and compact.",
+            "tags": [
+              "Towel",
+              "Design",
+              "80×160"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-towel-spitz-trio.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Ultra-Absorbent Towel · Spitz, Maltese & Bichon",
+            "desc": "Premium mikrofiber dəsmal, 80×160 sm, şpits, maltezer və bişon frize itlərinin təsviri ilə unikal dizayn; nəmi çox yaxşı hopdurur, tez quruyur, yüngül və yığcamdır.",
+            "tags": [
+              "Dəsmal",
+              "Dizayn",
+              "80×160"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Ultra-Absorbent Towel · Spitz, Maltese & Bichon",
+            "desc": "Премиальное полотенце из микрофибры 80×160 см, уникальный дизайн с шпицем, мальтезе и бишон фризе; отлично впитывает влагу, быстро сохнет, лёгкое и компактное.",
+            "tags": [
+              "Полотенце",
+              "Дизайн",
+              "80×160"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Ultra-Absorbent Towel · Spitz, Maltese & Bichon",
+            "desc": "Premium microfiber towel, 80×160 cm, unique design with Pomeranian spitz, Maltese and Bichon Frise; highly absorbent, quick-drying, light and compact.",
+            "tags": [
+              "Towel",
+              "Design",
+              "80×160"
             ]
           }
         },
@@ -499,59 +667,65 @@ const BRANDS_EXTRA = {
           "img": "assets/products/tpl-acc-towel-ultra.webp",
           "az": {
             "cat": "Aksesuar",
-            "name": "Ultra-Absorbent Microfiber Towel",
-            "desc": "Premium ultra-hopdurucu mikrofiber dəsmal; xüsusilə yumşaq və yüksək hopdurma qabiliyyəti, səyahət üçün rahat. 80×160 sm-ə qədər.",
+            "name": "Ultra-Absorbent Towel · Maltese, Shih Tzu & Lhasa Apso",
+            "desc": "Premium mikrofiber dəsmal, 80×160 sm, maltezer, şi-tsu və lhasa-apso itlərinin təsviri ilə unikal dizayn; nəmi çox yaxşı hopdurur, tez quruyur, yüngül və yığcamdır.",
             "tags": [
               "Dəsmal",
-              "Premium"
+              "Dizayn",
+              "80×160"
             ]
           },
           "ru": {
             "cat": "Аксессуар",
-            "name": "Ultra-Absorbent Microfiber Towel",
-            "desc": "Премиальное ультравпитывающее полотенце из микрофибры; особенно мягкое, с высокой впитываемостью, удобно в поездках. До 80×160 см.",
+            "name": "Ultra-Absorbent Towel · Maltese, Shih Tzu & Lhasa Apso",
+            "desc": "Премиальное полотенце из микрофибры 80×160 см, уникальный дизайн с мальтезе, ши-тцу и лхаса апсо; отлично впитывает влагу, быстро сохнет, лёгкое и компактное.",
             "tags": [
               "Полотенце",
-              "Премиум"
+              "Дизайн",
+              "80×160"
             ]
           },
           "en": {
             "cat": "Accessory",
-            "name": "Ultra-Absorbent Microfiber Towel",
-            "desc": "Premium ultra-absorbent microfiber towel; exceptionally soft with superior absorption, travel-friendly. Up to 80×160 cm.",
+            "name": "Ultra-Absorbent Towel · Maltese, Shih Tzu & Lhasa Apso",
+            "desc": "Premium microfiber towel, 80×160 cm, unique design with Maltese, Shih Tzu and Lhasa Apso; highly absorbent, quick-drying, light and compact.",
             "tags": [
               "Towel",
-              "Premium"
+              "Design",
+              "80×160"
             ]
           }
         },
         {
-          "img": "assets/products/tpl-acc-towel-cool.webp",
+          "img": "assets/products/tpl-acc-towel-round.webp",
           "az": {
             "cat": "Aksesuar",
-            "name": "Drying & Cooling Towel",
-            "desc": "Quruducu və sərinləşdirici PVA dəsmal; isti havada sərinlədir, yumşaq və tez hopdurur, təkrar istifadə olunur. 64×43 sm, müxtəlif rənglər.",
+            "name": "Round Microfiber Towel",
+            "desc": "Dairəvi mikrofiber dəsmal, 150×150 sm, unikal dizayn: çəhrayı fonda mavi naxışlar və saçaqlar; tez quruyur, nəmi yaxşı hopdurur, yüngül və yığcamdır.",
             "tags": [
               "Dəsmal",
-              "Sərinləşdirici"
+              "Dairəvi",
+              "150×150"
             ]
           },
           "ru": {
             "cat": "Аксессуар",
-            "name": "Drying & Cooling Towel",
-            "desc": "Сушащее и охлаждающее PVA-полотенце; охлаждает в жару, мягкое и быстро впитывает, многоразовое. 64×43 см, разные цвета.",
+            "name": "Round Microfiber Towel",
+            "desc": "Круглое полотенце из микрофибры 150×150 см, уникальный дизайн: розовое с синими деталями и бахромой; быстро сохнет, хорошо впитывает, лёгкое и компактное.",
             "tags": [
               "Полотенце",
-              "Охлаждение"
+              "Круглое",
+              "150×150"
             ]
           },
           "en": {
             "cat": "Accessory",
-            "name": "Drying & Cooling Towel",
-            "desc": "Drying and cooling PVA towel; cools in hot weather, soft, fast-absorbing and reusable. 64×43 cm, several colours.",
+            "name": "Round Microfiber Towel",
+            "desc": "Round microfiber towel, 150×150 cm, unique design: pink with blue details and fringes; quick-drying, highly absorbent, light and compact.",
             "tags": [
               "Towel",
-              "Cooling"
+              "Round",
+              "150×150"
             ]
           }
         }
@@ -566,80 +740,35 @@ const BRANDS_EXTRA = {
       "species": "both",
       "items": [
         {
-          "img": "assets/products/tpl-acc-rake.webp",
+          "img": "assets/products/tpl-acc-slicker-soft11.webp",
           "az": {
             "cat": "Aksesuar",
-            "name": "Deshedding Undercoat Rake",
-            "desc": "Fırlanan ikiqat paslanmayan polad dişli alt tük darağı (0,8 və 0,6 mm aralıq): üst tükü zədələmədən ölü alt tükü çıxarır. M və L ölçüləri.",
+            "name": "Curved Slicker Brush · Soft 11 mm",
+            "desc": "Böyük əyri puxoderka, 17,5×10,6 sm; nazik və yumşaq 11 mm paslanmayan polad pinlər, elastik yastıq və sürüşməyən sap; tükü darayır, dolaşıqları açır. Bənövşəyi.",
             "tags": [
-              "Alt tük",
-              "Tük tökülməsi",
-              "M · L"
-            ],
-            "full": [
-              "TAURO alt tük darağı tükə müntəzəm qulluq üçün nəzərdə tutulub: artıq tükü və ölü alt tükü effektiv şəkildə çıxarır. Tam quru və dolaşıqsız tükdə istifadə edin — belə daramaq bərabər və nəzarətli olur.",
-              "Paslanmayan poladdan ikiqat dişlər sürtünməni və mexaniki qıcıqlanmanı azaldır, qulluq daha yumşaq və bərabər olur. İki diş aralığı (0,8 və 0,6 mm) üst tükü zədələmədən və dəriyə artıq yük vermədən alt tükü yığır.",
-              "Balanslı konstruksiya və erqonomik sap uzun müddət işləyəndə də əldə möhkəm durur və kəskin dartmaların qarşısını almağa kömək edir.",
-              "Ölçünü tükün sahəsinə və heyvanın bədən quruluşuna görə seçin. Müntəzəm daramaq alt tükün keçələşməsini azaldır, evdə və ya salonda qulluğu asanlaşdırır."
-            ],
-            "sections": [
-              {
-                "title": "Ölçülər",
-                "list": [
-                  "M — 76 × 40 mm daraq hissəsi, narıncı sap",
-                  "L — 110 × 40 mm daraq hissəsi, bənövşəyi sap"
-                ]
-              }
+              "Puxoderka",
+              "Yumşaq",
+              "11 mm"
             ]
           },
           "ru": {
             "cat": "Аксессуар",
-            "name": "Deshedding Undercoat Rake",
-            "desc": "Грабли для подшёрстка с вращающимися двойными зубьями из нержавеющей стали (шаг 0,8 и 0,6 мм): убирают отмерший подшёрсток, не повреждая остевой волос. Размеры M и L.",
+            "name": "Curved Slicker Brush · Soft 11 mm",
+            "desc": "Большая изогнутая пуходёрка 17,5×10,6 см; тонкие мягкие стальные пины 11 мм, эластичная подушка и нескользящая ручка; расчёсывает и распутывает шерсть. Фиолетовая.",
             "tags": [
-              "Подшёрсток",
-              "Линька",
-              "M · L"
-            ],
-            "full": [
-              "Грабли TAURO для подшёрстка предназначены для регулярного ухода: они эффективно удаляют лишнюю шерсть и отмерший подшёрсток. Используйте их на полностью сухой и распутанной шерсти — так вычёсывание будет ровным и контролируемым.",
-              "Двойные зубья из нержавеющей стали снижают трение и механическое раздражение, поэтому уход становится мягче и равномернее. Два шага зубьев (0,8 и 0,6 мм) собирают подшёрсток, не повреждая остевой волос и не нагружая кожу.",
-              "Сбалансированная конструкция и эргономичная ручка надёжно лежат в руке даже при долгой работе и помогают избегать резких рывков.",
-              "Размер подбирайте по площади шерсти и сложению питомца. Регулярное вычёсывание уменьшает свалявшийся подшёрсток и упрощает груминг дома или в салоне."
-            ],
-            "sections": [
-              {
-                "title": "Размеры",
-                "list": [
-                  "M — полотно 76 × 40 мм, оранжевая ручка",
-                  "L — полотно 110 × 40 мм, фиолетовая ручка"
-                ]
-              }
+              "Пуходёрка",
+              "Мягкая",
+              "11 мм"
             ]
           },
           "en": {
             "cat": "Accessory",
-            "name": "Deshedding Undercoat Rake",
-            "desc": "Undercoat rake with rotating double stainless-steel teeth (0.8 and 0.6 mm spacing): removes dead undercoat without damaging the top coat. Sizes M and L.",
+            "name": "Curved Slicker Brush · Soft 11 mm",
+            "desc": "Large curved slicker brush, 17.5×10.6 cm; thin, soft 11 mm stainless-steel pins, flexible cushion and non-slip handle; brushes and detangles the coat. Purple.",
             "tags": [
-              "Undercoat",
-              "Shedding",
-              "M · L"
-            ],
-            "full": [
-              "The TAURO undercoat rake is designed for regular coat care: it effectively removes excess coat and dead undercoat. Use it on a completely dry, tangle-free coat for even, controlled brushing.",
-              "Double stainless-steel teeth reduce friction and mechanical irritation, making grooming gentler and more consistent. Two tooth spacings (0.8 and 0.6 mm) collect the undercoat without damaging the top coat or straining the skin.",
-              "The balanced construction and ergonomic handle give a secure grip during long sessions and help avoid sudden pulling movements.",
-              "Choose the size by coat area and body build. Regular brushing reduces undercoat matting and makes grooming easier at home or in a salon."
-            ],
-            "sections": [
-              {
-                "title": "Sizes",
-                "list": [
-                  "M — 76 × 40 mm blade, orange handle",
-                  "L — 110 × 40 mm blade, purple handle"
-                ]
-              }
+              "Slicker",
+              "Soft",
+              "11 mm"
             ]
           }
         },
@@ -647,59 +776,290 @@ const BRANDS_EXTRA = {
           "img": "assets/products/tpl-acc-slicker.webp",
           "az": {
             "cat": "Aksesuar",
-            "name": "Slicker Brush",
-            "desc": "Tükü daramaq və ölü tükü çıxarmaq üçün puxoderka (slicker) fırçası.",
+            "name": "Curved Slicker Brush · Soft 20 mm",
+            "desc": "Böyük əyri puxoderka, 17,5×10,6 sm; nazik və yumşaq 20 mm paslanmayan polad pinlər, elastik yastıq və sürüşməyən sap; ölü tükü və dolaşıqları çıxarır. Bənövşəyi.",
             "tags": [
-              "Fırça",
-              "Daraq"
+              "Puxoderka",
+              "Yumşaq",
+              "20 mm"
             ]
           },
           "ru": {
             "cat": "Аксессуар",
-            "name": "Slicker Brush",
-            "desc": "Пуходёрка (slicker) для расчёсывания и удаления отмершей шерсти.",
+            "name": "Curved Slicker Brush · Soft 20 mm",
+            "desc": "Большая изогнутая пуходёрка 17,5×10,6 см; тонкие мягкие стальные пины 20 мм, эластичная подушка и нескользящая ручка; удаляет отмершую шерсть и колтуны. Фиолетовая.",
             "tags": [
-              "Щётка",
-              "Расчёсывание"
+              "Пуходёрка",
+              "Мягкая",
+              "20 мм"
             ]
           },
           "en": {
             "cat": "Accessory",
-            "name": "Slicker Brush",
-            "desc": "Slicker brush for detangling and removing loose, dead hair.",
+            "name": "Curved Slicker Brush · Soft 20 mm",
+            "desc": "Large curved slicker brush, 17.5×10.6 cm; thin, soft 20 mm stainless-steel pins, flexible cushion and non-slip handle; removes dead hair and tangles. Purple.",
             "tags": [
-              "Brush",
-              "Grooming"
+              "Slicker",
+              "Soft",
+              "20 mm"
             ]
           }
         },
         {
-          "img": "assets/products/tpl-acc-woodbrush.webp",
+          "img": "assets/products/tpl-acc-slicker-soft25.webp",
           "az": {
             "cat": "Aksesuar",
-            "name": "Wooden Pin Brush",
-            "desc": "Ağac saplı pin fırça (Almaniyada istehsal); gündəlik daramaq və tükə parıltı vermək üçün.",
+            "name": "Curved Slicker Brush · Soft 25 mm",
+            "desc": "Böyük əyri puxoderka, 17,5×10,6 sm; uzun, yumşaq 25 mm polad pinlər 135° bucaq altında — uzun və sıx tük üçün (retriver, samoyed, men-kun). Bənövşəyi və çəhrayı.",
             "tags": [
-              "Fırça",
-              "Ağac"
+              "Puxoderka",
+              "Yumşaq",
+              "25 mm"
             ]
           },
           "ru": {
             "cat": "Аксессуар",
-            "name": "Wooden Pin Brush",
-            "desc": "Деревянная щётка с пинами (сделано в Германии); для ежедневного расчёсывания и придания блеска шерсти.",
+            "name": "Curved Slicker Brush · Soft 25 mm",
+            "desc": "Большая изогнутая пуходёрка 17,5×10,6 см; длинные мягкие пины 25 мм под углом 135° — для длинной и густой шерсти (ретриверы, самоеды, мейн-куны). Фиолетовая и розовая.",
             "tags": [
-              "Щётка",
-              "Дерево"
+              "Пуходёрка",
+              "Мягкая",
+              "25 мм"
             ]
           },
           "en": {
             "cat": "Accessory",
-            "name": "Wooden Pin Brush",
-            "desc": "Wooden pin brush (made in Germany); for daily brushing and adding shine to the coat.",
+            "name": "Curved Slicker Brush · Soft 25 mm",
+            "desc": "Large curved slicker brush, 17.5×10.6 cm; long, soft 25 mm steel pins angled at 135° for long, dense coats (Retrievers, Samoyeds, Maine Coons). Purple and pink.",
+            "tags": [
+              "Slicker",
+              "Soft",
+              "25 mm"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-slicker-hard20.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Curved Slicker Brush · Hard 20 mm",
+            "desc": "Böyük əyri puxoderka, 17,5×10,6 sm; nazik və sərt 20 mm paslanmayan polad pinlər sıx, qalın tükdə dolaşıqları tükü qırmadan açır. Nanə rəngi.",
+            "tags": [
+              "Puxoderka",
+              "Sərt",
+              "20 mm"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Curved Slicker Brush · Hard 20 mm",
+            "desc": "Большая изогнутая пуходёрка 17,5×10,6 см; тонкие жёсткие пины 20 мм из нержавеющей стали распутывают густую плотную шерсть, не ломая волос. Мятная.",
+            "tags": [
+              "Пуходёрка",
+              "Жёсткая",
+              "20 мм"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Curved Slicker Brush · Hard 20 mm",
+            "desc": "Large curved slicker brush, 17.5×10.6 cm; thin, hard 20 mm stainless-steel pins untangle dense, thick coats without breaking the hair. Mint.",
+            "tags": [
+              "Slicker",
+              "Hard",
+              "20 mm"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-slicker-hard25.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Curved Slicker Brush · Hard 25 mm",
+            "desc": "Böyük əyri puxoderka, 17,5×10,6 sm; nazik və sərt 25 mm paslanmayan polad pinlər — sıx və qalın tük üçün, dolaşıqları açır. Nanə rəngi.",
+            "tags": [
+              "Puxoderka",
+              "Sərt",
+              "25 mm"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Curved Slicker Brush · Hard 25 mm",
+            "desc": "Большая изогнутая пуходёрка 17,5×10,6 см; тонкие жёсткие пины 25 мм из нержавеющей стали — для густой плотной шерсти, распутывают колтуны. Мятная.",
+            "tags": [
+              "Пуходёрка",
+              "Жёсткая",
+              "25 мм"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Curved Slicker Brush · Hard 25 mm",
+            "desc": "Large curved slicker brush, 17.5×10.6 cm; thin, hard 25 mm stainless-steel pins for dense, thick coats; untangle mats. Mint.",
+            "tags": [
+              "Slicker",
+              "Hard",
+              "25 mm"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-slicker-plastic.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Plastic Slicker Brush",
+            "desc": "Əyri 20 mm paslanmayan polad pinli və antistatik örtüklü plastik puxoderka (slicker) fırçası; ölü tükü və dolaşıqları çıxarır, bütün tük tipləri üçün. Bənövşəyi və nanə rəngi.",
+            "tags": [
+              "Fırça",
+              "Puxoderka"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Plastic Slicker Brush",
+            "desc": "Пластиковая пуходёрка с изогнутыми пинами из нержавеющей стали 20 мм и антистатическим покрытием; удаляет отмершую шерсть и колтуны, для всех типов шерсти. Фиолетовая и мятная.",
+            "tags": [
+              "Щётка",
+              "Пуходёрка"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Plastic Slicker Brush",
+            "desc": "Plastic slicker brush with curved 20 mm stainless-steel pins and an anti-static coating; removes dead hair and tangles, for all coat types. Purple and mint.",
             "tags": [
               "Brush",
-              "Wood"
+              "Slicker"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-narrowbrush.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Narrow Grooming Brush",
+            "desc": "Dar puxoderka fırçası, 10,5×6,5 sm, nazik və sərt 20 mm paslanmayan polad pinlərlə; ağız-burun, qulaq, qoltuq altı və pəncələrə rahat çatır. Bənövşəyi və nanə rəngi.",
+            "tags": [
+              "Fırça",
+              "Dar"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Narrow Grooming Brush",
+            "desc": "Узкая пуходёрка 10,5×6,5 см с тонкими жёсткими пинами из нержавеющей стали 20 мм; легко достаёт до морды, ушей, подмышек и лап. Фиолетовая и мятная.",
+            "tags": [
+              "Щётка",
+              "Узкая"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Narrow Grooming Brush",
+            "desc": "Narrow slicker brush, 10.5×6.5 cm, with thin, hard 20 mm stainless-steel pins; easily reaches the muzzle, ears, armpits and paws. Purple and mint.",
+            "tags": [
+              "Brush",
+              "Narrow"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-rimbrush.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Metal Rim Slicker Brush",
+            "desc": "Metal çərçivəli, 11 mm paslanmayan polad pinli və fıstıq ağacı saplı puxoderka fırçası; tükü qabardır, ölü tükü və dolaşıqları çıxarır. S, M, L ölçüləri.",
+            "tags": [
+              "Fırça",
+              "Puxoderka",
+              "S · M · L"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Metal Rim Slicker Brush",
+            "desc": "Пуходёрка с металлической рамкой, пинами из нержавеющей стали 11 мм и ручкой из бука; распушает шерсть, удаляет отмерший волос и колтуны. Размеры S, M, L.",
+            "tags": [
+              "Щётка",
+              "Пуходёрка",
+              "S · M · L"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Metal Rim Slicker Brush",
+            "desc": "Slicker brush with a metal rim, 11 mm stainless-steel pins and a beechwood handle; fluffs the coat and removes dead hair and tangles. Sizes S, M, L.",
+            "tags": [
+              "Brush",
+              "Slicker",
+              "S · M · L"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-woodslicker-m.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Wooden Slicker Brush M",
+            "desc": "Düzbucaqlı puxoderka, M ölçü (9,2×17 sm); əyri 11 mm polad pinlər, elastik yastıq, antistatik örtük və rezin örtüklü bərk ağac sap. Bənövşəyi.",
+            "tags": [
+              "Fırça",
+              "Ağac",
+              "M"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Wooden Slicker Brush M",
+            "desc": "Прямоугольная пуходёрка, размер M (9,2×17 см); изогнутые пины 11 мм, эластичная подушка, антистатик и ручка из твёрдой древесины с резиновым покрытием. Фиолетовая.",
+            "tags": [
+              "Щётка",
+              "Дерево",
+              "M"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Wooden Slicker Brush M",
+            "desc": "Rectangular slicker brush, size M (9.2×17 cm); curved 11 mm steel pins, elastic cushion, anti-static coating and rubber-coated hardwood handle. Purple.",
+            "tags": [
+              "Brush",
+              "Wood",
+              "M"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-woodslicker.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Wooden Slicker Brush L",
+            "desc": "Düzbucaqlı puxoderka, L ölçü (12×17 sm); yumşaq əyri 11 mm polad pinlər, elastik yastıq, antistatik örtük və sürüşməyən ağac sap. Nanə rəngi.",
+            "tags": [
+              "Fırça",
+              "Ağac",
+              "L"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Wooden Slicker Brush L",
+            "desc": "Прямоугольная пуходёрка, размер L (12×17 см); мягкие изогнутые пины 11 мм, эластичная подушка, антистатик и нескользящая деревянная ручка. Мятная.",
+            "tags": [
+              "Щётка",
+              "Дерево",
+              "L"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Wooden Slicker Brush L",
+            "desc": "Rectangular slicker brush, size L (12×17 cm); soft curved 11 mm steel pins, elastic cushion, anti-static coating and non-slip wooden handle. Mint.",
+            "tags": [
+              "Brush",
+              "Wood",
+              "L"
             ]
           }
         },
@@ -707,8 +1067,56 @@ const BRANDS_EXTRA = {
           "img": "assets/products/tpl-acc-massagebrush.webp",
           "az": {
             "cat": "Aksesuar",
-            "name": "Massage Brush",
-            "desc": "Oval uclu paslanmayan polad pinləri və antistatik örtüyü olan taxta masaj fırçası; sıx tükü darayır, orta və iri cinslər üçün. İki ölçü.",
+            "name": "Massage Brush 27×9 cm",
+            "desc": "Böyük taxta masaj fırçası, 27×9 sm; oval uclu 17 mm paslanmayan polad pinlər və antistatik örtük; sıx tükü darayır, orta və iri cinslər üçün.",
+            "tags": [
+              "Fırça",
+              "Masaj",
+              "Böyük"
+            ],
+            "full": [
+              "Tauro Pro Line masaj fırçası peşəkar qruminq alətidir: yüngüldür, erqonomik forması isə əlin yorulmasının qarşısını alır. Xüsusi forması sayəsində ən sıx tükü belə darayır; orta və iri cinslər, həmçinin bol tüklü heyvanlar üçün nəzərdə tutulub.",
+              "STOP texnologiyası pinlərin yastığın içinə ilişib qalmasına imkan vermir, oval uclar isə dərini yumşaq masaj edir və qan dövranını yaxşılaşdırır. Antistatik örtük tükün elektriklənməsinin qarşısını alır, tük daha hamar və parlaq qalır.",
+              "Sap bərk ağacdan, pinlər paslanmayan poladdandır. Bütün tük tipləri üçün uyğundur."
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Massage Brush 27×9 cm",
+            "desc": "Большая деревянная массажная щётка 27×9 см; стальные пины 17 мм с овальными кончиками и антистатик; прочёсывает густую шерсть, для средних и крупных пород.",
+            "tags": [
+              "Щётка",
+              "Массаж",
+              "Большая"
+            ],
+            "full": [
+              "Массажная щётка Tauro Pro Line — профессиональный инструмент для груминга: она лёгкая, а эргономичная форма помогает рукам не уставать. Благодаря особой форме щётка прочёсывает даже самую густую шерсть; она предназначена для средних и крупных пород и питомцев с обильной шерстью.",
+              "Технология STOP не даёт пинам застревать в подушке, а овальные кончики мягко массируют кожу и улучшают кровообращение. Антистатическое покрытие не даёт шерсти электризоваться, поэтому она остаётся более гладкой и блестящей.",
+              "Ручка из твёрдой древесины, пины из нержавеющей стали. Подходит для всех типов шерсти."
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Massage Brush 27×9 cm",
+            "desc": "Large wooden massage brush, 27×9 cm; 17 mm oval-tipped stainless-steel pins and an anti-static coating; combs dense coats, for medium and large breeds.",
+            "tags": [
+              "Brush",
+              "Massage",
+              "Large"
+            ],
+            "full": [
+              "The Tauro Pro Line Massage Brush is a professional grooming tool: it is lightweight, and its ergonomic shape helps prevent hand fatigue. Thanks to its special shape it combs through even the densest coats; it is designed for medium and large breeds and pets with a lot of coat.",
+              "STOP technology keeps the pins from getting stuck inside the cushion, and the oval tips gently massage the skin and improve blood circulation. The anti-static coating stops the hair from becoming electrified, so the coat stays smoother and shinier.",
+              "Hardwood handle and stainless-steel pins. Suitable for all coat types."
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-massagebrush-s.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Massage Brush 22.5×6.5 cm",
+            "desc": "Taxta masaj fırçası, 22,5×6,5 sm; oval uclu uzun 22 mm polad pinlər tükü qırmadan dolaşıqları açır, antistatik örtük; orta və iri cinslər üçün.",
             "tags": [
               "Fırça",
               "Masaj",
@@ -722,8 +1130,8 @@ const BRANDS_EXTRA = {
           },
           "ru": {
             "cat": "Аксессуар",
-            "name": "Massage Brush",
-            "desc": "Деревянная массажная щётка со стальными пинами с овальными кончиками и антистатическим покрытием; прочёсывает густую шерсть, для средних и крупных пород. Два размера.",
+            "name": "Massage Brush 22.5×6.5 cm",
+            "desc": "Деревянная массажная щётка 22,5×6,5 см; длинные стальные пины 22 мм с овальными кончиками распутывают шерсть, не ломая волос, антистатик; для средних и крупных пород.",
             "tags": [
               "Щётка",
               "Массаж",
@@ -737,8 +1145,8 @@ const BRANDS_EXTRA = {
           },
           "en": {
             "cat": "Accessory",
-            "name": "Massage Brush",
-            "desc": "Wooden massage brush with oval-tipped stainless-steel pins and an anti-static coating; combs through dense coats, for medium and large breeds. Two sizes.",
+            "name": "Massage Brush 22.5×6.5 cm",
+            "desc": "Wooden massage brush, 22.5×6.5 cm; long 22 mm oval-tipped steel pins detangle without breaking the hair, anti-static coating; for medium and large breeds.",
             "tags": [
               "Brush",
               "Massage",
@@ -752,32 +1160,266 @@ const BRANDS_EXTRA = {
           }
         },
         {
-          "img": "assets/products/tpl-acc-comb.webp",
+          "img": "assets/products/tpl-acc-woodbrush.webp",
           "az": {
             "cat": "Aksesuar",
-            "name": "Metal Grooming Comb",
-            "desc": "Paslanmayan polad daraq; seyrək və sıx dişlər, dolaşıqlığı açmaq və tükü səliqəyə salmaq üçün. Düz və əyri variantlarda.",
+            "name": "Wooden Pin Brush",
+            "desc": "Armud ağacından oval pin fırça, 18,5×4,8 sm; 16 mm taxta (vələs) pinlər, antistatik; həssas dəri və gənc heyvanlar üçün. Almaniyada istehsal.",
             "tags": [
-              "Daraq",
-              "Metal"
+              "Fırça",
+              "Ağac"
             ]
           },
           "ru": {
             "cat": "Аксессуар",
-            "name": "Metal Grooming Comb",
-            "desc": "Металлический гребень из нержавеющей стали; редкие и частые зубья, для распутывания и укладки шерсти. Прямой и изогнутый варианты.",
+            "name": "Wooden Pin Brush",
+            "desc": "Овальная щётка из груши 18,5×4,8 см с деревянными пинами из граба 16 мм, антистатик; для чувствительной кожи и молодых питомцев. Сделано в Германии.",
             "tags": [
-              "Гребень",
-              "Металл"
+              "Щётка",
+              "Дерево"
             ]
           },
           "en": {
             "cat": "Accessory",
-            "name": "Metal Grooming Comb",
-            "desc": "Stainless-steel grooming comb; coarse and fine teeth for detangling and finishing the coat. Straight and curved versions.",
+            "name": "Wooden Pin Brush",
+            "desc": "Oval pear-wood pin brush, 18.5×4.8 cm, with 16 mm hornbeam wooden pins, anti-static; for sensitive skin and young pets. Made in Germany.",
+            "tags": [
+              "Brush",
+              "Wood"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-comb-m.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Metal Grooming Comb M · 19 cm",
+            "desc": "Xrom örtüklü metal daraq, M ölçü, 19 sm; 69 diş (3,2 sm), seyrək və sıx hissələr; tükü kökündən qaldırır, dolaşıqları açır, nəmə davamlıdır.",
+            "tags": [
+              "Daraq",
+              "Metal",
+              "M"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Metal Grooming Comb M · 19 cm",
+            "desc": "Металлическая расчёска с хромовым покрытием, M, 19 см; 69 зубьев по 3,2 см, редкая и частая части; поднимает шерсть от корней, не боится влаги.",
+            "tags": [
+              "Расчёска",
+              "Металл",
+              "M"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Metal Grooming Comb M · 19 cm",
+            "desc": "Chrome-plated metal comb, size M, 19 cm; 69 teeth (3.2 cm) with wide and narrow sections; lifts the coat from the roots, moisture-resistant.",
             "tags": [
               "Comb",
-              "Metal"
+              "Metal",
+              "M"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-comb-oval.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Oval Metal Comb L · 16.5 cm",
+            "desc": "Oval formalı metal daraq, L, 16,5 sm; xrom örtüklü dəmir, 69 diş (3,2 sm), seyrək və sıx hissələr; ağız-burun və pəncələri ehtiyatla darayır.",
+            "tags": [
+              "Daraq",
+              "Metal",
+              "Oval"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Oval Metal Comb L · 16.5 cm",
+            "desc": "Овальная металлическая расчёска L, 16,5 см; хромированное железо, 69 зубьев по 3,2 см, редкая и частая части; бережно прочёсывает морду и лапы.",
+            "tags": [
+              "Расчёска",
+              "Металл",
+              "Овальная"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Oval Metal Comb L · 16.5 cm",
+            "desc": "Oval metal comb, size L, 16.5 cm; chrome-plated iron, 69 teeth (3.2 cm) with wide and narrow sections; gently combs the muzzle and paws.",
+            "tags": [
+              "Comb",
+              "Metal",
+              "Oval"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-comb.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Metal Grooming Comb L · 24.5 cm",
+            "desc": "Xrom örtüklü metal daraq, L ölçü, 24,5 sm; seyrək və sıx dişlər (77 diş, 3,9 sm); dolaşıqları açır, tükə həcm verir, nəmə davamlıdır.",
+            "tags": [
+              "Daraq",
+              "Metal",
+              "L"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Metal Grooming Comb L · 24.5 cm",
+            "desc": "Металлическая расчёска с хромовым покрытием, L, 24,5 см; редкие и частые зубья (77 шт., 3,9 см); распутывает шерсть и придаёт объём, не боится влаги.",
+            "tags": [
+              "Расчёска",
+              "Металл",
+              "L"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Metal Grooming Comb L · 24.5 cm",
+            "desc": "Chrome-plated metal comb, size L, 24.5 cm; wide and narrow teeth (77 teeth, 3.9 cm); detangles and adds volume to the coat, moisture-resistant.",
+            "tags": [
+              "Comb",
+              "Metal",
+              "L"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-comb-sparse.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Wide-Tooth Metal Comb L · 24.5 cm",
+            "desc": "Seyrək dişli metal daraq, L ölçü, 24,5 sm; xrom örtüklü dəmir, 47 diş (3,9 sm); qırxımdan əvvəl tükü kökündən qaldırır və həcm verir.",
+            "tags": [
+              "Daraq",
+              "Seyrək diş",
+              "L"
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Wide-Tooth Metal Comb L · 24.5 cm",
+            "desc": "Металлическая расчёска с редкими зубьями, L, 24,5 см; хромированное железо, 47 зубьев по 3,9 см; поднимает шерсть от корней перед стрижкой, придаёт объём.",
+            "tags": [
+              "Расчёска",
+              "Редкие зубья",
+              "L"
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Wide-Tooth Metal Comb L · 24.5 cm",
+            "desc": "Wide-tooth metal comb, size L, 24.5 cm; chrome-plated iron, 47 teeth (3.9 cm); lifts the coat from the roots before trimming and adds volume.",
+            "tags": [
+              "Comb",
+              "Wide teeth",
+              "L"
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-rake-m.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Deshedding Undercoat Rake M",
+            "desc": "Alt tük darağı, M ölçü: fırlanan ikiqat paslanmayan polad dişlər (76×40 mm, 0,8 və 0,6 mm aralıq) üst tükü zədələmədən ölü alt tükü çıxarır. Narıncı sap.",
+            "tags": [
+              "Alt tük",
+              "Tük tökülməsi",
+              "M"
+            ],
+            "full": [
+              "TAURO alt tük darağı tükə müntəzəm qulluq üçün nəzərdə tutulub: artıq tükü və ölü alt tükü effektiv şəkildə çıxarır. Tam quru və dolaşıqsız tükdə istifadə edin — belə daramaq bərabər və nəzarətli olur.",
+              "Paslanmayan poladdan ikiqat dişlər sürtünməni və mexaniki qıcıqlanmanı azaldır, qulluq daha yumşaq və bərabər olur. İki diş aralığı (0,8 və 0,6 mm) üst tükü zədələmədən və dəriyə artıq yük vermədən alt tükü yığır.",
+              "Balanslı konstruksiya və erqonomik sap uzun müddət işləyəndə də əldə möhkəm durur və kəskin dartmaların qarşısını almağa kömək edir.",
+              "Ölçünü tükün sahəsinə və heyvanın bədən quruluşuna görə seçin. Müntəzəm daramaq alt tükün keçələşməsini azaldır, evdə və ya salonda qulluğu asanlaşdırır."
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Deshedding Undercoat Rake M",
+            "desc": "Грабли для подшёрстка, размер M: вращающиеся двойные зубья из нержавеющей стали (76×40 мм, шаг 0,8 и 0,6 мм) убирают подшёрсток, не повреждая ость. Оранжевая ручка.",
+            "tags": [
+              "Подшёрсток",
+              "Линька",
+              "M"
+            ],
+            "full": [
+              "Грабли TAURO для подшёрстка предназначены для регулярного ухода: они эффективно удаляют лишнюю шерсть и отмерший подшёрсток. Используйте их на полностью сухой и распутанной шерсти — так вычёсывание будет ровным и контролируемым.",
+              "Двойные зубья из нержавеющей стали снижают трение и механическое раздражение, поэтому уход становится мягче и равномернее. Два шага зубьев (0,8 и 0,6 мм) собирают подшёрсток, не повреждая остевой волос и не нагружая кожу.",
+              "Сбалансированная конструкция и эргономичная ручка надёжно лежат в руке даже при долгой работе и помогают избегать резких рывков.",
+              "Размер подбирайте по площади шерсти и сложению питомца. Регулярное вычёсывание уменьшает свалявшийся подшёрсток и упрощает груминг дома или в салоне."
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Deshedding Undercoat Rake M",
+            "desc": "Undercoat rake, size M: rotating double stainless-steel teeth (76×40 mm, 0.8 and 0.6 mm spacing) remove dead undercoat without harming the top coat. Orange handle.",
+            "tags": [
+              "Undercoat",
+              "Shedding",
+              "M"
+            ],
+            "full": [
+              "The TAURO undercoat rake is designed for regular coat care: it effectively removes excess coat and dead undercoat. Use it on a completely dry, tangle-free coat for even, controlled brushing.",
+              "Double stainless-steel teeth reduce friction and mechanical irritation, making grooming gentler and more consistent. Two tooth spacings (0.8 and 0.6 mm) collect the undercoat without damaging the top coat or straining the skin.",
+              "The balanced construction and ergonomic handle give a secure grip during long sessions and help avoid sudden pulling movements.",
+              "Choose the size by coat area and body build. Regular brushing reduces undercoat matting and makes grooming easier at home or in a salon."
+            ]
+          }
+        },
+        {
+          "img": "assets/products/tpl-acc-rake.webp",
+          "az": {
+            "cat": "Aksesuar",
+            "name": "Deshedding Undercoat Rake L",
+            "desc": "Alt tük darağı, L ölçü: fırlanan ikiqat paslanmayan polad dişlər (110×40 mm, 0,8 və 0,6 mm aralıq) üst tükü zədələmədən ölü alt tükü çıxarır. Bənövşəyi sap.",
+            "tags": [
+              "Alt tük",
+              "Tük tökülməsi",
+              "L"
+            ],
+            "full": [
+              "TAURO alt tük darağı tükə müntəzəm qulluq üçün nəzərdə tutulub: artıq tükü və ölü alt tükü effektiv şəkildə çıxarır. Tam quru və dolaşıqsız tükdə istifadə edin — belə daramaq bərabər və nəzarətli olur.",
+              "Paslanmayan poladdan ikiqat dişlər sürtünməni və mexaniki qıcıqlanmanı azaldır, qulluq daha yumşaq və bərabər olur. İki diş aralığı (0,8 və 0,6 mm) üst tükü zədələmədən və dəriyə artıq yük vermədən alt tükü yığır.",
+              "Balanslı konstruksiya və erqonomik sap uzun müddət işləyəndə də əldə möhkəm durur və kəskin dartmaların qarşısını almağa kömək edir.",
+              "Ölçünü tükün sahəsinə və heyvanın bədən quruluşuna görə seçin. Müntəzəm daramaq alt tükün keçələşməsini azaldır, evdə və ya salonda qulluğu asanlaşdırır."
+            ]
+          },
+          "ru": {
+            "cat": "Аксессуар",
+            "name": "Deshedding Undercoat Rake L",
+            "desc": "Грабли для подшёрстка, размер L: вращающиеся двойные зубья из нержавеющей стали (110×40 мм, шаг 0,8 и 0,6 мм) убирают подшёрсток, не повреждая ость. Фиолетовая ручка.",
+            "tags": [
+              "Подшёрсток",
+              "Линька",
+              "L"
+            ],
+            "full": [
+              "Грабли TAURO для подшёрстка предназначены для регулярного ухода: они эффективно удаляют лишнюю шерсть и отмерший подшёрсток. Используйте их на полностью сухой и распутанной шерсти — так вычёсывание будет ровным и контролируемым.",
+              "Двойные зубья из нержавеющей стали снижают трение и механическое раздражение, поэтому уход становится мягче и равномернее. Два шага зубьев (0,8 и 0,6 мм) собирают подшёрсток, не повреждая остевой волос и не нагружая кожу.",
+              "Сбалансированная конструкция и эргономичная ручка надёжно лежат в руке даже при долгой работе и помогают избегать резких рывков.",
+              "Размер подбирайте по площади шерсти и сложению питомца. Регулярное вычёсывание уменьшает свалявшийся подшёрсток и упрощает груминг дома или в салоне."
+            ]
+          },
+          "en": {
+            "cat": "Accessory",
+            "name": "Deshedding Undercoat Rake L",
+            "desc": "Undercoat rake, size L: rotating double stainless-steel teeth (110×40 mm, 0.8 and 0.6 mm spacing) remove dead undercoat without harming the top coat. Purple handle.",
+            "tags": [
+              "Undercoat",
+              "Shedding",
+              "L"
+            ],
+            "full": [
+              "The TAURO undercoat rake is designed for regular coat care: it effectively removes excess coat and dead undercoat. Use it on a completely dry, tangle-free coat for even, controlled brushing.",
+              "Double stainless-steel teeth reduce friction and mechanical irritation, making grooming gentler and more consistent. Two tooth spacings (0.8 and 0.6 mm) collect the undercoat without damaging the top coat or straining the skin.",
+              "The balanced construction and ergonomic handle give a secure grip during long sessions and help avoid sudden pulling movements.",
+              "Choose the size by coat area and body build. Regular brushing reduces undercoat matting and makes grooming easier at home or in a salon."
             ]
           }
         }
@@ -2116,10 +2758,6 @@ const CATALOG_SECTIONS = {
   add("misoko", "dogs", "latex", {"az": "Lateks heyvancıqlar və fiqurlar", "ru": "Латексные зверюшки и фигурки", "en": "Latex animals & figures"}, {"img": "assets/products/misoko-beirj06665.webp", "az": {"cat": "Lateks oyuncaq", "name": "Large shark", "desc": "Böyük lateks oyuncaq «Köpəkbalığı», mavi, 29,5 sm; elastik və möhkəm, asan təmizlənir və nəmə davamlıdır, evdə və çöldə oyun üçün.", "tags": ["Lateks", "Böyük"]}, "ru": {"cat": "Латексная игрушка", "name": "Большая акула", "desc": "Большая латексная игрушка «Акула», голубая, 29,5 см; эластичная и прочная, легко моется и не боится влаги, для игр дома и на улице.", "tags": ["Латекс", "Большая"]}, "en": {"cat": "Latex toy", "name": "Large shark", "desc": "Large latex toy “Shark” in blue, 29.5 cm; elastic and durable, easy to clean and moisture-resistant, for play at home and outdoors.", "tags": ["Latex", "Large"]}});
   add("misoko", "dogs", "latex", {"az": "Lateks heyvancıqlar və fiqurlar", "ru": "Латексные зверюшки и фигурки", "en": "Latex animals & figures"}, {"img": "assets/products/misoko-beimr01528.webp", "az": {"cat": "Lateks oyuncaq", "name": "Egg", "desc": "Yumurta formalı lateks oyuncaq; gözlənilməz istiqamətlərə sıçrayır və tutma, gətirmə oyunlarında iti diqqətli saxlayır. Çəhrayı 11,5 sm və ya bənövşəyi 11 sm.", "tags": ["Lateks", "Gətirmə"]}, "ru": {"cat": "Латексная игрушка", "name": "Яйцо", "desc": "Латексная игрушка в форме яйца; отскакивает в неожиданных направлениях и держит собаку в тонусе в играх «апорт» и «лови». Розовая 11,5 см или фиолетовая 11 см.", "tags": ["Латекс", "Апорт"]}, "en": {"cat": "Latex toy", "name": "Egg", "desc": "Egg-shaped latex toy; bounces in unexpected directions and keeps the dog alert in fetch and catch games. Pink 11.5 cm or purple 11 cm.", "tags": ["Latex", "Fetch"]}});
   add("misoko", "dogs", "balls", {"az": "Səsli lateks toplar", "ru": "Латексные мячики с пищалкой", "en": "Squeaky latex balls"}, {"img": "assets/products/misoko-beixj00258.webp", "az": {"cat": "Lateks oyuncaq", "name": "Spiky rugby ball", "desc": "Rezin və lateksdən tikanlı reqbi topu, yaşıl-narıncı, 9 sm; oval forması gözlənilməz sıçrayır, rezin möhkəmlik verir. Kiçik və orta cinslər üçün.", "tags": ["Lateks", "Rezin"]}, "ru": {"cat": "Латексная игрушка", "name": "Мяч для регби с шипами", "desc": "Мяч для регби с шипами из резины и латекса, зелёно-оранжевый, 9 см; овальная форма отскакивает непредсказуемо, резина добавляет прочности. Для мелких и средних пород.", "tags": ["Латекс", "Резина"]}, "en": {"cat": "Latex toy", "name": "Spiky rugby ball", "desc": "Spiky rubber-and-latex rugby ball, green and orange, 9 cm; the oval shape bounces unpredictably, rubber adds strength. For small and medium breeds.", "tags": ["Latex", "Rubber"]}});
-  add("tpl", "both", "accessories", {"az": "Daraqlar və fırçalar", "ru": "Расчёски и щётки", "en": "Brushes & combs"}, {"img": "assets/products/tpl-acc-slicker-plastic.webp", "az": {"cat": "Aksesuar", "name": "Plastic Slicker Brush", "desc": "Əyri 20 mm paslanmayan polad pinli və antistatik örtüklü plastik puxoderka (slicker) fırçası; ölü tükü və dolaşıqları çıxarır, bütün tük tipləri üçün. Bənövşəyi və nanə rəngi.", "tags": ["Fırça", "Puxoderka"]}, "ru": {"cat": "Аксессуар", "name": "Plastic Slicker Brush", "desc": "Пластиковая пуходёрка с изогнутыми пинами из нержавеющей стали 20 мм и антистатическим покрытием; удаляет отмершую шерсть и колтуны, для всех типов шерсти. Фиолетовая и мятная.", "tags": ["Щётка", "Пуходёрка"]}, "en": {"cat": "Accessory", "name": "Plastic Slicker Brush", "desc": "Plastic slicker brush with curved 20 mm stainless-steel pins and an anti-static coating; removes dead hair and tangles, for all coat types. Purple and mint.", "tags": ["Brush", "Slicker"]}});
-  add("tpl", "both", "accessories", {"az": "Daraqlar və fırçalar", "ru": "Расчёски и щётки", "en": "Brushes & combs"}, {"img": "assets/products/tpl-acc-narrowbrush.webp", "az": {"cat": "Aksesuar", "name": "Narrow Grooming Brush", "desc": "Dar puxoderka fırçası, 10,5×6,5 sm, nazik və sərt 20 mm paslanmayan polad pinlərlə; ağız-burun, qulaq, qoltuq altı və pəncələrə rahat çatır. Bənövşəyi və nanə rəngi.", "tags": ["Fırça", "Dar"]}, "ru": {"cat": "Аксессуар", "name": "Narrow Grooming Brush", "desc": "Узкая пуходёрка 10,5×6,5 см с тонкими жёсткими пинами из нержавеющей стали 20 мм; легко достаёт до морды, ушей, подмышек и лап. Фиолетовая и мятная.", "tags": ["Щётка", "Узкая"]}, "en": {"cat": "Accessory", "name": "Narrow Grooming Brush", "desc": "Narrow slicker brush, 10.5×6.5 cm, with thin, hard 20 mm stainless-steel pins; easily reaches the muzzle, ears, armpits and paws. Purple and mint.", "tags": ["Brush", "Narrow"]}});
-  add("tpl", "both", "accessories", {"az": "Daraqlar və fırçalar", "ru": "Расчёски и щётки", "en": "Brushes & combs"}, {"img": "assets/products/tpl-acc-rimbrush.webp", "az": {"cat": "Aksesuar", "name": "Metal Rim Slicker Brush", "desc": "Metal çərçivəli, 11 mm paslanmayan polad pinli və fıstıq ağacı saplı puxoderka fırçası; tükü qabardır, ölü tükü və dolaşıqları çıxarır. S, M, L ölçüləri.", "tags": ["Fırça", "Puxoderka", "S · M · L"]}, "ru": {"cat": "Аксессуар", "name": "Metal Rim Slicker Brush", "desc": "Пуходёрка с металлической рамкой, пинами из нержавеющей стали 11 мм и ручкой из бука; распушает шерсть, удаляет отмерший волос и колтуны. Размеры S, M, L.", "tags": ["Щётка", "Пуходёрка", "S · M · L"]}, "en": {"cat": "Accessory", "name": "Metal Rim Slicker Brush", "desc": "Slicker brush with a metal rim, 11 mm stainless-steel pins and a beechwood handle; fluffs the coat and removes dead hair and tangles. Sizes S, M, L.", "tags": ["Brush", "Slicker", "S · M · L"]}});
-  add("tpl", "both", "accessories", {"az": "Daraqlar və fırçalar", "ru": "Расчёски и щётки", "en": "Brushes & combs"}, {"img": "assets/products/tpl-acc-woodslicker.webp", "az": {"cat": "Aksesuar", "name": "Wooden Slicker Brush", "desc": "Bərk ağac saplı, əyri 11 mm paslanmayan polad pinli və antistatik örtüklü düzbucaqlı puxoderka fırçası; bütün tük tipləri üçün. Nanə rəngi L və bənövşəyi M.", "tags": ["Fırça", "Ağac"]}, "ru": {"cat": "Аксессуар", "name": "Wooden Slicker Brush", "desc": "Прямоугольная пуходёрка с ручкой из твёрдой древесины, изогнутыми пинами из нержавеющей стали 11 мм и антистатическим покрытием; для всех типов шерсти. Мятная L и фиолетовая M.", "tags": ["Щётка", "Дерево"]}, "en": {"cat": "Accessory", "name": "Wooden Slicker Brush", "desc": "Rectangular slicker brush with a hardwood handle, curved 11 mm stainless-steel pins and an anti-static coating; for all coat types. Mint L and purple M.", "tags": ["Brush", "Wood"]}});
   add("tpl", "both", "accessories", {"az": "Qruminq çantaları", "ru": "Груминг-сумки", "en": "Grooming bags"}, {"img": "assets/products/tpl-acc-bag.webp", "az": {"cat": "Aksesuar", "name": "Grooming Bag", "desc": "Universal qruminq çantası, 25×30,5×18,5 sm; bir neçə cib, tənzimlənən çiyin qayışı və tutacaq; tük maşını, alətlər və qulluq vasitələri üçün. İki dizayn.", "tags": ["Çanta", "Qruminq"]}, "ru": {"cat": "Аксессуар", "name": "Grooming Bag", "desc": "Универсальная груминг-сумка 25×30,5×18,5 см с несколькими карманами, регулируемым плечевым ремнём и ручкой; для машинки, инструментов и средств ухода. Два дизайна.", "tags": ["Сумка", "Груминг"]}, "en": {"cat": "Accessory", "name": "Grooming Bag", "desc": "Universal grooming bag, 25×30.5×18.5 cm, with several pockets, an adjustable shoulder strap and a handle; holds clippers, tools and care products. Two designs.", "tags": ["Bag", "Grooming"]}});
   add("tpl", "both", "coat", {"az": "Pure Nature", "ru": "Pure Nature", "en": "Pure Nature"}, {"img": "assets/products/tpl-pn-elixir1.webp", "az": {"cat": "Eliksir", "name": "Nourishing Hair Elixir No. 1", "desc": "17 təbii aktiv komponentli qidalandırıcı tük eliksiri — arqan, itburnu və çətənə yağları, aloe vera; sağlam, sıx və möhkəm tük üçün. 30 ml.", "tags": ["Eliksir", "Qidalandırma"]}, "ru": {"cat": "Эликсир", "name": "Nourishing Hair Elixir No. 1", "desc": "Питательный эликсир для шерсти с 17 натуральными активными компонентами — масла арганы, шиповника и конопли, алоэ вера; для здоровой, густой и крепкой шерсти. 30 мл.", "tags": ["Эликсир", "Питание"]}, "en": {"cat": "Elixir", "name": "Nourishing Hair Elixir No. 1", "desc": "Nourishing coat elixir with 17 natural active ingredients — argan, rosehip and hemp oils, aloe vera; for a healthy, thick and strong coat. 30 ml.", "tags": ["Elixir", "Nourish"]}});
   add("tpl", "both", "coat", {"az": "Pure Nature", "ru": "Pure Nature", "en": "Pure Nature"}, {"img": "assets/products/tpl-pn-elixir2.webp", "az": {"cat": "Eliksir", "name": "Repairing Hair Elixir No. 2", "desc": "18 təbii aktiv komponentli bərpaedici tük eliksiri — arqan, çətənə, kopaiba və düyü kəpəyi yağları; quru, zəifləmiş tükə dərin nəm və parıltı verir. 30 ml.", "tags": ["Eliksir", "Bərpa"]}, "ru": {"cat": "Эликсир", "name": "Repairing Hair Elixir No. 2", "desc": "Восстанавливающий эликсир с 18 натуральными активными компонентами — масла арганы, конопли, копайбы и рисовых отрубей; увлажняет и придаёт блеск сухой шерсти. 30 мл.", "tags": ["Эликсир", "Восстановление"]}, "en": {"cat": "Elixir", "name": "Repairing Hair Elixir No. 2", "desc": "Repairing coat elixir with 18 natural active ingredients — argan, hemp, copaiba and rice bran oils; deep hydration and shine for a dry, weakened coat. 30 ml.", "tags": ["Elixir", "Repair"]}});
