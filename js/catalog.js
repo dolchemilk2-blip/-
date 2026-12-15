@@ -2611,42 +2611,6 @@ const BRANDS_EXTRA = {
       ]
     },
     {
-      group: { az: "İtlər üçün birdəfəlik bezlər", ru: "Подгузники для собак", en: "Dog diapers" },
-      species: "dogs",
-      items: [
-        { img: "assets/products/misoko-shamsk63047.webp",
-          az: { cat: "Aksesuar", name: "Disposable diapers", desc: "«Birdəfəlik bezlər» — gəzinti və gündəlik qulluq üçün aksesuar.", tags: ["Aksesuar"] },
-          ru: { cat: "Аксессуар", name: "Одноразовые подгузники", desc: "«Одноразовые подгузники» — аксессуар для прогулок и повседневного ухода.", tags: ["Аксессуар"] },
-          en: { cat: "Accessory", name: "Disposable diapers", desc: "“Disposable diapers” — an accessory for walks and everyday care.", tags: ["Accessory"] } },
-        { img: "assets/products/misoko-shamsk63048.webp",
-          az: { cat: "Gigiyena", name: "Disposable dog diapers (blue dogs print)", desc: "«Birdəfəlik it bezləri (mavi naxış)».", tags: ["Gigiyena"] },
-          ru: { cat: "Гигиена", name: "Одноразовые подгузники для собак (синий принт)", desc: "«Одноразовые подгузники для собак (синий принт)».", tags: ["Гигиена"] },
-          en: { cat: "Hygiene", name: "Disposable dog diapers (blue dogs print)", desc: "“Disposable dog diapers (blue dogs print)”.", tags: ["Hygiene"] } },
-        { img: "assets/products/misoko-shamsk63138.webp",
-          az: { cat: "Gigiyena", name: "Disposable dog diapers (orange/purple dogs print)", desc: "«Birdəfəlik it bezləri (narıncı-bənövşəyi naxış)».", tags: ["Gigiyena"] },
-          ru: { cat: "Гигиена", name: "Одноразовые подгузники для собак (оранжево-фиолетовый принт)", desc: "«Одноразовые подгузники для собак (оранжево-фиолетовый принт)».", tags: ["Гигиена"] },
-          en: { cat: "Hygiene", name: "Disposable dog diapers (orange/purple dogs print)", desc: "“Disposable dog diapers (orange/purple dogs print)”.", tags: ["Hygiene"] } }
-      ]
-    },
-    {
-      group: { az: "Altlıqlar və ləkə təmizləyici", ru: "Пелёнки и средство от пятен", en: "Pee pads & stain remover" },
-      species: "both",
-      items: [
-        { img: "assets/products/misoko-shamsk63055.webp",
-          az: { cat: "Gigiyena", name: "Disposable training pee pads (dog print)", desc: "«Birdəfəlik uducu altlıqlar (it naxışlı)».", tags: ["Gigiyena"] },
-          ru: { cat: "Гигиена", name: "Одноразовые впитывающие пеленки (принт с собаками)", desc: "«Одноразовые впитывающие пеленки (принт с собаками)».", tags: ["Гигиена"] },
-          en: { cat: "Hygiene", name: "Disposable training pee pads (dog print)", desc: "“Disposable training pee pads (dog print)”.", tags: ["Hygiene"] } },
-        { img: "assets/products/misoko-shamsk63057.webp",
-          az: { cat: "Gigiyena", name: "Disposable charcoal pee pads", desc: "«Birdəfəlik kömürlü altlıqlar».", tags: ["Gigiyena"] },
-          ru: { cat: "Гигиена", name: "Одноразовые угольные пеленки", desc: "«Одноразовые угольные пеленки».", tags: ["Гигиена"] },
-          en: { cat: "Hygiene", name: "Disposable charcoal pee pads", desc: "“Disposable charcoal pee pads”.", tags: ["Hygiene"] } },
-        { img: "assets/products/misoko-misok70743.webp",
-          az: { cat: "Gigiyena", name: "Stain & odour remover spray", desc: "Ləkə və qoxu təmizləyici sprey — 3 növ: limon, lavanda, qoxusuz.", tags: ["Gigiyena", "Limon", "Lavanda", "Qoxusuz"] },
-          ru: { cat: "Гигиена", name: "Спрей для удаления пятен и запахов", desc: "Спрей для удаления пятен и запахов — 3 вида: лимон, лаванда, без запаха.", tags: ["Гигиена", "Лимон", "Лаванда", "Без запаха"] },
-          en: { cat: "Hygiene", name: "Stain & odour remover spray", desc: "Stain & odour remover spray — 3 varieties: lemon, lavender, unscented.", tags: ["Hygiene", "Lemon", "Lavender", "Unscented"] } }
-      ]
-    },
-    {
       group: { az: "Qoruyucu yaxalıqlar", ru: "Защитные воротники", en: "Protective collars" },
       species: "both",
       items: [
@@ -2686,13 +2650,17 @@ const CATALOG_SECTIONS = {
     { id: "accessories", az: "Aksesuarlar",        ru: "Аксессуары",       en: "Accessories" }
   ],
   misoko: [
+    { id: "hygiene",     az: "Bezlər və altlıqlar",         ru: "Подгузники и пелёнки",      en: "Diapers & pee pads",
+      chip: { az: "Bezlər", ru: "Подгузники", en: "Diapers" } },
+    { id: "sprays",      az: "Qoxu və ləkə spreyləri",      ru: "Спреи от запахов и пятен",  en: "Odour & stain sprays",
+      chip: { az: "Spreylər", ru: "Спреи", en: "Sprays" } },
     { id: "soft",        az: "Yumşaq oyuncaqlar",           ru: "Мягкие игрушки",            en: "Soft toys" },
     { id: "latex",       az: "Lateks oyuncaqlar",           ru: "Латексные игрушки",         en: "Latex toys" },
     { id: "balls",       az: "Toplar",                      ru: "Мячи",                      en: "Balls" },
     { id: "rope",        az: "Kəndir və möhkəm oyuncaqlar", ru: "Канаты и прочные игрушки",  en: "Rope & tough toys",
       chip: { az: "Kəndirlər", ru: "Канаты", en: "Rope & tough" } },
     { id: "interactive", az: "İnteraktiv oyuncaqlar",       ru: "Интерактивные",             en: "Interactive" },
-    { id: "walk",        az: "Gəzinti və gigiyena",         ru: "Прогулка и гигиена",        en: "Walks & hygiene" }
+    { id: "walk",        az: "Gəzinti və səyahət",          ru: "Прогулка и поездки",        en: "Walks & travel" }
   ]
 };
 
@@ -2718,7 +2686,7 @@ const CATALOG_SECTIONS = {
       "Squeaky latex balls": "balls", "Soccer & tennis balls": "balls",
       "Rope & tug toys": "rope", "Strong — tough fabric toys": "rope", "Dental chew toys": "rope",
       "Interactive toys": "interactive",
-      "Travel water bottles": "walk", "Dog diapers": "walk", "Pee pads & stain remover": "walk", "Protective collars": "walk"
+      "Travel water bottles": "walk", "Protective collars": "walk"
     }
   };
   Object.keys(MAP).forEach(brand => {
@@ -2745,10 +2713,6 @@ const CATALOG_SECTIONS = {
     }
     g.items.push(item);
   };
-  add("misoko", "dogs", "walk", {"az": "İtlər üçün birdəfəlik bezlər", "ru": "Подгузники для собак", "en": "Dog diapers"}, {"img": "assets/products/misoko-hainmsk63981rin.webp", "az": {"cat": "Gigiyena", "name": "Reusable male dog diapers, set of 3", "desc": "Erkək itlər üçün yuyula bilən 3 qatlı bez-kəmərlər, 3 ədədlik dəst; ərazi işarələmə, sidik saxlaya bilməmə və tualet öyrədilməsi üçün, 300 dəfəyə qədər yuyulur. Ölçülər S, M.", "tags": ["Gigiyena", "Təkrar istifadə"]}, "ru": {"cat": "Гигиена", "name": "Многоразовые подгузники для кобелей, набор 3 шт.", "desc": "Моющиеся 3-слойные подгузники-пояса для кобелей, набор из 3 шт.; при метках, недержании и приучении к чистоте, до 300 стирок. Размеры S, M.", "tags": ["Гигиена", "Многоразовые"]}, "en": {"cat": "Hygiene", "name": "Reusable male dog diapers, set of 3", "desc": "Washable 3-layer belly-band diapers for male dogs, set of 3; for marking, incontinence and house training, up to 300 washes. Sizes S, M.", "tags": ["Hygiene", "Reusable"]}});
-  add("misoko", "dogs", "walk", {"az": "İtlər üçün birdəfəlik bezlər", "ru": "Подгузники для собак", "en": "Dog diapers"}, {"img": "assets/products/misoko-hainmsk63969rin.webp", "az": {"cat": "Gigiyena", "name": "Reusable female dog diapers, set of 3", "desc": "Dişi itlər üçün yuyula bilən 3 qatlı bezlər, 3 ədədlik dəst; qızışma dövrü, sidik saxlaya bilməmə və tualet öyrədilməsi üçün, 300 dəfəyə qədər yuyulur. Ölçülər S, M.", "tags": ["Gigiyena", "Təkrar istifadə"]}, "ru": {"cat": "Гигиена", "name": "Многоразовые подгузники для сук, набор 3 шт.", "desc": "Моющиеся 3-слойные подгузники для сук, набор из 3 шт.; во время течки, при недержании и приучении к чистоте, до 300 стирок. Размеры S, M.", "tags": ["Гигиена", "Многоразовые"]}, "en": {"cat": "Hygiene", "name": "Reusable female dog diapers, set of 3", "desc": "Washable 3-layer diapers for female dogs, set of 3; for heat, incontinence and house training, up to 300 washes. Sizes S, M.", "tags": ["Hygiene", "Reusable"]}});
-  add("misoko", "both", "walk", {"az": "Altlıqlar və ləkə təmizləyici", "ru": "Пелёнки и средство от пятен", "en": "Pee pads & stain remover"}, {"img": "assets/products/misoko-hainmsk70029.webp", "az": {"cat": "Gigiyena", "name": "Reusable pee pad", "desc": "Tualet öyrədilməsi üçün yuyula bilən 4 qatlı altlıq; alt qatı sürüşmür və cırılmır, pəncələri quru saxlayır, 90 °C-yə qədər yuyulur. 40×50 və ya 70×80 sm.", "tags": ["Gigiyena", "Təkrar istifadə"]}, "ru": {"cat": "Гигиена", "name": "Многоразовая впитывающая пелёнка", "desc": "Моющаяся 4-слойная пелёнка для приучения к туалету; нескользящий прочный низ, лапы остаются сухими, стирка до 90 °C. 40×50 или 70×80 см.", "tags": ["Гигиена", "Многоразовая"]}, "en": {"cat": "Hygiene", "name": "Reusable pee pad", "desc": "Washable 4-layer pee pad for house training; non-slip, tear-resistant bottom keeps paws dry, machine-washable at up to 90 °C. 40×50 or 70×80 cm.", "tags": ["Hygiene", "Reusable"]}});
-  add("misoko", "both", "walk", {"az": "Altlıqlar və ləkə təmizləyici", "ru": "Пелёнки и средство от пятен", "en": "Pee pads & stain remover"}, {"img": "assets/products/misoko-misok70742.webp", "az": {"cat": "Gigiyena", "name": "Cat litter odour & stain remover", "desc": "MISOKO & FRIENDS pişik tualeti üçün qoxusuz sprey, 750 ml; PRO-BACTERIA™ bioaktiv formulu sidik və nəcis qalıqlarını parçalayır, qoxuları neytrallaşdırır.", "tags": ["Gigiyena", "Pişiklər", "Qoxusuz"]}, "ru": {"cat": "Гигиена", "name": "Средство от запахов и пятен для кошачьего туалета", "desc": "Спрей без запаха MISOKO & FRIENDS для зоны кошачьего туалета, 750 мл; биоактивная формула PRO-BACTERIA™ расщепляет остатки мочи и кала и нейтрализует запахи.", "tags": ["Гигиена", "Кошки", "Без запаха"]}, "en": {"cat": "Hygiene", "name": "Cat litter odour & stain remover", "desc": "MISOKO & FRIENDS unscented spray for cat litter areas, 750 ml; the PRO-BACTERIA™ bioactive formula breaks down urine and faeces residues and neutralises odours.", "tags": ["Hygiene", "Cats", "Unscented"]}});
   add("misoko", "both", "walk", {"az": "Daşıma çantaları", "ru": "Переноски", "en": "Carriers"}, {"img": "assets/products/misoko-yiwmsk70610.webp", "az": {"cat": "Daşıma çantası", "name": "Car seat pet carrier", "desc": "Oturacaq qoruyuculu açıq avtomobil daşıma çantası; içi yumşaqdır, hündür kənarlar heyvanı qoruyur, salon tük və çirkdən təmiz qalır. Dəri, qəhvəyi və ya boz.", "tags": ["Daşıma", "Avtomobil"]}, "ru": {"cat": "Переноска", "name": "Автопереноска с защитой сиденья", "desc": "Открытая автопереноска с защитой сиденья; мягкая внутри, высокие бортики берегут питомца, салон остаётся чистым от шерсти и грязи. Кожа, коричневая или серая.", "tags": ["Переноска", "Авто"]}, "en": {"cat": "Carrier", "name": "Car seat pet carrier", "desc": "Open car-seat pet carrier with seat protection; soft inside, high sides keep the pet secure and the car free of hair and dirt. Leather, brown or grey.", "tags": ["Carrier", "Car"]}});
   add("misoko", "dogs", "soft", {"az": "Yumşaq plüş oyuncaqlar", "ru": "Плюшевые игрушки", "en": "Plush toys"}, {"img": "assets/products/misoko-beimr01275.webp", "az": {"cat": "Yumşaq oyuncaq", "name": "Carrot", "desc": "Yumşaq plüş oyuncaq «Kök», narıncı, 22,5 sm; uzun forması tutmaq və daşımaq üçün rahatdır, sakit oyun və yanında mürgüləmək üçün.", "tags": ["Plüş", "Yumşaq"]}, "ru": {"cat": "Плюшевая игрушка", "name": "Морковка", "desc": "Мягкая плюшевая игрушка «Морковка», оранжевая, 22,5 см; вытянутую форму удобно хватать и носить, для спокойной игры и сна рядом.", "tags": ["Плюш", "Мягкая"]}, "en": {"cat": "Plush toy", "name": "Carrot", "desc": "Soft plush toy “Carrot” in orange, 22.5 cm; the long shape is easy to grip and carry, for calm play, cuddling and naps.", "tags": ["Plush", "Soft"]}});
   add("misoko", "dogs", "soft", {"az": "Yumşaq plüş oyuncaqlar", "ru": "Плюшевые игрушки", "en": "Plush toys"}, {"img": "assets/products/misoko-beimr01514.webp", "az": {"cat": "Yumşaq oyuncaq", "name": "Round bird", "desc": "Yuvarlaq plüş oyuncaq «Quş», çəhrayı, 17 sm; yumşaq, toxunuşa xoş materiallardan, yüngül gəmirmək, daşımaq və qucaqlamaq üçün.", "tags": ["Plüş", "Yumşaq"]}, "ru": {"cat": "Плюшевая игрушка", "name": "Круглая птичка", "desc": "Круглая плюшевая игрушка «Птичка», розовая, 17 см; из мягких, приятных на ощупь материалов, для бережного покусывания, переноски и объятий.", "tags": ["Плюш", "Мягкая"]}, "en": {"cat": "Plush toy", "name": "Round bird", "desc": "Round plush toy “Bird” in pink, 17 cm; made of soft, pleasant-to-touch materials for gentle chewing, carrying and cuddling.", "tags": ["Plush", "Soft"]}});
@@ -2767,4 +2731,2337 @@ const CATALOG_SECTIONS = {
   add("tpl", "both", "coat", {"az": "Gil maska — Ultimate Repair", "ru": "Глиняная маска — Ultimate Repair", "en": "Clay mask — Ultimate Repair"}, {"img": "assets/products/tpl-un-claymask.webp", "az": {"cat": "Maska · Gil", "name": "Ultimate Repair Clay Mask", "desc": "Bütün tük tipləri üçün seolit və təbii gillərlə maska; çirki və artıq yağı təmizləyir, zədələnmiş dərini canlandırır, solğun tükü bərpa edir. 450 q.", "tags": ["Maska", "Gil"]}, "ru": {"cat": "Маска · Глина", "name": "Ultimate Repair Clay Mask", "desc": "Глиняная маска с цеолитом и натуральными глинами для всех типов шерсти; удаляет загрязнения и излишки жира, оживляет повреждённую кожу и тусклую шерсть. 450 г.", "tags": ["Маска", "Глина"]}, "en": {"cat": "Mask · Clay", "name": "Ultimate Repair Clay Mask", "desc": "Clay mask with zeolite and natural clays for all coat types; removes impurities and excess oil, revitalises damaged skin and restores a dull coat. 450 g.", "tags": ["Mask", "Clay"]}});
   add("tpl", "both", "coat", {"az": "Gündəlik qulluq", "ru": "Ежедневный уход", "en": "Daily care"}, {"img": "assets/products/tpl-pn-powder.webp", "az": {"cat": "Toz", "name": "Skin Care Powder", "desc": "100% mikronlaşdırılmış seolitdən Pure Nature tozu; kiçik kəsik və cızıqlar üçün, məsələn dırnaq kəsimindən sonra; nəmi və dəri yağını hopdurur. Ələkli qapaq, 30 q.", "tags": ["Toz", "Dəri qulluğu"]}, "ru": {"cat": "Пудра", "name": "Skin Care Powder", "desc": "Пудра Pure Nature из 100% микронизированного цеолита для мелких порезов и царапин, например после стрижки когтей; впитывает влагу и кожный жир. С ситом-дозатором, 30 г.", "tags": ["Пудра", "Уход за кожей"]}, "en": {"cat": "Powder", "name": "Skin Care Powder", "desc": "Pure Nature powder of 100% micronised zeolite for minor cuts and scratches, e.g. after nail trimming; absorbs moisture and skin oil. With a sifter cap, 30 g.", "tags": ["Powder", "Skin care"]}});
   add("tpl", "both", "coat", {"az": "Gündəlik qulluq", "ru": "Ежедневный уход", "en": "Daily care"}, {"img": "assets/products/tpl-pn-wipes.webp", "az": {"cat": "Nəm salfetlər", "name": "Wet Wipes with Aloe Vera", "desc": "İt və pişiklərin tükünü və dərisini təmizləmək üçün aloe veralı Pure Nature nəm salfetləri; yaxalamaq lazım deyil, spirtsiz və boyasız, bağlanan qablaşdırma. 40 əd.", "tags": ["Salfet", "Aloe vera"]}, "ru": {"cat": "Влажные салфетки", "name": "Wet Wipes with Aloe Vera", "desc": "Влажные салфетки Pure Nature с алоэ вера для очищения шерсти и кожи собак и кошек; без смывания, без спирта и красителей, закрывающаяся упаковка. 40 шт.", "tags": ["Салфетки", "Алоэ вера"]}, "en": {"cat": "Wet wipes", "name": "Wet Wipes with Aloe Vera", "desc": "Pure Nature wet wipes with aloe vera for cleaning the coat and skin of dogs and cats; no rinsing, alcohol- and dye-free, resealable pack. 40 pcs.", "tags": ["Wipes", "Aloe vera"]}});
+})();
+
+// Misoko — гигиена наверху каталога: подгузники и пелёнки (одноразовые / многоразовые, у групп — пояснение note,
+// чем Misoko лучше; источники — misoko.eu, kika-usa.com) и спреи от запахов и пятен (для собак — 3 аромата, для кошачьего туалета)
+(function addHygiene() {
+  const G = [
+    {
+      "group": {
+        "az": "Birdəfəlik bezlər",
+        "ru": "Одноразовые подгузники",
+        "en": "Disposable diapers"
+      },
+      "species": "dogs",
+      "sectionId": "hygiene",
+      "note": {
+        "az": "MISOKO & CO birdəfəlik bezlərinin içi yumşaq pambıqdandır, sızmaya qarşı 3D qanadları və bezi dəyişmək vaxtı gələndə rəngini dəyişən nəmlik indikatoru var. Brend iki dəfə dünya çempionu olmuş bişon-friz Misokonun adını daşıyır, məhsullar ailə itxanasında yaradılıb və yüzlərlə itin üzərində sınaqdan keçirilib.",
+        "ru": "У одноразовых подгузников MISOKO & CO мягкий хлопковый слой, 3D-бортики против протекания и индикатор влаги, который меняет цвет, когда подгузник пора менять. Бренд назван в честь Мисоко — бишон-фризе, двукратного чемпиона мира; продукция создана в семейном питомнике и проверена на сотнях собак.",
+        "en": "MISOKO & CO disposable diapers have a soft cotton core, 3D anti-leak wings and a wetness indicator that changes colour when it is time for a fresh one. The brand is named after Misoko, a two-time World Champion Bichon Frise, and its products were created in a family kennel and tested by hundreds of dogs."
+      },
+      "items": [
+        {
+          "img": "assets/products/misoko-shamsk63138.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Disposable female dog diapers, peach scent",
+            "desc": "Dişi itlər üçün «küçük və sümük» naxışlı birdəfəlik bezlər: pambıq qat, sızmaya qarşı 3D qanadlar, nəmlik indikatoru və quyruq dəliyi. Şaftalı ətri, 12 ədəd. Ölçülər S, M.",
+            "tags": [
+              "Gigiyena",
+              "Dişi itlər",
+              "Şaftalı"
+            ],
+            "full": [
+              "Qızışma dövründə və evi gözlənilməz «qəzalardan» qorumaq lazım olanda praktik və gigiyenik həll. Yumşaq pambıq qat nəmi tez hopdurur, it quru və rahat qalır, 3D yan qanadlar isə mayenin döşəməyə, divana və yatağa sızmasının qarşısını alır.",
+              "Nəmlik indikatoru rəngini dəyişərək bezi nə vaxt dəyişmək lazım olduğunu aydın göstərir. Elastik bel və quyruq dəliyi bezi yerində saxlayır, yapışqanlı bərkidicilər isə möhkəm tutur və tükə yapışmır. Yüngül şaftalı ətri xoşagəlməz qoxuları örtür, şən «küçük və sümük» naxışı da gözəl görünür."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "Yumşaq pambıq qat nəmi tez hopdurur",
+                  "3D qanadlar sızmadan qoruyur",
+                  "Nəmlik indikatoru — dəyişmək vaxtını görürsünüz",
+                  "Elastik bel və quyruq dəliyi — bez sürüşmür",
+                  "Bərkidicilər tükə yapışmır",
+                  "Şaftalı ətri xoşagəlməz qoxuları örtür",
+                  "Səfərdə rahatdır — birdəfəlikdir, yumaq lazım deyil"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "S — 12 ədəd",
+                  "M — 12 ədəd"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Одноразовые подгузники для сук, аромат персика",
+            "desc": "Одноразовые подгузники для сук с принтом «щенки и косточки»: хлопковый слой, 3D-бортики от протекания, индикатор влаги и отверстие для хвоста. Персик, 12 шт. Размеры S, M.",
+            "tags": [
+              "Гигиена",
+              "Для сук",
+              "Персик"
+            ],
+            "full": [
+              "Практичное гигиеническое решение на время течки и в любой ситуации, когда дом нужно защитить от «неприятностей». Мягкий хлопковый слой быстро впитывает влагу, собаке сухо и комфортно, а 3D-бортики не дают жидкости протечь на пол, диван или кровать.",
+              "Индикатор влаги меняет цвет и чётко показывает, когда подгузник пора менять. Эластичный пояс и отверстие для хвоста удерживают его на месте, а клейкие застёжки держат надёжно и не прилипают к шерсти. Лёгкий аромат персика маскирует неприятные запахи, а весёлый принт со щенками и косточками выглядит очень мило."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "Мягкий хлопковый слой быстро впитывает влагу",
+                  "3D-бортики защищают от протекания",
+                  "Индикатор влаги — видно, когда пора менять",
+                  "Эластичный пояс и отверстие для хвоста — подгузник не сползает",
+                  "Застёжки не прилипают к шерсти",
+                  "Аромат персика маскирует неприятные запахи",
+                  "Удобно в поездках — одноразовые, стирать не нужно"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "S — 12 шт.",
+                  "M — 12 шт."
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Disposable female dog diapers, peach scent",
+            "desc": "Disposable diapers for female dogs with a puppies & bones print: cotton core, 3D anti-leak wings, wetness indicator and tail hole. Peach scent, 12 pcs. Sizes S, M.",
+            "tags": [
+              "Hygiene",
+              "Females",
+              "Peach"
+            ],
+            "full": [
+              "A practical, hygienic solution during heat and whenever the home needs protecting from little accidents. The soft cotton core absorbs moisture quickly, so your dog stays dry and comfortable, while the 3D side wings stop liquid from leaking onto floors, sofas and beds.",
+              "The wetness indicator changes colour, so you can clearly see when it is time for a fresh diaper. An elastic waist and a tail hole keep the diaper in place, and the fastening tabs hold firmly without sticking to the fur. A light peach scent masks unpleasant odours, and the cheerful puppies-and-bones print looks great."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "Soft cotton core absorbs moisture quickly",
+                  "3D wings protect against leaks",
+                  "Wetness indicator — you can see when to change it",
+                  "Elastic waist and tail hole — the diaper doesn't slip",
+                  "Fastening tabs don't stick to the fur",
+                  "Peach scent masks unpleasant odours",
+                  "Handy for travel — single use, no washing"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "S — pack of 12",
+                  "M — pack of 12"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-shamsk63048.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Disposable male dog diapers, lemon scent",
+            "desc": "Erkək itlər üçün birdəfəlik bez-kəmərlər: pambıq qat, sızmaya qarşı 3D qanadlar, nəmlik indikatoru və elastik bel. Limon ətri, 12 ədəd, M ölçüsü; iki naxış.",
+            "tags": [
+              "Gigiyena",
+              "Erkək itlər",
+              "Limon"
+            ],
+            "full": [
+              "Erkək itin evdə ərazi işarələməsinin və təsadüfi sidik «qəzalarının» qarşısını almaq üçün tez və rahat həll — tualet öyrədilməsində və uzun səfərlərdə də köməyə gəlir. Bez-kəmər qarnı və erkəklərin adətən işarə qoyduğu ön hissəni örtür; yumşaq pambıq qat nəmi tez hopdurur, 3D qanadlar isə mayenin sızmasına imkan vermir.",
+              "Nəmlik indikatoru bezi dəyişmək vaxtını göstərir, elastik bel onun sürüşməsinə qoymur, yapışqanlı bərkidicilər isə möhkəm tutur və tükə yapışmır. Təravətli limon ətri xoşagəlməz qoxuları örtür. M ölçüsündə, mavi «küçüklər» və ya «küçük və sümük» naxışı ilə."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "Qarnı və erkəklərin işarə qoyduğu ön hissəni örtür",
+                  "Yumşaq pambıq qat nəmi tez hopdurur",
+                  "3D qanadlar sızmadan qoruyur",
+                  "Nəmlik indikatoru — dəyişmək vaxtını görürsünüz",
+                  "Elastik bel — bez sürüşmür",
+                  "Bərkidicilər tükə yapışmır",
+                  "Limon ətri xoşagəlməz qoxuları örtür"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "M — 12 ədəd (mavi «küçüklər» naxışı)",
+                  "M — 12 ədəd («küçük və sümük» naxışı)"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Одноразовые подгузники для кобелей, аромат лимона",
+            "desc": "Одноразовые подгузники-пояса для кобелей: хлопковый слой, 3D-бортики от протекания, индикатор влаги и эластичный пояс. Лимон, 12 шт., размер M; два принта.",
+            "tags": [
+              "Гигиена",
+              "Для кобелей",
+              "Лимон"
+            ],
+            "full": [
+              "Быстрое и удобное решение, чтобы кобель не оставлял метки и «лужи» дома; выручает и при приучении к чистоте, и в долгих поездках. Пояс закрывает живот и переднюю зону, где кобели обычно метят; мягкий хлопковый слой быстро впитывает влагу, а 3D-бортики не дают ей протечь.",
+              "Индикатор влаги показывает, когда пора менять подгузник, эластичный пояс не даёт ему сползать, а клейкие застёжки держат надёжно и не прилипают к шерсти. Свежий аромат лимона маскирует неприятные запахи. Размер M, синий принт со щенками или принт «щенки и косточки»."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "Закрывает живот и переднюю зону, где кобели метят",
+                  "Мягкий хлопковый слой быстро впитывает влагу",
+                  "3D-бортики защищают от протекания",
+                  "Индикатор влаги — видно, когда пора менять",
+                  "Эластичный пояс — подгузник не сползает",
+                  "Застёжки не прилипают к шерсти",
+                  "Аромат лимона маскирует неприятные запахи"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "M — 12 шт. (синий принт «щенки»)",
+                  "M — 12 шт. (принт «щенки и косточки»)"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Disposable male dog diapers, lemon scent",
+            "desc": "Disposable belly-wrap diapers for male dogs: cotton core, 3D anti-leak wings, wetness indicator and elastic waist. Lemon scent, 12 pcs, size M; two prints.",
+            "tags": [
+              "Hygiene",
+              "Males",
+              "Lemon"
+            ],
+            "full": [
+              "A quick, convenient way to stop a male dog from marking or wetting at home — and a help with house training and on long trips. The wrap covers the belly and the front zone where males usually mark; the soft cotton core absorbs moisture fast, and the 3D wings keep liquid from leaking out.",
+              "A wetness indicator shows when it is time to change the diaper, the elastic waist keeps it from slipping, and the fastening tabs hold firmly without sticking to the fur. A fresh lemon scent masks unpleasant odours. Size M, with a blue puppies print or a puppies-and-bones print."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "Covers the belly and the front zone where males mark",
+                  "Soft cotton core absorbs moisture quickly",
+                  "3D wings protect against leaks",
+                  "Wetness indicator — you can see when to change it",
+                  "Elastic waist — the diaper doesn't slip",
+                  "Fastening tabs don't stick to the fur",
+                  "Lemon scent masks unpleasant odours"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "M — pack of 12 (blue puppies print)",
+                  "M — pack of 12 (puppies & bones print)"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-shamsk63047.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Disposable male dog diapers, charcoal & lavender",
+            "desc": "Erkək itlər üçün birdəfəlik bez-kəmərlər: qoxu və bakteriyalara qarşı bambuk kömürü, nəmlik indikatoru, sızmaya qarşı 3D qanadlar. Lavanda ətri, 12 ədəd. Ölçülər S, L.",
+            "tags": [
+              "Gigiyena",
+              "Erkək itlər",
+              "Bambuk kömürü"
+            ],
+            "full": [
+              "Bezin içindəki bambuk kömürü xoşagəlməz qoxuları aradan qaldırır, bakteriyaların çoxalmasının qarşısını alır və təravət hissi verir, zərif lavanda ətri isə bunu tamamlayır. Bez-kəmər qarnı və erkəklərin işarə qoyduğu ön hissəni örtür — ərazi işarələmə, tualet öyrədilməsi və səfərlər üçün əla seçimdir.",
+              "Yumşaq pambıq qat nəmi tez hopdurur, 3D qanadlar sızmanın qarşısını alır, nəmlik indikatoru isə dəyişmək vaxtını göstərir. Elastik bel bezi möhkəm saxlayır, bərkidicilər tükə yapışmır. Boz «küçüklər» naxışı."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "Bambuk kömürü qoxunu aradan qaldırır, bakteriyaların çoxalmasını əngəlləyir",
+                  "Lavanda ətri əlavə təravət verir",
+                  "Yumşaq pambıq qat nəmi tez hopdurur",
+                  "3D qanadlar sızmadan qoruyur",
+                  "Nəmlik indikatoru — dəyişmək vaxtını görürsünüz",
+                  "Elastik bel və tükə yapışmayan bərkidicilər"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "S — 12 ədəd",
+                  "L — 12 ədəd"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Одноразовые подгузники для кобелей с углём и лавандой",
+            "desc": "Одноразовые подгузники-пояса для кобелей с бамбуковым углём против запахов и бактерий, индикатором влаги и 3D-бортиками. Аромат лаванды, 12 шт. Размеры S, L.",
+            "tags": [
+              "Гигиена",
+              "Для кобелей",
+              "Бамбуковый уголь"
+            ],
+            "full": [
+              "Бамбуковый уголь в составе устраняет неприятные запахи, препятствует размножению бактерий и дарит ощущение свежести, а нежный аромат лаванды дополняет эффект. Пояс закрывает живот и переднюю зону, где кобели метят, — отличный выбор при мечении территории, приучении к чистоте и в поездках.",
+              "Мягкий хлопковый слой быстро впитывает влагу, 3D-бортики защищают от протекания, а индикатор влаги показывает, когда пора менять. Эластичный пояс надёжно держит подгузник, застёжки не прилипают к шерсти. Серый принт со щенками."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "Бамбуковый уголь устраняет запахи и препятствует размножению бактерий",
+                  "Аромат лаванды дарит дополнительную свежесть",
+                  "Мягкий хлопковый слой быстро впитывает влагу",
+                  "3D-бортики защищают от протекания",
+                  "Индикатор влаги — видно, когда пора менять",
+                  "Эластичный пояс и застёжки, не прилипающие к шерсти"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "S — 12 шт.",
+                  "L — 12 шт."
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Disposable male dog diapers, charcoal & lavender",
+            "desc": "Disposable belly-wrap diapers for male dogs with bamboo charcoal against odours and bacteria, wetness indicator and 3D anti-leak wings. Lavender scent, 12 pcs. Sizes S, L.",
+            "tags": [
+              "Hygiene",
+              "Males",
+              "Bamboo charcoal"
+            ],
+            "full": [
+              "Bamboo charcoal in the core eliminates unpleasant odours, helps prevent the growth of bacteria and leaves a feeling of freshness, while a gentle lavender scent completes it. The wrap covers the belly and the front zone where males mark — a great choice for marking, house training and travel.",
+              "The soft cotton core absorbs moisture quickly, 3D wings stop leaks, and the wetness indicator shows when it is time to change. The elastic waist holds the diaper firmly, and the fastening tabs don't stick to the fur. Grey puppies print."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "Bamboo charcoal eliminates odours and helps prevent bacterial growth",
+                  "Lavender scent for extra freshness",
+                  "Soft cotton core absorbs moisture quickly",
+                  "3D wings protect against leaks",
+                  "Wetness indicator — you can see when to change it",
+                  "Elastic waist and fur-friendly fastening tabs"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "S — pack of 12",
+                  "L — pack of 12"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "az": "Təkrar istifadə olunan bezlər",
+        "ru": "Многоразовые подгузники",
+        "en": "Reusable diapers"
+      },
+      "species": "dogs",
+      "sectionId": "hygiene",
+      "note": {
+        "az": "MISOKO-nun təkrar istifadə olunan bezləri 3 qatlıdır və o qədər yaxşı hopdurur ki, əlavə altlıq lazım olmur; paltaryuyan maşında 300 dəfəyə qədər yuyulur. 3 ədədlik bir dəst uzun müddət kifayət edir — birdəfəlik bezlərlə müqayisədə həm qənaətli, həm də daha az tullantı deməkdir.",
+        "ru": "Многоразовые подгузники MISOKO — трёхслойные и впитывают так хорошо, что дополнительная прокладка не нужна; выдерживают до 300 стирок в машине. Одного набора из трёх штук хватает надолго — это экономнее одноразовых и меньше отходов.",
+        "en": "MISOKO reusable diapers have three layers and absorb so well that no extra pad is needed, and they withstand up to 300 machine washes. One set of three lasts a long time — more economical than disposables and far less waste."
+      },
+      "items": [
+        {
+          "img": "assets/products/misoko-hainmsk63981rin.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable male dog diapers Holidays, set of 3",
+            "desc": "Erkək itlər üçün 3 yuyula bilən bez-kəmərdən ibarət Holidays dəsti: raketlər, şirli cəngəllik və düz sarı. 3 qat, 300 dəfəyə qədər yuyulur. Ölçülər S, M.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "Erkək itlər"
+            ],
+            "full": [
+              "MISOKO-nun təkrar istifadə olunan bez-kəmərləri erkək it ərazini işarələyəndə, sidik saxlaya bilmədikdə və ya həyəcandan istəmədən sidik buraxdıqda evi təmiz saxlayır, tualet öyrədilməsində və uzun səfərlərdə də köməyə gəlir. Üç qat sayəsində o qədər yaxşı hopdurur ki, əlavə altlıq lazım olmur; su keçirməyən xarici qat sızmanın qarşısını alır, yumşaq daxili qat isə iti rahat saxlayır.",
+              "Holidays dəstində üç bez var: firuzəyi fonda raketlər, sarı fonda şirli cəngəllik naxışı və düz sarı rəngli bez. Dəstdə üç bez olduğundan biri yuyularkən digəri həmişə hazırdır; hər biri paltaryuyan maşında 300 dəfəyə qədər yuyula bilər."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "3 qat — əlavə altlıq lazım deyil",
+                  "Su keçirməyən PU laminatlı xarici qat, yumşaq daxili qat",
+                  "Maşında 300 dəfəyə qədər yuyulur, quruducuda qurudula bilər",
+                  "Tənzimlənən velcro bərkidici",
+                  "Ərazi işarələmə, sidik saxlaya bilməmə və tualet öyrədilməsi üçün",
+                  "Dəstdə 3 bez — təmiz bez həmişə əlinizin altındadır"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "S — bel çevrəsi 28,5–37 sm",
+                  "M — bel çevrəsi 32–44 sm"
+                ]
+              },
+              {
+                "title": "Qulluq",
+                "list": [
+                  "Paltaryuyan maşında yüksək temperaturda, əlavə yaxalama ilə yuyun",
+                  "Yumşaldıcı və ağardıcı istifadə etməyin",
+                  "Quruducuda və ya təbii şəkildə qurudun; ütüləməyin"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовые подгузники для кобелей Holidays, набор 3 шт.",
+            "desc": "Набор из 3 моющихся подгузников-поясов для кобелей Holidays: ракеты, джунгли со львами и однотонный жёлтый. 3 слоя, до 300 стирок. Размеры S, M.",
+            "tags": [
+              "Гигиена",
+              "Многоразовые",
+              "Для кобелей"
+            ],
+            "full": [
+              "Многоразовые подгузники-пояса MISOKO сохраняют дом в чистоте, когда кобель метит территорию, страдает недержанием или подтекает от волнения; выручают и при приучении к чистоте, и в долгих поездках. Благодаря трём слоям они впитывают так хорошо, что дополнительная прокладка не нужна; водонепроницаемый внешний слой защищает от протекания, а мягкая внутренняя подкладка обеспечивает комфорт.",
+              "В наборе Holidays три подгузника: бирюзовый с ракетами, жёлтый с джунглями и львами и однотонный жёлтый. Пока один в стирке, другой всегда под рукой, а каждый выдерживает до 300 стирок в машине."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "3 слоя — дополнительная прокладка не нужна",
+                  "Водонепроницаемый внешний слой с PU-ламинацией, мягкая подкладка",
+                  "До 300 стирок в машине, можно сушить в сушильной машине",
+                  "Регулируемая застёжка-липучка",
+                  "При мечении, недержании и приучении к чистоте",
+                  "3 подгузника в наборе — чистый всегда под рукой"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "S — обхват талии 28,5–37 см",
+                  "M — обхват талии 32–44 см"
+                ]
+              },
+              {
+                "title": "Уход",
+                "list": [
+                  "Стирать в машине при высокой температуре с дополнительным полосканием",
+                  "Не использовать кондиционер для белья и отбеливатель",
+                  "Сушить в сушильной машине или естественным образом; не гладить"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable male dog diapers Holidays, set of 3",
+            "desc": "Set of 3 washable belly-band diapers for male dogs, Holidays design: rockets, jungle with lions and solid yellow. 3 layers, up to 300 washes. Sizes S, M.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "Males"
+            ],
+            "full": [
+              "MISOKO reusable belly bands keep the home clean when a male dog marks his territory, has urinary incontinence or wets out of nervousness, and they help with house training and on long journeys. Thanks to three layers they absorb so well that no extra pad is needed; the waterproof outer layer stops leaks, and the soft inner lining keeps the dog comfortable.",
+              "The Holidays set contains three diapers: a turquoise print with rockets, a yellow jungle print with lions and a solid yellow one. With three in the set there is always a clean one ready while another is in the wash, and each can be machine-washed up to 300 times."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "3 layers — no extra pad needed",
+                  "Waterproof PU-laminated outer layer, soft inner lining",
+                  "Machine-washable up to 300 times, can be tumble-dried",
+                  "Adjustable hook-and-loop fastening",
+                  "For marking, incontinence and house training",
+                  "3 diapers in the set — a clean one is always at hand"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "S — waist 28.5–37 cm",
+                  "M — waist 32–44 cm"
+                ]
+              },
+              {
+                "title": "Care",
+                "list": [
+                  "Machine-wash at a high temperature with an extra rinse",
+                  "Do not use fabric softener or bleach",
+                  "Tumble-dry or air-dry; do not iron"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-hainmsk63987rin.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable male dog diapers Treasure, set of 3",
+            "desc": "Erkək itlər üçün 3 yuyula bilən bez-kəmərdən ibarət Treasure dəsti: düz firuzəyi, dəniz xəzinələri və raketlər. 3 qat, 300 dəfəyə qədər yuyulur. Ölçülər S, M.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "Erkək itlər"
+            ],
+            "full": [
+              "MISOKO-nun təkrar istifadə olunan bez-kəmərləri erkək it ərazini işarələyəndə, sidik saxlaya bilmədikdə və ya həyəcandan istəmədən sidik buraxdıqda evi təmiz saxlayır, tualet öyrədilməsində və uzun səfərlərdə də köməyə gəlir. Üç qat sayəsində o qədər yaxşı hopdurur ki, əlavə altlıq lazım olmur; su keçirməyən xarici qat sızmanın qarşısını alır, yumşaq daxili qat isə iti rahat saxlayır.",
+              "Treasure dəstində üç bez var: düz firuzəyi bez, mavi fonda dəniz xəzinələri naxışı və firuzəyi fonda raketlər və planetlər. Dəstdə üç bez olduğundan biri yuyularkən digəri həmişə hazırdır; hər biri paltaryuyan maşında 300 dəfəyə qədər yuyula bilər."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "3 qat — əlavə altlıq lazım deyil",
+                  "Su keçirməyən PU laminatlı xarici qat, yumşaq daxili qat",
+                  "Maşında 300 dəfəyə qədər yuyulur, quruducuda qurudula bilər",
+                  "Tənzimlənən velcro bərkidici",
+                  "Ərazi işarələmə, sidik saxlaya bilməmə və tualet öyrədilməsi üçün",
+                  "Dəstdə 3 bez — təmiz bez həmişə əlinizin altındadır"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "S — bel çevrəsi 28,5–37 sm",
+                  "M — bel çevrəsi 32–44 sm"
+                ]
+              },
+              {
+                "title": "Qulluq",
+                "list": [
+                  "Paltaryuyan maşında yüksək temperaturda, əlavə yaxalama ilə yuyun",
+                  "Yumşaldıcı və ağardıcı istifadə etməyin",
+                  "Quruducuda və ya təbii şəkildə qurudun; ütüləməyin"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовые подгузники для кобелей Treasure, набор 3 шт.",
+            "desc": "Набор из 3 моющихся подгузников-поясов для кобелей Treasure: однотонный бирюзовый, морские сокровища и ракеты. 3 слоя, до 300 стирок. Размеры S, M.",
+            "tags": [
+              "Гигиена",
+              "Многоразовые",
+              "Для кобелей"
+            ],
+            "full": [
+              "Многоразовые подгузники-пояса MISOKO сохраняют дом в чистоте, когда кобель метит территорию, страдает недержанием или подтекает от волнения; выручают и при приучении к чистоте, и в долгих поездках. Благодаря трём слоям они впитывают так хорошо, что дополнительная прокладка не нужна; водонепроницаемый внешний слой защищает от протекания, а мягкая внутренняя подкладка обеспечивает комфорт.",
+              "В наборе Treasure три подгузника: однотонный бирюзовый, синий с морскими сокровищами и бирюзовый с ракетами и планетами. Пока один в стирке, другой всегда под рукой, а каждый выдерживает до 300 стирок в машине."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "3 слоя — дополнительная прокладка не нужна",
+                  "Водонепроницаемый внешний слой с PU-ламинацией, мягкая подкладка",
+                  "До 300 стирок в машине, можно сушить в сушильной машине",
+                  "Регулируемая застёжка-липучка",
+                  "При мечении, недержании и приучении к чистоте",
+                  "3 подгузника в наборе — чистый всегда под рукой"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "S — обхват талии 28,5–37 см",
+                  "M — обхват талии 32–44 см"
+                ]
+              },
+              {
+                "title": "Уход",
+                "list": [
+                  "Стирать в машине при высокой температуре с дополнительным полосканием",
+                  "Не использовать кондиционер для белья и отбеливатель",
+                  "Сушить в сушильной машине или естественным образом; не гладить"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable male dog diapers Treasure, set of 3",
+            "desc": "Set of 3 washable belly-band diapers for male dogs, Treasure design: solid turquoise, sea treasures and rockets. 3 layers, up to 300 washes. Sizes S, M.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "Males"
+            ],
+            "full": [
+              "MISOKO reusable belly bands keep the home clean when a male dog marks his territory, has urinary incontinence or wets out of nervousness, and they help with house training and on long journeys. Thanks to three layers they absorb so well that no extra pad is needed; the waterproof outer layer stops leaks, and the soft inner lining keeps the dog comfortable.",
+              "The Treasure set contains three diapers: a solid turquoise one, a blue sea-treasure print and a turquoise print with rockets and planets. With three in the set there is always a clean one ready while another is in the wash, and each can be machine-washed up to 300 times."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "3 layers — no extra pad needed",
+                  "Waterproof PU-laminated outer layer, soft inner lining",
+                  "Machine-washable up to 300 times, can be tumble-dried",
+                  "Adjustable hook-and-loop fastening",
+                  "For marking, incontinence and house training",
+                  "3 diapers in the set — a clean one is always at hand"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "S — waist 28.5–37 cm",
+                  "M — waist 32–44 cm"
+                ]
+              },
+              {
+                "title": "Care",
+                "list": [
+                  "Machine-wash at a high temperature with an extra rinse",
+                  "Do not use fabric softener or bleach",
+                  "Tumble-dry or air-dry; do not iron"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-hainmsk63975rin.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable male dog diapers Voyage, set of 3",
+            "desc": "Erkək itlər üçün 3 yuyula bilən bez-kəmərdən ibarət Voyage dəsti: düz narıncı, buludlar və təyyarələr, dəniz xəzinələri. 3 qat, 300 dəfəyə qədər yuyulur. Ölçü S.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "Erkək itlər"
+            ],
+            "full": [
+              "MISOKO-nun təkrar istifadə olunan bez-kəmərləri erkək it ərazini işarələyəndə, sidik saxlaya bilmədikdə və ya həyəcandan istəmədən sidik buraxdıqda evi təmiz saxlayır, tualet öyrədilməsində və uzun səfərlərdə də köməyə gəlir. Üç qat sayəsində o qədər yaxşı hopdurur ki, əlavə altlıq lazım olmur; su keçirməyən xarici qat sızmanın qarşısını alır, yumşaq daxili qat isə iti rahat saxlayır.",
+              "Voyage dəstində üç bez var: düz narıncı bez, açıq boz-yaşıl fonda buludlar və təyyarələr, mavi fonda dəniz xəzinələri naxışı. Dəstdə üç bez olduğundan biri yuyularkən digəri həmişə hazırdır; hər biri paltaryuyan maşında 300 dəfəyə qədər yuyula bilər."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "3 qat — əlavə altlıq lazım deyil",
+                  "Su keçirməyən PU laminatlı xarici qat, yumşaq daxili qat",
+                  "Maşında 300 dəfəyə qədər yuyulur, quruducuda qurudula bilər",
+                  "Tənzimlənən velcro bərkidici",
+                  "Ərazi işarələmə, sidik saxlaya bilməmə və tualet öyrədilməsi üçün",
+                  "Dəstdə 3 bez — təmiz bez həmişə əlinizin altındadır"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "S — bel çevrəsi 28,5–37 sm"
+                ]
+              },
+              {
+                "title": "Qulluq",
+                "list": [
+                  "Paltaryuyan maşında yüksək temperaturda, əlavə yaxalama ilə yuyun",
+                  "Yumşaldıcı və ağardıcı istifadə etməyin",
+                  "Quruducuda və ya təbii şəkildə qurudun; ütüləməyin"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовые подгузники для кобелей Voyage, набор 3 шт.",
+            "desc": "Набор из 3 моющихся подгузников-поясов для кобелей Voyage: однотонный оранжевый, облака и самолёты, морские сокровища. 3 слоя, до 300 стирок. Размер S.",
+            "tags": [
+              "Гигиена",
+              "Многоразовые",
+              "Для кобелей"
+            ],
+            "full": [
+              "Многоразовые подгузники-пояса MISOKO сохраняют дом в чистоте, когда кобель метит территорию, страдает недержанием или подтекает от волнения; выручают и при приучении к чистоте, и в долгих поездках. Благодаря трём слоям они впитывают так хорошо, что дополнительная прокладка не нужна; водонепроницаемый внешний слой защищает от протекания, а мягкая внутренняя подкладка обеспечивает комфорт.",
+              "В наборе Voyage три подгузника: однотонный оранжевый, светло-серо-зелёный с облаками и самолётами и синий с морскими сокровищами. Пока один в стирке, другой всегда под рукой, а каждый выдерживает до 300 стирок в машине."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "3 слоя — дополнительная прокладка не нужна",
+                  "Водонепроницаемый внешний слой с PU-ламинацией, мягкая подкладка",
+                  "До 300 стирок в машине, можно сушить в сушильной машине",
+                  "Регулируемая застёжка-липучка",
+                  "При мечении, недержании и приучении к чистоте",
+                  "3 подгузника в наборе — чистый всегда под рукой"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "S — обхват талии 28,5–37 см"
+                ]
+              },
+              {
+                "title": "Уход",
+                "list": [
+                  "Стирать в машине при высокой температуре с дополнительным полосканием",
+                  "Не использовать кондиционер для белья и отбеливатель",
+                  "Сушить в сушильной машине или естественным образом; не гладить"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable male dog diapers Voyage, set of 3",
+            "desc": "Set of 3 washable belly-band diapers for male dogs, Voyage design: solid orange, clouds and planes, sea treasures. 3 layers, up to 300 washes. Size S.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "Males"
+            ],
+            "full": [
+              "MISOKO reusable belly bands keep the home clean when a male dog marks his territory, has urinary incontinence or wets out of nervousness, and they help with house training and on long journeys. Thanks to three layers they absorb so well that no extra pad is needed; the waterproof outer layer stops leaks, and the soft inner lining keeps the dog comfortable.",
+              "The Voyage set contains three diapers: a solid orange one, a light grey-green print with clouds and planes and a blue sea-treasure print. With three in the set there is always a clean one ready while another is in the wash, and each can be machine-washed up to 300 times."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "3 layers — no extra pad needed",
+                  "Waterproof PU-laminated outer layer, soft inner lining",
+                  "Machine-washable up to 300 times, can be tumble-dried",
+                  "Adjustable hook-and-loop fastening",
+                  "For marking, incontinence and house training",
+                  "3 diapers in the set — a clean one is always at hand"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "S — waist 28.5–37 cm"
+                ]
+              },
+              {
+                "title": "Care",
+                "list": [
+                  "Machine-wash at a high temperature with an extra rinse",
+                  "Do not use fabric softener or bleach",
+                  "Tumble-dry or air-dry; do not iron"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-hainmsk63959rin.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable female dog diapers Fantasy, set of 3",
+            "desc": "Dişi itlər üçün 3 yuyula bilən bezdən ibarət Fantasy dəsti: aylar və ulduzlar, düz yasəmən rəngi, dəniz atları. Quyruq dəliyi, 3 qat, 300 dəfəyə qədər yuyulur. Ölçü S.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "Dişi itlər"
+            ],
+            "full": [
+              "MISOKO-nun dişi itlər üçün təkrar istifadə olunan bezləri qızışma dövründə döşəməni, xalçanı və mebeli qoruyur, sidik saxlaya bilməmə, həyəcandan istəmədən sidik buraxma və tualet öyrədilməsi zamanı da köməyə gəlir. Üç uducu qat sayəsində əlavə altlıq lazım olmur; su keçirməyən xarici qat sızmanın qarşısını alır, yumşaq daxili qat isə iti rahat saxlayır.",
+              "Fantasy dəsti: sarı fonda aylar və ulduzlar, düz yasəmən rəngli bez və çəhrayı fonda dəniz atları və dəniz ulduzları. Quyruq dəliyi və tənzimlənən velcro bərkidici bezi yerində möhkəm saxlayır; hər bez paltaryuyan maşında 300 dəfəyə qədər yuyula bilər."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "3 qat — əlavə altlıq lazım deyil",
+                  "Su keçirməyən PU laminatlı xarici qat, yumşaq daxili qat",
+                  "Maşında 300 dəfəyə qədər yuyulur, quruducuda qurudula bilər",
+                  "Quyruq dəliyi və tənzimlənən velcro bərkidici",
+                  "Qızışma dövrü, sidik saxlaya bilməmə və tualet öyrədilməsi üçün",
+                  "Dəstdə 3 bez — təmiz bez həmişə əlinizin altındadır"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "S — bel çevrəsi 20–36 sm"
+                ]
+              },
+              {
+                "title": "Qulluq",
+                "list": [
+                  "Paltaryuyan maşında yüksək temperaturda, əlavə yaxalama ilə yuyun",
+                  "Yumşaldıcı və ağardıcı istifadə etməyin",
+                  "Quruducuda və ya təbii şəkildə qurudun; ütüləməyin"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовые подгузники для сук Fantasy, набор 3 шт.",
+            "desc": "Набор из 3 моющихся подгузников для сук Fantasy: луны и звёзды, однотонный сиреневый, морские коньки. Отверстие для хвоста, 3 слоя, до 300 стирок. Размер S.",
+            "tags": [
+              "Гигиена",
+              "Многоразовые",
+              "Для сук"
+            ],
+            "full": [
+              "Многоразовые подгузники MISOKO для сук защищают пол, ковры и мебель во время течки, а также выручают при недержании, подтекании от волнения и приучении к чистоте. Благодаря трём впитывающим слоям дополнительная прокладка не нужна; водонепроницаемый внешний слой защищает от протекания, а мягкая внутренняя подкладка обеспечивает комфорт.",
+              "Набор Fantasy: жёлтый с лунами и звёздами, однотонный сиреневый и розовый с морскими коньками и морскими звёздами. Отверстие для хвоста и регулируемая застёжка-липучка надёжно держат подгузник, а каждый выдерживает до 300 стирок в машине."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "3 слоя — дополнительная прокладка не нужна",
+                  "Водонепроницаемый внешний слой с PU-ламинацией, мягкая подкладка",
+                  "До 300 стирок в машине, можно сушить в сушильной машине",
+                  "Отверстие для хвоста и регулируемая застёжка-липучка",
+                  "Во время течки, при недержании и приучении к чистоте",
+                  "3 подгузника в наборе — чистый всегда под рукой"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "S — обхват талии 20–36 см"
+                ]
+              },
+              {
+                "title": "Уход",
+                "list": [
+                  "Стирать в машине при высокой температуре с дополнительным полосканием",
+                  "Не использовать кондиционер для белья и отбеливатель",
+                  "Сушить в сушильной машине или естественным образом; не гладить"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable female dog diapers Fantasy, set of 3",
+            "desc": "Set of 3 washable diapers for female dogs, Fantasy design: moons and stars, solid lilac, seahorses. Tail opening, 3 layers, up to 300 washes. Size S.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "Females"
+            ],
+            "full": [
+              "MISOKO reusable diapers for female dogs protect floors, carpets and furniture during heat and also help with urinary incontinence, nervous wetting and house training. Three absorbent layers mean no extra pad is needed; the waterproof outer layer stops leaks, and the soft inner lining keeps her comfortable.",
+              "The Fantasy set: a yellow print with moons and stars, a solid lilac one and a pink print with seahorses and starfish. A tail opening and adjustable hook-and-loop fastening keep the diaper securely in place, and each one can be machine-washed up to 300 times."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "3 layers — no extra pad needed",
+                  "Waterproof PU-laminated outer layer, soft inner lining",
+                  "Machine-washable up to 300 times, can be tumble-dried",
+                  "Tail opening and adjustable hook-and-loop fastening",
+                  "For heat, incontinence and house training",
+                  "3 diapers in the set — a clean one is always at hand"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "S — waist 20–36 cm"
+                ]
+              },
+              {
+                "title": "Care",
+                "list": [
+                  "Machine-wash at a high temperature with an extra rinse",
+                  "Do not use fabric softener or bleach",
+                  "Tumble-dry or air-dry; do not iron"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-hainmsk63965rin.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable female dog diapers Meadow, set of 3",
+            "desc": "Dişi itlər üçün 3 yuyula bilən bezdən ibarət Meadow dəsti: arılar və çobanyastığı, günəşlər və buludlar, düz tünd yaşıl. Quyruq dəliyi, 3 qat. Ölçü M.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "Dişi itlər"
+            ],
+            "full": [
+              "MISOKO-nun dişi itlər üçün təkrar istifadə olunan bezləri qızışma dövründə döşəməni, xalçanı və mebeli qoruyur, sidik saxlaya bilməmə, həyəcandan istəmədən sidik buraxma və tualet öyrədilməsi zamanı da köməyə gəlir. Üç uducu qat sayəsində əlavə altlıq lazım olmur; su keçirməyən xarici qat sızmanın qarşısını alır, yumşaq daxili qat isə iti rahat saxlayır.",
+              "Meadow dəsti: nanə rəngli fonda arılar və çobanyastığı, ağ fonda günəşlər və buludlar, düz tünd yaşıl bez. Quyruq dəliyi və tənzimlənən velcro bərkidici bezi yerində möhkəm saxlayır; hər bez paltaryuyan maşında 300 dəfəyə qədər yuyula bilər."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "3 qat — əlavə altlıq lazım deyil",
+                  "Su keçirməyən PU laminatlı xarici qat, yumşaq daxili qat",
+                  "Maşında 300 dəfəyə qədər yuyulur, quruducuda qurudula bilər",
+                  "Quyruq dəliyi və tənzimlənən velcro bərkidici",
+                  "Qızışma dövrü, sidik saxlaya bilməmə və tualet öyrədilməsi üçün",
+                  "Dəstdə 3 bez — təmiz bez həmişə əlinizin altındadır"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "M — bel çevrəsi 35,5–45,5 sm"
+                ]
+              },
+              {
+                "title": "Qulluq",
+                "list": [
+                  "Paltaryuyan maşında yüksək temperaturda, əlavə yaxalama ilə yuyun",
+                  "Yumşaldıcı və ağardıcı istifadə etməyin",
+                  "Quruducuda və ya təbii şəkildə qurudun; ütüləməyin"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовые подгузники для сук Meadow, набор 3 шт.",
+            "desc": "Набор из 3 моющихся подгузников для сук Meadow: пчёлки и ромашки, солнышки и облака, однотонный тёмно-зелёный. Отверстие для хвоста, 3 слоя. Размер M.",
+            "tags": [
+              "Гигиена",
+              "Многоразовые",
+              "Для сук"
+            ],
+            "full": [
+              "Многоразовые подгузники MISOKO для сук защищают пол, ковры и мебель во время течки, а также выручают при недержании, подтекании от волнения и приучении к чистоте. Благодаря трём впитывающим слоям дополнительная прокладка не нужна; водонепроницаемый внешний слой защищает от протекания, а мягкая внутренняя подкладка обеспечивает комфорт.",
+              "Набор Meadow: мятный с пчёлками и ромашками, белый с солнышками и облаками и однотонный тёмно-зелёный. Отверстие для хвоста и регулируемая застёжка-липучка надёжно держат подгузник, а каждый выдерживает до 300 стирок в машине."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "3 слоя — дополнительная прокладка не нужна",
+                  "Водонепроницаемый внешний слой с PU-ламинацией, мягкая подкладка",
+                  "До 300 стирок в машине, можно сушить в сушильной машине",
+                  "Отверстие для хвоста и регулируемая застёжка-липучка",
+                  "Во время течки, при недержании и приучении к чистоте",
+                  "3 подгузника в наборе — чистый всегда под рукой"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "M — обхват талии 35,5–45,5 см"
+                ]
+              },
+              {
+                "title": "Уход",
+                "list": [
+                  "Стирать в машине при высокой температуре с дополнительным полосканием",
+                  "Не использовать кондиционер для белья и отбеливатель",
+                  "Сушить в сушильной машине или естественным образом; не гладить"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable female dog diapers Meadow, set of 3",
+            "desc": "Set of 3 washable diapers for female dogs, Meadow design: bees and daisies, suns and clouds, solid dark green. Tail opening, 3 layers, up to 300 washes. Size M.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "Females"
+            ],
+            "full": [
+              "MISOKO reusable diapers for female dogs protect floors, carpets and furniture during heat and also help with urinary incontinence, nervous wetting and house training. Three absorbent layers mean no extra pad is needed; the waterproof outer layer stops leaks, and the soft inner lining keeps her comfortable.",
+              "The Meadow set: a mint print with bees and daisies, a white print with suns and clouds and a solid dark green one. A tail opening and adjustable hook-and-loop fastening keep the diaper securely in place, and each one can be machine-washed up to 300 times."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "3 layers — no extra pad needed",
+                  "Waterproof PU-laminated outer layer, soft inner lining",
+                  "Machine-washable up to 300 times, can be tumble-dried",
+                  "Tail opening and adjustable hook-and-loop fastening",
+                  "For heat, incontinence and house training",
+                  "3 diapers in the set — a clean one is always at hand"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "M — waist 35.5–45.5 cm"
+                ]
+              },
+              {
+                "title": "Care",
+                "list": [
+                  "Machine-wash at a high temperature with an extra rinse",
+                  "Do not use fabric softener or bleach",
+                  "Tumble-dry or air-dry; do not iron"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-hainmsk63969rin.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable female dog diapers Sweet Dream, set of 3",
+            "desc": "Dişi itlər üçün 3 yuyula bilən bezdən ibarət Sweet Dream dəsti: arılar, düz narıncı, planetlər və ulduzlar. Quyruq dəliyi, 3 qat, 300 dəfəyə qədər yuyulur. Ölçülər S, M.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "Dişi itlər"
+            ],
+            "full": [
+              "MISOKO-nun dişi itlər üçün təkrar istifadə olunan bezləri qızışma dövründə döşəməni, xalçanı və mebeli qoruyur, sidik saxlaya bilməmə, həyəcandan istəmədən sidik buraxma və tualet öyrədilməsi zamanı da köməyə gəlir. Üç uducu qat sayəsində əlavə altlıq lazım olmur; su keçirməyən xarici qat sızmanın qarşısını alır, yumşaq daxili qat isə iti rahat saxlayır.",
+              "Sweet Dream dəsti: nanə rəngli fonda arılar və çobanyastığı, düz narıncı bez və sarı fonda planetlər, aylar və ulduzlar. Quyruq dəliyi və tənzimlənən velcro bərkidici bezi yerində möhkəm saxlayır; hər bez paltaryuyan maşında 300 dəfəyə qədər yuyula bilər."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "3 qat — əlavə altlıq lazım deyil",
+                  "Su keçirməyən PU laminatlı xarici qat, yumşaq daxili qat",
+                  "Maşında 300 dəfəyə qədər yuyulur, quruducuda qurudula bilər",
+                  "Quyruq dəliyi və tənzimlənən velcro bərkidici",
+                  "Qızışma dövrü, sidik saxlaya bilməmə və tualet öyrədilməsi üçün",
+                  "Dəstdə 3 bez — təmiz bez həmişə əlinizin altındadır"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "S — bel çevrəsi 20–36 sm",
+                  "M — bel çevrəsi 35,5–45,5 sm"
+                ]
+              },
+              {
+                "title": "Qulluq",
+                "list": [
+                  "Paltaryuyan maşında yüksək temperaturda, əlavə yaxalama ilə yuyun",
+                  "Yumşaldıcı və ağardıcı istifadə etməyin",
+                  "Quruducuda və ya təbii şəkildə qurudun; ütüləməyin"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовые подгузники для сук Sweet Dream, набор 3 шт.",
+            "desc": "Набор из 3 моющихся подгузников для сук Sweet Dream: пчёлки, однотонный оранжевый, планеты и звёзды. Отверстие для хвоста, 3 слоя, до 300 стирок. Размеры S, M.",
+            "tags": [
+              "Гигиена",
+              "Многоразовые",
+              "Для сук"
+            ],
+            "full": [
+              "Многоразовые подгузники MISOKO для сук защищают пол, ковры и мебель во время течки, а также выручают при недержании, подтекании от волнения и приучении к чистоте. Благодаря трём впитывающим слоям дополнительная прокладка не нужна; водонепроницаемый внешний слой защищает от протекания, а мягкая внутренняя подкладка обеспечивает комфорт.",
+              "Набор Sweet Dream: мятный с пчёлками и ромашками, однотонный оранжевый и жёлтый с планетами, лунами и звёздами. Отверстие для хвоста и регулируемая застёжка-липучка надёжно держат подгузник, а каждый выдерживает до 300 стирок в машине."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "3 слоя — дополнительная прокладка не нужна",
+                  "Водонепроницаемый внешний слой с PU-ламинацией, мягкая подкладка",
+                  "До 300 стирок в машине, можно сушить в сушильной машине",
+                  "Отверстие для хвоста и регулируемая застёжка-липучка",
+                  "Во время течки, при недержании и приучении к чистоте",
+                  "3 подгузника в наборе — чистый всегда под рукой"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "S — обхват талии 20–36 см",
+                  "M — обхват талии 35,5–45,5 см"
+                ]
+              },
+              {
+                "title": "Уход",
+                "list": [
+                  "Стирать в машине при высокой температуре с дополнительным полосканием",
+                  "Не использовать кондиционер для белья и отбеливатель",
+                  "Сушить в сушильной машине или естественным образом; не гладить"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable female dog diapers Sweet Dream, set of 3",
+            "desc": "Set of 3 washable diapers for female dogs, Sweet Dream design: bees, solid orange, planets and stars. Tail opening, 3 layers, up to 300 washes. Sizes S, M.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "Females"
+            ],
+            "full": [
+              "MISOKO reusable diapers for female dogs protect floors, carpets and furniture during heat and also help with urinary incontinence, nervous wetting and house training. Three absorbent layers mean no extra pad is needed; the waterproof outer layer stops leaks, and the soft inner lining keeps her comfortable.",
+              "The Sweet Dream set: a mint print with bees and daisies, a solid orange one and a yellow print with planets, moons and stars. A tail opening and adjustable hook-and-loop fastening keep the diaper securely in place, and each one can be machine-washed up to 300 times."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "3 layers — no extra pad needed",
+                  "Waterproof PU-laminated outer layer, soft inner lining",
+                  "Machine-washable up to 300 times, can be tumble-dried",
+                  "Tail opening and adjustable hook-and-loop fastening",
+                  "For heat, incontinence and house training",
+                  "3 diapers in the set — a clean one is always at hand"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "S — waist 20–36 cm",
+                  "M — waist 35.5–45.5 cm"
+                ]
+              },
+              {
+                "title": "Care",
+                "list": [
+                  "Machine-wash at a high temperature with an extra rinse",
+                  "Do not use fabric softener or bleach",
+                  "Tumble-dry or air-dry; do not iron"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "az": "Birdəfəlik altlıqlar",
+        "ru": "Одноразовые пелёнки",
+        "en": "Disposable pee pads"
+      },
+      "species": "dogs",
+      "sectionId": "hygiene",
+      "note": {
+        "az": "MISOKO & CO altlıqları 5 qatlıdır: iti qoxusu ilə doğru yerə cəlb edən qat tualet öyrədilməsini asanlaşdırır, Yaponiya və Amerikada hazırlanmış uducu qat mayeni içəridə saxlayır, sürüşməyən alt qat isə altlığı yerində tutur.",
+        "ru": "Пелёнки MISOKO & CO — пятислойные: слой, привлекающий собаку запахом к нужному месту, облегчает приучение к туалету, впитывающий слой, разработанный в Японии и Америке, надёжно удерживает жидкость, а нескользящее дно не даёт пелёнке сдвигаться.",
+        "en": "MISOKO & CO pads have five layers: an odour-conducting layer draws the dog to the right spot and makes toilet training easier, an absorbent layer developed in Japan and America locks liquid in, and a non-slip bottom keeps the pad in place."
+      },
+      "items": [
+        {
+          "img": "assets/products/misoko-shamsk63057.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Disposable pee pads, charcoal & lavender",
+            "desc": "Qoxuya qarşı bambuk kömürlü, sürüşməyən alt qatlı və lavanda ətirli 5 qatlı birdəfəlik altlıqlar; pəncələr quru qalır. 10 ədəd. 45×60 və ya 60×90 sm.",
+            "tags": [
+              "Gigiyena",
+              "Bambuk kömürü",
+              "Lavanda"
+            ],
+            "full": [
+              "Hər it olan ev üçün lazımlı vasitə: küçüklərin tualet öyrədilməsi, yaşlı və sidik problemi olan itlər, qəfəs, səfər və otel üçün, həmçinin döşəmə və mebeli «qəzalardan» qorumaq üçün. Bambuk kömürü xoşagəlməz qoxuları aradan qaldırır və təravət hissi verir, yüngül lavanda ətri isə bunu tamamlayır.",
+              "Beş qat birlikdə işləyir: nazik, tez hopduran üst qat; iti doğru yerə cəlb edən və öyrətməyi asanlaşdıran qoxu keçirən kağız qat; Yaponiya və Amerikada hazırlanmış xüsusi molekullar və pambıqdan ibarət, sızmanın qarşısını alan uducu qat; mayeni etibarlı şəkildə içəridə saxlayan iki alt qat. Sürüşməyən alt hissə altlığın yerindən oynamasına imkan vermir."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "5 qat — maye içəridə qalır, döşəmə təmiz olur",
+                  "Bambuk kömürü xoşagəlməz qoxuları aradan qaldırır",
+                  "Qoxu keçirən qat iti doğru yerə öyrətməyə kömək edir",
+                  "Yaponiya və Amerikada hazırlanmış uducu qat",
+                  "Sürüşməyən alt qat — altlıq yerindən tərpənmir",
+                  "Pəncələr təmiz və quru qalır"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "45×60 sm — 10 ədəd",
+                  "60×90 sm — 10 ədəd"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Одноразовые пелёнки с углём и лавандой",
+            "desc": "5-слойные одноразовые пелёнки с бамбуковым углём против запахов, нескользящим дном и ароматом лаванды; лапы остаются сухими. 10 шт. 45×60 или 60×90 см.",
+            "tags": [
+              "Гигиена",
+              "Бамбуковый уголь",
+              "Лаванда"
+            ],
+            "full": [
+              "Незаменимая вещь в доме с собакой: для приучения щенков к туалету, для пожилых собак и питомцев с проблемами мочеиспускания, для клетки, поездок и гостиниц, а также просто для защиты пола и мебели от «промахов». Бамбуковый уголь устраняет неприятные запахи и дарит ощущение свежести, а лёгкий аромат лаванды дополняет его.",
+              "Пять слоёв работают вместе: тонкий быстро впитывающий верхний слой; проводящая запах бумага, которая привлекает собаку к нужному месту и облегчает приучение; впитывающий слой из особых молекул и хлопка, разработанный в Японии и Америке, который предотвращает протекание; и два нижних слоя, надёжно удерживающие жидкость. Нескользящее дно не даёт пелёнке сдвигаться."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "5 слоёв — жидкость остаётся внутри, пол чистый",
+                  "Бамбуковый уголь устраняет неприятные запахи",
+                  "Слой, проводящий запах, помогает приучить к нужному месту",
+                  "Впитывающий слой, разработанный в Японии и Америке",
+                  "Нескользящее дно — пелёнка не сдвигается",
+                  "Лапы остаются чистыми и сухими"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "45×60 см — 10 шт.",
+                  "60×90 см — 10 шт."
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Disposable pee pads, charcoal & lavender",
+            "desc": "5-layer disposable pee pads with bamboo charcoal against odours, a non-slip bottom and lavender scent; paws stay dry. Pack of 10. 45×60 or 60×90 cm.",
+            "tags": [
+              "Hygiene",
+              "Bamboo charcoal",
+              "Lavender"
+            ],
+            "full": [
+              "A must-have in every home with a dog: for house training puppies, for senior dogs and dogs with urinary problems, for crates, travel and hotel stays — and simply to protect floors and furniture from accidents. Bamboo charcoal eliminates unpleasant odours and leaves a feeling of freshness, and a light lavender scent completes it.",
+              "Five layers work together: a thin, fast-absorbing top layer; an odour-conducting paper layer that attracts the dog to the right spot and makes training easier; an absorbent layer of special molecules and cotton developed in Japan and America that prevents leaks; and two bottom layers that keep liquid securely inside. The non-slip bottom stops the pad from sliding."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "5 layers — liquid stays inside, floors stay clean",
+                  "Bamboo charcoal eliminates unpleasant odours",
+                  "Odour-conducting layer helps train the dog to the right spot",
+                  "Absorbent layer developed in Japan and America",
+                  "Non-slip bottom — the pad doesn't move",
+                  "Paws stay clean and dry"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "45×60 cm — pack of 10",
+                  "60×90 cm — pack of 10"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-shamsk63055.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Disposable pee pads, lemon scent",
+            "desc": "«Küçüklər və pəncələr» naxışlı, sürüşməyən alt qatlı və limon ətirli 5 qatlı birdəfəlik altlıqlar; nəmi tez hopdurur. 10 ədəd. 45×60 və ya 60×90 sm.",
+            "tags": [
+              "Gigiyena",
+              "Limon",
+              "Tualet öyrədilməsi"
+            ],
+            "full": [
+              "Küçüyü tualeti doğru yerdə etməyə öyrətmək üçün ideal, yaşlı və sidik problemi olan itlər, qəfəs və səfərlər üçün də etibarlı köməkçi. Altlıq nəmi tez və effektiv hopdurur — pəncələr təmiz və quru qalır, döşəmə və mebel qorunur. Təravətli limon ətri isə xoş hiss yaradır.",
+              "Beş qat birlikdə işləyir: nazik, tez hopduran üst qat; iti doğru yerə cəlb edən və öyrətməyi asanlaşdıran qoxu keçirən kağız qat; Yaponiya və Amerikada hazırlanmış xüsusi molekullar və pambıqdan ibarət, sızmanın qarşısını alan uducu qat; mayeni etibarlı şəkildə içəridə saxlayan iki alt qat. Sürüşməyən alt hissə altlığın yerindən oynamasına imkan vermir."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "5 qat — maye içəridə qalır",
+                  "Qoxu keçirən qat iti doğru yerə öyrətməyə kömək edir",
+                  "Yaponiya və Amerikada hazırlanmış uducu qat",
+                  "Sürüşməyən alt qat — altlıq yerindən tərpənmir",
+                  "Tez hopdurur — pəncələr təmiz və quru qalır",
+                  "Təravətli limon ətri və şən «küçüklər və pəncələr» naxışı"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "45×60 sm — 10 ədəd",
+                  "60×90 sm — 10 ədəd"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Одноразовые пелёнки с ароматом лимона",
+            "desc": "5-слойные одноразовые пелёнки с принтом «щенки и лапки», нескользящим дном и ароматом лимона; быстро впитывают влагу. 10 шт. 45×60 или 60×90 см.",
+            "tags": [
+              "Гигиена",
+              "Лимон",
+              "Приучение к туалету"
+            ],
+            "full": [
+              "Идеальны, чтобы приучить щенка ходить в туалет в нужном месте, и надёжный помощник для пожилых собак, питомцев с проблемами мочеиспускания, для клетки и поездок. Пелёнка быстро и эффективно впитывает влагу — лапы остаются чистыми и сухими, пол и мебель защищены. Свежий аромат лимона создаёт приятное ощущение чистоты.",
+              "Пять слоёв работают вместе: тонкий быстро впитывающий верхний слой; проводящая запах бумага, которая привлекает собаку к нужному месту и облегчает приучение; впитывающий слой из особых молекул и хлопка, разработанный в Японии и Америке, который предотвращает протекание; и два нижних слоя, надёжно удерживающие жидкость. Нескользящее дно не даёт пелёнке сдвигаться."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "5 слоёв — жидкость остаётся внутри",
+                  "Слой, проводящий запах, помогает приучить к нужному месту",
+                  "Впитывающий слой, разработанный в Японии и Америке",
+                  "Нескользящее дно — пелёнка не сдвигается",
+                  "Быстро впитывает — лапы чистые и сухие",
+                  "Свежий аромат лимона и весёлый принт «щенки и лапки»"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "45×60 см — 10 шт.",
+                  "60×90 см — 10 шт."
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Disposable pee pads, lemon scent",
+            "desc": "5-layer disposable pee pads with a puppies & paws print, a non-slip bottom and lemon scent; they absorb moisture fast. Pack of 10. 45×60 or 60×90 cm.",
+            "tags": [
+              "Hygiene",
+              "Lemon",
+              "House training"
+            ],
+            "full": [
+              "Ideal for teaching a puppy to go in the right place, and a reliable helper for senior dogs, dogs with urinary problems, crates and travel. The pad absorbs moisture quickly and effectively, so paws stay clean and dry and floors and furniture stay protected. A fresh lemon scent adds a pleasant feeling of cleanliness.",
+              "Five layers work together: a thin, fast-absorbing top layer; an odour-conducting paper layer that attracts the dog to the right spot and makes training easier; an absorbent layer of special molecules and cotton developed in Japan and America that prevents leaks; and two bottom layers that keep liquid securely inside. The non-slip bottom stops the pad from sliding."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "5 layers — liquid stays inside",
+                  "Odour-conducting layer helps train the dog to the right spot",
+                  "Absorbent layer developed in Japan and America",
+                  "Non-slip bottom — the pad doesn't move",
+                  "Fast absorption — paws stay clean and dry",
+                  "Fresh lemon scent and a cheerful puppies & paws print"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "45×60 cm — pack of 10",
+                  "60×90 cm — pack of 10"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "az": "Təkrar istifadə olunan altlıqlar",
+        "ru": "Многоразовые пелёнки",
+        "en": "Reusable pee pads"
+      },
+      "species": "both",
+      "sectionId": "hygiene",
+      "note": {
+        "az": "Yuyula bilən MISOKO altlıqları 4 qatlıdır: alt qat sürüşmür, cırılmır və qoxunu udur. 90 °C-də 300 dəfəyə qədər yuyulur — birdəfəlik altlıqlara qənaətli və ekoloji alternativ.",
+        "ru": "Моющиеся пелёнки MISOKO — четырёхслойные: нижний слой не скользит, не рвётся и поглощает запахи. Выдерживают до 300 стирок при 90 °C — экономичная и экологичная альтернатива одноразовым пелёнкам.",
+        "en": "Washable MISOKO pads have four layers with a non-slip, tear-resistant bottom that also absorbs odours. They withstand up to 300 washes at 90 °C — an economical, eco-friendly alternative to disposable pads."
+      },
+      "items": [
+        {
+          "img": "assets/products/misoko-hainmsk70029.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable pee pad Bees, blue",
+            "desc": "Mavi fonda arı naxışlı, yuyula bilən 4 qatlı altlıq: sürüşməyən, cırılmayan alt qat, pəncələri quru saxlayır, 90 °C-də 300 dəfəyə qədər yuyulur. 40×50 sm, 1 ədəd.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "40×50 sm"
+            ],
+            "full": [
+              "Ev heyvanlarını tualeti müəyyən yerdə etməyə öyrətmək və evdə təmizlik və rahatlıq yaratmaq üçün yuyula bilən altlıq. Nəmi hopdurub içində saxlayır — səth quru qalır, pəncələr islanmır; sürüşməyən alt qat isə altlığı qəfəsdə, manejdə və ya istənilən tualet küncündə yerində saxlayır.",
+              "Dörd qat etibarlı qoruma verir: 100% poliester üst qat, 95% poliester və 5% viskozdan qat, poliuretan (PU) laminasiyalı qat və sürüşməyən, möhkəm, cırılmayan və qoxunu yaxşı udan 100% poliester alt qat. Altlıq 90 °C-də 300 dəfəyə qədər yuyula bilər — birdəfəlik altlıqlara qənaətli və ekoloji alternativdir. Dizayn: mavi fonda arılar və çiçəklər."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "4 qat — nəmi hopdurub saxlayır, pəncələr quru qalır",
+                  "Sürüşməyən, cırılmayan və qoxunu udan alt qat",
+                  "90 °C-də 300 dəfəyə qədər yuyulur",
+                  "Birdəfəlik altlıqlara qənaətli və ekoloji alternativ",
+                  "Kiçik və iri heyvanlar üçün — qəfəs, manej, tualet küncü"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "40×50 sm — 1 ədəd"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовая пелёнка «Пчёлки», голубая",
+            "desc": "Моющаяся 4-слойная пелёнка с пчёлками на голубом фоне: нескользящий прочный низ, лапы остаются сухими, до 300 стирок при 90 °C. 40×50 см, 1 шт.",
+            "tags": [
+              "Гигиена",
+              "Многоразовая",
+              "40×50 см"
+            ],
+            "full": [
+              "Моющаяся пелёнка, чтобы приучить питомца ходить в туалет в определённом месте и сохранить дома чистоту и уют. Она впитывает и удерживает влагу — поверхность остаётся сухой, лапы не намокают, а нескользящее дно держит пелёнку на месте в клетке, манеже или любом туалетном уголке.",
+              "Четыре слоя дают надёжную защиту: верхний из 100% полиэстера, слой из 95% полиэстера и 5% вискозы, слой с полиуретановой (PU) ламинацией и нижний из 100% полиэстера — нескользящий, прочный, устойчивый к разрывам и хорошо поглощающий запахи. Пелёнку можно стирать до 300 раз при 90 °C — экономичная и экологичная альтернатива одноразовым. Дизайн: пчёлки и цветы на голубом фоне."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "4 слоя — впитывают и удерживают влагу, лапы сухие",
+                  "Нескользящий, прочный нижний слой, поглощающий запахи",
+                  "До 300 стирок при 90 °C",
+                  "Экономичная и экологичная альтернатива одноразовым пелёнкам",
+                  "Для маленьких и крупных питомцев — клетка, манеж, туалетный уголок"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "40×50 см — 1 шт."
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable pee pad Bees, blue",
+            "desc": "Washable 4-layer pee pad with a bee print on blue: non-slip, tear-resistant bottom, keeps paws dry, up to 300 washes at 90 °C. 40×50 cm, 1 pc.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "40×50 cm"
+            ],
+            "full": [
+              "A washable pad for teaching pets to do their business in the right place and keeping the home clean and cosy. It absorbs and holds moisture, so the surface stays dry and paws don't get wet, and the non-slip bottom keeps it in place in a crate, playpen or any chosen toilet corner.",
+              "Four layers give reliable protection: a 100% polyester top, a 95% polyester / 5% viscose layer, a polyurethane (PU) laminated layer and a 100% polyester bottom that is non-slip, durable, tear-resistant and absorbs odours well. The pad can be washed up to 300 times at 90 °C — an economical, eco-friendly alternative to disposable pads. Design: bees and flowers on blue."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "4 layers — absorb and hold moisture, paws stay dry",
+                  "Non-slip, tear-resistant bottom that absorbs odours",
+                  "Washable up to 300 times at 90 °C",
+                  "Economical, eco-friendly alternative to disposable pads",
+                  "For small and large pets — crate, playpen, toilet corner"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "40×50 cm — 1 pc"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-hainmsk70072.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable pee pad Jungle, yellow",
+            "desc": "Sarı fonda cəngəllik naxışlı (şirlər, tukanlar, timsahlar) yuyula bilən 4 qatlı altlıq: sürüşməyən alt qat, 90 °C-də 300 dəfəyə qədər yuyulur. 70×80 sm, 1 ədəd.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "70×80 sm"
+            ],
+            "full": [
+              "Ev heyvanlarını tualeti müəyyən yerdə etməyə öyrətmək və evdə təmizlik və rahatlıq yaratmaq üçün yuyula bilən altlıq. Nəmi hopdurub içində saxlayır — səth quru qalır, pəncələr islanmır; sürüşməyən alt qat isə altlığı qəfəsdə, manejdə və ya istənilən tualet küncündə yerində saxlayır.",
+              "Dörd qat etibarlı qoruma verir: 100% poliester üst qat, 95% poliester və 5% viskozdan qat, poliuretan (PU) laminasiyalı qat və sürüşməyən, möhkəm, cırılmayan və qoxunu yaxşı udan 100% poliester alt qat. Altlıq 90 °C-də 300 dəfəyə qədər yuyula bilər — birdəfəlik altlıqlara qənaətli və ekoloji alternativdir. Dizayn: sarı fonda şirlər, tukanlar və timsahlarla cəngəllik."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "4 qat — nəmi hopdurub saxlayır, pəncələr quru qalır",
+                  "Sürüşməyən, cırılmayan və qoxunu udan alt qat",
+                  "90 °C-də 300 dəfəyə qədər yuyulur",
+                  "Birdəfəlik altlıqlara qənaətli və ekoloji alternativ",
+                  "Kiçik və iri heyvanlar üçün — qəfəs, manej, tualet küncü"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "70×80 sm — 1 ədəd"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовая пелёнка «Джунгли», жёлтая",
+            "desc": "Моющаяся 4-слойная пелёнка с джунглями (львы, туканы, крокодилы) на жёлтом фоне: нескользящий низ, до 300 стирок при 90 °C. 70×80 см, 1 шт.",
+            "tags": [
+              "Гигиена",
+              "Многоразовая",
+              "70×80 см"
+            ],
+            "full": [
+              "Моющаяся пелёнка, чтобы приучить питомца ходить в туалет в определённом месте и сохранить дома чистоту и уют. Она впитывает и удерживает влагу — поверхность остаётся сухой, лапы не намокают, а нескользящее дно держит пелёнку на месте в клетке, манеже или любом туалетном уголке.",
+              "Четыре слоя дают надёжную защиту: верхний из 100% полиэстера, слой из 95% полиэстера и 5% вискозы, слой с полиуретановой (PU) ламинацией и нижний из 100% полиэстера — нескользящий, прочный, устойчивый к разрывам и хорошо поглощающий запахи. Пелёнку можно стирать до 300 раз при 90 °C — экономичная и экологичная альтернатива одноразовым. Дизайн: джунгли со львами, туканами и крокодилами на жёлтом фоне."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "4 слоя — впитывают и удерживают влагу, лапы сухие",
+                  "Нескользящий, прочный нижний слой, поглощающий запахи",
+                  "До 300 стирок при 90 °C",
+                  "Экономичная и экологичная альтернатива одноразовым пелёнкам",
+                  "Для маленьких и крупных питомцев — клетка, манеж, туалетный уголок"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "70×80 см — 1 шт."
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable pee pad Jungle, yellow",
+            "desc": "Washable 4-layer pee pad with a jungle print (lions, toucans, crocodiles) on yellow: non-slip bottom, up to 300 washes at 90 °C. 70×80 cm, 1 pc.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "70×80 cm"
+            ],
+            "full": [
+              "A washable pad for teaching pets to do their business in the right place and keeping the home clean and cosy. It absorbs and holds moisture, so the surface stays dry and paws don't get wet, and the non-slip bottom keeps it in place in a crate, playpen or any chosen toilet corner.",
+              "Four layers give reliable protection: a 100% polyester top, a 95% polyester / 5% viscose layer, a polyurethane (PU) laminated layer and a 100% polyester bottom that is non-slip, durable, tear-resistant and absorbs odours well. The pad can be washed up to 300 times at 90 °C — an economical, eco-friendly alternative to disposable pads. Design: jungle with lions, toucans and crocodiles on yellow."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "4 layers — absorb and hold moisture, paws stay dry",
+                  "Non-slip, tear-resistant bottom that absorbs odours",
+                  "Washable up to 300 times at 90 °C",
+                  "Economical, eco-friendly alternative to disposable pads",
+                  "For small and large pets — crate, playpen, toilet corner"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "70×80 cm — 1 pc"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-hainmsk70042.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable pee pads Rockets, mint, set of 2",
+            "desc": "Nanə rəngli fonda raket naxışlı 2 yuyula bilən 4 qatlı altlıq: sürüşməyən alt qat, pəncələri quru saxlayır, 90 °C-də 300 dəfəyə qədər yuyulur. 40×50 sm.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "40×50 sm"
+            ],
+            "full": [
+              "Ev heyvanlarını tualeti müəyyən yerdə etməyə öyrətmək və evdə təmizlik və rahatlıq yaratmaq üçün yuyula bilən altlıq. Nəmi hopdurub içində saxlayır — səth quru qalır, pəncələr islanmır; sürüşməyən alt qat isə altlığı qəfəsdə, manejdə və ya istənilən tualet küncündə yerində saxlayır.",
+              "Dörd qat etibarlı qoruma verir: 100% poliester üst qat, 95% poliester və 5% viskozdan qat, poliuretan (PU) laminasiyalı qat və sürüşməyən, möhkəm, cırılmayan və qoxunu yaxşı udan 100% poliester alt qat. Altlıq 90 °C-də 300 dəfəyə qədər yuyula bilər — birdəfəlik altlıqlara qənaətli və ekoloji alternativdir. Dizayn: nanə rəngli fonda raketlər və kosmos."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "4 qat — nəmi hopdurub saxlayır, pəncələr quru qalır",
+                  "Sürüşməyən, cırılmayan və qoxunu udan alt qat",
+                  "90 °C-də 300 dəfəyə qədər yuyulur",
+                  "Birdəfəlik altlıqlara qənaətli və ekoloji alternativ",
+                  "Kiçik və iri heyvanlar üçün — qəfəs, manej, tualet küncü"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "40×50 sm — 2 ədəd"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовые пелёнки «Ракеты», мятные, набор 2 шт.",
+            "desc": "Набор из 2 моющихся 4-слойных пелёнок с ракетами на мятном фоне: нескользящий низ, лапы остаются сухими, до 300 стирок при 90 °C. 40×50 см.",
+            "tags": [
+              "Гигиена",
+              "Многоразовая",
+              "40×50 см"
+            ],
+            "full": [
+              "Моющаяся пелёнка, чтобы приучить питомца ходить в туалет в определённом месте и сохранить дома чистоту и уют. Она впитывает и удерживает влагу — поверхность остаётся сухой, лапы не намокают, а нескользящее дно держит пелёнку на месте в клетке, манеже или любом туалетном уголке.",
+              "Четыре слоя дают надёжную защиту: верхний из 100% полиэстера, слой из 95% полиэстера и 5% вискозы, слой с полиуретановой (PU) ламинацией и нижний из 100% полиэстера — нескользящий, прочный, устойчивый к разрывам и хорошо поглощающий запахи. Пелёнку можно стирать до 300 раз при 90 °C — экономичная и экологичная альтернатива одноразовым. Дизайн: ракеты и космос на мятном фоне."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "4 слоя — впитывают и удерживают влагу, лапы сухие",
+                  "Нескользящий, прочный нижний слой, поглощающий запахи",
+                  "До 300 стирок при 90 °C",
+                  "Экономичная и экологичная альтернатива одноразовым пелёнкам",
+                  "Для маленьких и крупных питомцев — клетка, манеж, туалетный уголок"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "40×50 см — 2 шт."
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable pee pads Rockets, mint, set of 2",
+            "desc": "Set of 2 washable 4-layer pee pads with a rocket print on mint: non-slip bottom, keeps paws dry, up to 300 washes at 90 °C. 40×50 cm.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "40×50 cm"
+            ],
+            "full": [
+              "A washable pad for teaching pets to do their business in the right place and keeping the home clean and cosy. It absorbs and holds moisture, so the surface stays dry and paws don't get wet, and the non-slip bottom keeps it in place in a crate, playpen or any chosen toilet corner.",
+              "Four layers give reliable protection: a 100% polyester top, a 95% polyester / 5% viscose layer, a polyurethane (PU) laminated layer and a 100% polyester bottom that is non-slip, durable, tear-resistant and absorbs odours well. The pad can be washed up to 300 times at 90 °C — an economical, eco-friendly alternative to disposable pads. Design: rockets and space on mint."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "4 layers — absorb and hold moisture, paws stay dry",
+                  "Non-slip, tear-resistant bottom that absorbs odours",
+                  "Washable up to 300 times at 90 °C",
+                  "Economical, eco-friendly alternative to disposable pads",
+                  "For small and large pets — crate, playpen, toilet corner"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "40×50 cm — set of 2"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-hainmsk70044.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Reusable pee pads Seahorses, pink, set of 2",
+            "desc": "Çəhrayı fonda dəniz atları və dəniz ulduzları naxışlı 2 yuyula bilən 4 qatlı altlıq: sürüşməyən alt qat, 90 °C-də 300 dəfəyə qədər yuyulur. 70×80 sm.",
+            "tags": [
+              "Gigiyena",
+              "Təkrar istifadə",
+              "70×80 sm"
+            ],
+            "full": [
+              "Ev heyvanlarını tualeti müəyyən yerdə etməyə öyrətmək və evdə təmizlik və rahatlıq yaratmaq üçün yuyula bilən altlıq. Nəmi hopdurub içində saxlayır — səth quru qalır, pəncələr islanmır; sürüşməyən alt qat isə altlığı qəfəsdə, manejdə və ya istənilən tualet küncündə yerində saxlayır.",
+              "Dörd qat etibarlı qoruma verir: 100% poliester üst qat, 95% poliester və 5% viskozdan qat, poliuretan (PU) laminasiyalı qat və sürüşməyən, möhkəm, cırılmayan və qoxunu yaxşı udan 100% poliester alt qat. Altlıq 90 °C-də 300 dəfəyə qədər yuyula bilər — birdəfəlik altlıqlara qənaətli və ekoloji alternativdir. Dizayn: çəhrayı fonda dəniz atları, dəniz ulduzları və balıqqulaqları."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "4 qat — nəmi hopdurub saxlayır, pəncələr quru qalır",
+                  "Sürüşməyən, cırılmayan və qoxunu udan alt qat",
+                  "90 °C-də 300 dəfəyə qədər yuyulur",
+                  "Birdəfəlik altlıqlara qənaətli və ekoloji alternativ",
+                  "Kiçik və iri heyvanlar üçün — qəfəs, manej, tualet küncü"
+                ]
+              },
+              {
+                "title": "Ölçülər",
+                "list": [
+                  "70×80 sm — 2 ədəd"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Многоразовые пелёнки «Морские коньки», розовые, набор 2 шт.",
+            "desc": "Набор из 2 моющихся 4-слойных пелёнок с морскими коньками и звёздами на розовом фоне: нескользящий низ, до 300 стирок при 90 °C. 70×80 см.",
+            "tags": [
+              "Гигиена",
+              "Многоразовая",
+              "70×80 см"
+            ],
+            "full": [
+              "Моющаяся пелёнка, чтобы приучить питомца ходить в туалет в определённом месте и сохранить дома чистоту и уют. Она впитывает и удерживает влагу — поверхность остаётся сухой, лапы не намокают, а нескользящее дно держит пелёнку на месте в клетке, манеже или любом туалетном уголке.",
+              "Четыре слоя дают надёжную защиту: верхний из 100% полиэстера, слой из 95% полиэстера и 5% вискозы, слой с полиуретановой (PU) ламинацией и нижний из 100% полиэстера — нескользящий, прочный, устойчивый к разрывам и хорошо поглощающий запахи. Пелёнку можно стирать до 300 раз при 90 °C — экономичная и экологичная альтернатива одноразовым. Дизайн: морские коньки, звёзды и ракушки на розовом фоне."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "4 слоя — впитывают и удерживают влагу, лапы сухие",
+                  "Нескользящий, прочный нижний слой, поглощающий запахи",
+                  "До 300 стирок при 90 °C",
+                  "Экономичная и экологичная альтернатива одноразовым пелёнкам",
+                  "Для маленьких и крупных питомцев — клетка, манеж, туалетный уголок"
+                ]
+              },
+              {
+                "title": "Размеры",
+                "list": [
+                  "70×80 см — 2 шт."
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Reusable pee pads Seahorses, pink, set of 2",
+            "desc": "Set of 2 washable 4-layer pee pads with seahorses and starfish on pink: non-slip bottom, keeps paws dry, up to 300 washes at 90 °C. 70×80 cm.",
+            "tags": [
+              "Hygiene",
+              "Reusable",
+              "70×80 cm"
+            ],
+            "full": [
+              "A washable pad for teaching pets to do their business in the right place and keeping the home clean and cosy. It absorbs and holds moisture, so the surface stays dry and paws don't get wet, and the non-slip bottom keeps it in place in a crate, playpen or any chosen toilet corner.",
+              "Four layers give reliable protection: a 100% polyester top, a 95% polyester / 5% viscose layer, a polyurethane (PU) laminated layer and a 100% polyester bottom that is non-slip, durable, tear-resistant and absorbs odours well. The pad can be washed up to 300 times at 90 °C — an economical, eco-friendly alternative to disposable pads. Design: seahorses, starfish and shells on pink."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "4 layers — absorb and hold moisture, paws stay dry",
+                  "Non-slip, tear-resistant bottom that absorbs odours",
+                  "Washable up to 300 times at 90 °C",
+                  "Economical, eco-friendly alternative to disposable pads",
+                  "For small and large pets — crate, playpen, toilet corner"
+                ]
+              },
+              {
+                "title": "Sizes",
+                "list": [
+                  "70×80 cm — set of 2"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "az": "İtlər üçün",
+        "ru": "Для собак",
+        "en": "For dogs"
+      },
+      "species": "dogs",
+      "sectionId": "sprays",
+      "items": [
+        {
+          "img": "assets/products/misoko-misok70743.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Dog stain & odour remover, lavender",
+            "desc": "PRO-BACTERIA™ bioaktiv formullu MISOKO spreyi: sidik və nəcis qalıqlarını parçalayır, qoxunu ört-basdır etmir, neytrallaşdırır. Lavanda ətri, 750 ml.",
+            "tags": [
+              "Gigiyena",
+              "İtlər",
+              "Lavanda"
+            ],
+            "full": [
+              "PRO-BACTERIA™ bioaktiv formullu MISOKO ləkə və qoxu təmizləyicisi təbii yolla işləyir: bakteriya sporları sidik və nəcis qalıqlarını parçalayır və qoxunu molekulyar səviyyədə neytrallaşdırır — qoxu ört-basdır edilmir, tamamilə aradan qalxır. Qusma, tüpürcək, palçıq və qida ləkələrinin öhdəsindən də gəlir; döşəmə, xalça, divan və heyvan yatağı üçün uyğundur.",
+              "Zərif lavanda ətri sakitlik və təravət hissi yaradır. Balanslaşdırılmış pH və yumşaq tərkib, xlor və sərt kimyəvi maddələrin olmaması sayəsində uşaqlar və ev heyvanları olan evdə təhlükəsizdir. 750 ml-lik rahat sprey: püskürdün, gözləyin, silin."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "PRO-BACTERIA™ bioaktiv formulu sidik və nəcis qalıqlarını parçalayır",
+                  "Qoxunu ört-basdır etmir, neytrallaşdırır",
+                  "Heyvanın eyni yerə təkrar işarə qoymasının qarşısını almağa kömək edir",
+                  "Xlor və sərt kimyəvi maddələr yoxdur — uşaqlar və heyvanlar üçün təhlükəsizdir",
+                  "Döşəmə, xalça, divan, heyvan yatağı və digər səthlər üçün",
+                  "İtlər və pişiklər olan evlər üçün uyğundur"
+                ]
+              },
+              {
+                "title": "İstifadə qaydası",
+                "list": [
+                  "İstifadədən əvvəl yaxşıca çalxalayın",
+                  "Ləkəyə səth tam islanana qədər püskürdün",
+                  "Fermentlərin işləməsi üçün 5–10 dəqiqə gözləyin",
+                  "Parça və ya kağız dəsmalla silin və qurumağa qoyun; qoxu qalarsa, təkrarlayın",
+                  "Xalça yuyan maşın üçün: 4 litr şampun/su qarışığına 120 ml",
+                  "Paltar üçün: püskürdün, 10 dəqiqə saxlayın, yaxalayın və adi qaydada yuyun",
+                  "İnsanlara və heyvanlara püskürtməyin; gözlə təmasdan qaçın"
+                ]
+              },
+              {
+                "title": "Həcm",
+                "list": [
+                  "750 ml"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Средство от пятен и запахов для собак, лаванда",
+            "desc": "Спрей MISOKO с биоактивной формулой PRO-BACTERIA™: расщепляет остатки мочи и кала и нейтрализует запахи, а не маскирует их. Аромат лаванды, 750 мл.",
+            "tags": [
+              "Гигиена",
+              "Собаки",
+              "Лаванда"
+            ],
+            "full": [
+              "Средство MISOKO от пятен и запахов с биоактивной формулой PRO-BACTERIA™ работает естественным путём: бактериальные споры расщепляют остатки мочи и кала и нейтрализуют запах на молекулярном уровне — он не маскируется, а устраняется. Справляется также со следами рвоты, слюны, грязи и еды; подходит для пола, ковров, диванов и лежанок.",
+              "Нежный аромат лаванды создаёт ощущение спокойствия и свежести. Сбалансированный pH и мягкий состав без хлора и агрессивной химии делают средство безопасным в доме с детьми и животными. Удобный спрей 750 мл: распылить, подождать, вытереть."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "Биоактивная формула PRO-BACTERIA™ расщепляет остатки мочи и кала",
+                  "Нейтрализует запах, а не маскирует его",
+                  "Помогает отучить питомца метить то же место повторно",
+                  "Без хлора и агрессивной химии — безопасно для детей и животных",
+                  "Для пола, ковров, диванов, лежанок и других поверхностей",
+                  "Подходит для дома с собаками и кошками"
+                ]
+              },
+              {
+                "title": "Как применять",
+                "list": [
+                  "Перед применением хорошо встряхнуть",
+                  "Распылить на пятно до полного пропитывания поверхности",
+                  "Подождать 5–10 минут, чтобы ферменты сработали",
+                  "Промокнуть тканью или бумажным полотенцем и дать высохнуть; если запах остался — повторить",
+                  "Для моющих пылесосов: 120 мл на 4 л раствора шампуня с водой",
+                  "Для одежды: распылить, оставить на 10 минут, прополоскать и постирать как обычно",
+                  "Не распылять на людей и животных; избегать попадания в глаза"
+                ]
+              },
+              {
+                "title": "Объём",
+                "list": [
+                  "750 мл"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Dog stain & odour remover, lavender",
+            "desc": "MISOKO spray with the PRO-BACTERIA™ bio-active formula: breaks down urine and faeces residues and neutralises odours instead of masking them. Lavender scent, 750 ml.",
+            "tags": [
+              "Hygiene",
+              "Dogs",
+              "Lavender"
+            ],
+            "full": [
+              "MISOKO Stain & Odour Remover with the PRO-BACTERIA™ bio-active formula works naturally: bacterial spores break down urine and faeces residues and neutralise odours at the molecular level, so the smell is eliminated rather than masked. It also handles vomit, slobber, mud and food stains on floors, carpets, sofas and pet beds.",
+              "A subtle lavender fragrance adds a calming freshness. With a balanced pH and gentle ingredients, free of chlorine and harsh chemicals, it is safe to use around children and pets. A handy 750 ml trigger spray: spray, wait, wipe."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "PRO-BACTERIA™ bio-active formula breaks down urine and faeces residues",
+                  "Neutralises odours instead of masking them",
+                  "Helps discourage pets from marking the same spot again",
+                  "No chlorine or harsh chemicals — safe around children and pets",
+                  "For floors, carpets, sofas, pet beds and other surfaces",
+                  "Suitable for homes with dogs and cats"
+                ]
+              },
+              {
+                "title": "How to use",
+                "list": [
+                  "Shake well before use",
+                  "Spray onto the stain until the surface is thoroughly saturated",
+                  "Wait 5–10 minutes to let the enzymes work",
+                  "Blot with a cloth or paper towel and let it dry; repeat if the smell persists",
+                  "Carpet cleaning machines: add 120 ml to 4 litres of shampoo/water mix",
+                  "Clothes: spray, leave for 10 minutes, rinse, then wash as usual",
+                  "Do not spray on people or animals; avoid contact with eyes"
+                ]
+              },
+              {
+                "title": "Volume",
+                "list": [
+                  "750 ml"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-misok70744.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Dog stain & odour remover, lemon",
+            "desc": "PRO-BACTERIA™ bioaktiv formullu MISOKO spreyi: sidik və nəcis qalıqlarını parçalayır, qoxunu ört-basdır etmir, neytrallaşdırır. Limon ətri, 750 ml.",
+            "tags": [
+              "Gigiyena",
+              "İtlər",
+              "Limon"
+            ],
+            "full": [
+              "PRO-BACTERIA™ bioaktiv formullu MISOKO ləkə və qoxu təmizləyicisi təbii yolla işləyir: bakteriya sporları sidik və nəcis qalıqlarını parçalayır və qoxunu molekulyar səviyyədə neytrallaşdırır — qoxu ört-basdır edilmir, tamamilə aradan qalxır. Qusma, tüpürcək, palçıq və qida ləkələrinin öhdəsindən də gəlir; döşəmə, xalça, divan və heyvan yatağı üçün uyğundur.",
+              "Yüngül limon ətri təmizlik və təravət hissi bağışlayır. Balanslaşdırılmış pH və yumşaq tərkib, xlor və sərt kimyəvi maddələrin olmaması sayəsində uşaqlar və ev heyvanları olan evdə təhlükəsizdir. 750 ml-lik rahat sprey: püskürdün, gözləyin, silin."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "PRO-BACTERIA™ bioaktiv formulu sidik və nəcis qalıqlarını parçalayır",
+                  "Qoxunu ört-basdır etmir, neytrallaşdırır",
+                  "Heyvanın eyni yerə təkrar işarə qoymasının qarşısını almağa kömək edir",
+                  "Xlor və sərt kimyəvi maddələr yoxdur — uşaqlar və heyvanlar üçün təhlükəsizdir",
+                  "Döşəmə, xalça, divan, heyvan yatağı və digər səthlər üçün",
+                  "İtlər və pişiklər olan evlər üçün uyğundur"
+                ]
+              },
+              {
+                "title": "İstifadə qaydası",
+                "list": [
+                  "İstifadədən əvvəl yaxşıca çalxalayın",
+                  "Ləkəyə səth tam islanana qədər püskürdün",
+                  "Fermentlərin işləməsi üçün 5–10 dəqiqə gözləyin",
+                  "Parça və ya kağız dəsmalla silin və qurumağa qoyun; qoxu qalarsa, təkrarlayın",
+                  "Xalça yuyan maşın üçün: 4 litr şampun/su qarışığına 120 ml",
+                  "Paltar üçün: püskürdün, 10 dəqiqə saxlayın, yaxalayın və adi qaydada yuyun",
+                  "İnsanlara və heyvanlara püskürtməyin; gözlə təmasdan qaçın"
+                ]
+              },
+              {
+                "title": "Həcm",
+                "list": [
+                  "750 ml"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Средство от пятен и запахов для собак, лимон",
+            "desc": "Спрей MISOKO с биоактивной формулой PRO-BACTERIA™: расщепляет остатки мочи и кала и нейтрализует запахи, а не маскирует их. Аромат лимона, 750 мл.",
+            "tags": [
+              "Гигиена",
+              "Собаки",
+              "Лимон"
+            ],
+            "full": [
+              "Средство MISOKO от пятен и запахов с биоактивной формулой PRO-BACTERIA™ работает естественным путём: бактериальные споры расщепляют остатки мочи и кала и нейтрализуют запах на молекулярном уровне — он не маскируется, а устраняется. Справляется также со следами рвоты, слюны, грязи и еды; подходит для пола, ковров, диванов и лежанок.",
+              "Лёгкий аромат лимона дарит ощущение чистоты и свежести. Сбалансированный pH и мягкий состав без хлора и агрессивной химии делают средство безопасным в доме с детьми и животными. Удобный спрей 750 мл: распылить, подождать, вытереть."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "Биоактивная формула PRO-BACTERIA™ расщепляет остатки мочи и кала",
+                  "Нейтрализует запах, а не маскирует его",
+                  "Помогает отучить питомца метить то же место повторно",
+                  "Без хлора и агрессивной химии — безопасно для детей и животных",
+                  "Для пола, ковров, диванов, лежанок и других поверхностей",
+                  "Подходит для дома с собаками и кошками"
+                ]
+              },
+              {
+                "title": "Как применять",
+                "list": [
+                  "Перед применением хорошо встряхнуть",
+                  "Распылить на пятно до полного пропитывания поверхности",
+                  "Подождать 5–10 минут, чтобы ферменты сработали",
+                  "Промокнуть тканью или бумажным полотенцем и дать высохнуть; если запах остался — повторить",
+                  "Для моющих пылесосов: 120 мл на 4 л раствора шампуня с водой",
+                  "Для одежды: распылить, оставить на 10 минут, прополоскать и постирать как обычно",
+                  "Не распылять на людей и животных; избегать попадания в глаза"
+                ]
+              },
+              {
+                "title": "Объём",
+                "list": [
+                  "750 мл"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Dog stain & odour remover, lemon",
+            "desc": "MISOKO spray with the PRO-BACTERIA™ bio-active formula: breaks down urine and faeces residues and neutralises odours instead of masking them. Lemon scent, 750 ml.",
+            "tags": [
+              "Hygiene",
+              "Dogs",
+              "Lemon"
+            ],
+            "full": [
+              "MISOKO Stain & Odour Remover with the PRO-BACTERIA™ bio-active formula works naturally: bacterial spores break down urine and faeces residues and neutralise odours at the molecular level, so the smell is eliminated rather than masked. It also handles vomit, slobber, mud and food stains on floors, carpets, sofas and pet beds.",
+              "A light lemon scent leaves a clean, fresh feeling. With a balanced pH and gentle ingredients, free of chlorine and harsh chemicals, it is safe to use around children and pets. A handy 750 ml trigger spray: spray, wait, wipe."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "PRO-BACTERIA™ bio-active formula breaks down urine and faeces residues",
+                  "Neutralises odours instead of masking them",
+                  "Helps discourage pets from marking the same spot again",
+                  "No chlorine or harsh chemicals — safe around children and pets",
+                  "For floors, carpets, sofas, pet beds and other surfaces",
+                  "Suitable for homes with dogs and cats"
+                ]
+              },
+              {
+                "title": "How to use",
+                "list": [
+                  "Shake well before use",
+                  "Spray onto the stain until the surface is thoroughly saturated",
+                  "Wait 5–10 minutes to let the enzymes work",
+                  "Blot with a cloth or paper towel and let it dry; repeat if the smell persists",
+                  "Carpet cleaning machines: add 120 ml to 4 litres of shampoo/water mix",
+                  "Clothes: spray, leave for 10 minutes, rinse, then wash as usual",
+                  "Do not spray on people or animals; avoid contact with eyes"
+                ]
+              },
+              {
+                "title": "Volume",
+                "list": [
+                  "750 ml"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "img": "assets/products/misoko-misok70745.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Dog stain & odour remover, unscented",
+            "desc": "PRO-BACTERIA™ bioaktiv formullu MISOKO spreyi: sidik və nəcis qalıqlarını parçalayır, qoxunu ört-basdır etmir, neytrallaşdırır. Ətirsiz, 750 ml.",
+            "tags": [
+              "Gigiyena",
+              "İtlər",
+              "Ətirsiz"
+            ],
+            "full": [
+              "PRO-BACTERIA™ bioaktiv formullu MISOKO ləkə və qoxu təmizləyicisi təbii yolla işləyir: bakteriya sporları sidik və nəcis qalıqlarını parçalayır və qoxunu molekulyar səviyyədə neytrallaşdırır — qoxu ört-basdır edilmir, tamamilə aradan qalxır. Qusma, tüpürcək, palçıq və qida ləkələrinin öhdəsindən də gəlir; döşəmə, xalça, divan və heyvan yatağı üçün uyğundur.",
+              "Ətirsiz versiya — qoxulara həssas olanlar və heç bir ətir istəməyənlər üçün. Balanslaşdırılmış pH və yumşaq tərkib, xlor və sərt kimyəvi maddələrin olmaması sayəsində uşaqlar və ev heyvanları olan evdə təhlükəsizdir. 750 ml-lik rahat sprey: püskürdün, gözləyin, silin."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "PRO-BACTERIA™ bioaktiv formulu sidik və nəcis qalıqlarını parçalayır",
+                  "Qoxunu ört-basdır etmir, neytrallaşdırır",
+                  "Heyvanın eyni yerə təkrar işarə qoymasının qarşısını almağa kömək edir",
+                  "Xlor və sərt kimyəvi maddələr yoxdur — uşaqlar və heyvanlar üçün təhlükəsizdir",
+                  "Döşəmə, xalça, divan, heyvan yatağı və digər səthlər üçün",
+                  "İtlər və pişiklər olan evlər üçün uyğundur"
+                ]
+              },
+              {
+                "title": "İstifadə qaydası",
+                "list": [
+                  "İstifadədən əvvəl yaxşıca çalxalayın",
+                  "Ləkəyə səth tam islanana qədər püskürdün",
+                  "Fermentlərin işləməsi üçün 5–10 dəqiqə gözləyin",
+                  "Parça və ya kağız dəsmalla silin və qurumağa qoyun; qoxu qalarsa, təkrarlayın",
+                  "Xalça yuyan maşın üçün: 4 litr şampun/su qarışığına 120 ml",
+                  "Paltar üçün: püskürdün, 10 dəqiqə saxlayın, yaxalayın və adi qaydada yuyun",
+                  "İnsanlara və heyvanlara püskürtməyin; gözlə təmasdan qaçın"
+                ]
+              },
+              {
+                "title": "Həcm",
+                "list": [
+                  "750 ml"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Средство от пятен и запахов для собак, без запаха",
+            "desc": "Спрей MISOKO с биоактивной формулой PRO-BACTERIA™: расщепляет остатки мочи и кала и нейтрализует запахи, а не маскирует их. Без запаха, 750 мл.",
+            "tags": [
+              "Гигиена",
+              "Собаки",
+              "Без запаха"
+            ],
+            "full": [
+              "Средство MISOKO от пятен и запахов с биоактивной формулой PRO-BACTERIA™ работает естественным путём: бактериальные споры расщепляют остатки мочи и кала и нейтрализуют запах на молекулярном уровне — он не маскируется, а устраняется. Справляется также со следами рвоты, слюны, грязи и еды; подходит для пола, ковров, диванов и лежанок.",
+              "Версия без запаха — для тех, кто чувствителен к ароматам или не хочет никакого запаха. Сбалансированный pH и мягкий состав без хлора и агрессивной химии делают средство безопасным в доме с детьми и животными. Удобный спрей 750 мл: распылить, подождать, вытереть."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "Биоактивная формула PRO-BACTERIA™ расщепляет остатки мочи и кала",
+                  "Нейтрализует запах, а не маскирует его",
+                  "Помогает отучить питомца метить то же место повторно",
+                  "Без хлора и агрессивной химии — безопасно для детей и животных",
+                  "Для пола, ковров, диванов, лежанок и других поверхностей",
+                  "Подходит для дома с собаками и кошками"
+                ]
+              },
+              {
+                "title": "Как применять",
+                "list": [
+                  "Перед применением хорошо встряхнуть",
+                  "Распылить на пятно до полного пропитывания поверхности",
+                  "Подождать 5–10 минут, чтобы ферменты сработали",
+                  "Промокнуть тканью или бумажным полотенцем и дать высохнуть; если запах остался — повторить",
+                  "Для моющих пылесосов: 120 мл на 4 л раствора шампуня с водой",
+                  "Для одежды: распылить, оставить на 10 минут, прополоскать и постирать как обычно",
+                  "Не распылять на людей и животных; избегать попадания в глаза"
+                ]
+              },
+              {
+                "title": "Объём",
+                "list": [
+                  "750 мл"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Dog stain & odour remover, unscented",
+            "desc": "MISOKO spray with the PRO-BACTERIA™ bio-active formula: breaks down urine and faeces residues and neutralises odours instead of masking them. Unscented, 750 ml.",
+            "tags": [
+              "Hygiene",
+              "Dogs",
+              "Unscented"
+            ],
+            "full": [
+              "MISOKO Stain & Odour Remover with the PRO-BACTERIA™ bio-active formula works naturally: bacterial spores break down urine and faeces residues and neutralise odours at the molecular level, so the smell is eliminated rather than masked. It also handles vomit, slobber, mud and food stains on floors, carpets, sofas and pet beds.",
+              "The unscented version is for anyone sensitive to fragrances or who simply prefers no scent at all. With a balanced pH and gentle ingredients, free of chlorine and harsh chemicals, it is safe to use around children and pets. A handy 750 ml trigger spray: spray, wait, wipe."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "PRO-BACTERIA™ bio-active formula breaks down urine and faeces residues",
+                  "Neutralises odours instead of masking them",
+                  "Helps discourage pets from marking the same spot again",
+                  "No chlorine or harsh chemicals — safe around children and pets",
+                  "For floors, carpets, sofas, pet beds and other surfaces",
+                  "Suitable for homes with dogs and cats"
+                ]
+              },
+              {
+                "title": "How to use",
+                "list": [
+                  "Shake well before use",
+                  "Spray onto the stain until the surface is thoroughly saturated",
+                  "Wait 5–10 minutes to let the enzymes work",
+                  "Blot with a cloth or paper towel and let it dry; repeat if the smell persists",
+                  "Carpet cleaning machines: add 120 ml to 4 litres of shampoo/water mix",
+                  "Clothes: spray, leave for 10 minutes, rinse, then wash as usual",
+                  "Do not spray on people or animals; avoid contact with eyes"
+                ]
+              },
+              {
+                "title": "Volume",
+                "list": [
+                  "750 ml"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "group": {
+        "az": "Pişik tualeti üçün",
+        "ru": "Для кошачьего туалета",
+        "en": "For cat litter"
+      },
+      "species": "cats",
+      "sectionId": "sprays",
+      "items": [
+        {
+          "img": "assets/products/misoko-misok70742.webp",
+          "az": {
+            "cat": "Gigiyena",
+            "name": "Cat litter odour & stain remover",
+            "desc": "Pişik tualeti üçün MISOKO & FRIENDS ətirsiz spreyi, 750 ml: PRO-BACTERIA™ bioaktiv formulu sidik və nəcis qalıqlarını parçalayır, qoxunu neytrallaşdırır.",
+            "tags": [
+              "Gigiyena",
+              "Pişiklər",
+              "Ətirsiz"
+            ],
+            "full": [
+              "Xüsusi olaraq pişiklər üçün hazırlanıb: universal təmizləyicilərdən fərqli olaraq pH-ı yumşaqdır, tərkibində kəskin ətirlər və sərt kimyəvi maddələr yoxdur — pişiyin həssas burnu üçün belə rahatdır. Bakteriya sporları ilə zəngin PRO-BACTERIA™ bioaktiv formulu sidik və nəcis qalıqlarını parçalayır, qoxunu, o cümlədən kəskin ammonyak qoxusunu molekulyar səviyyədə neytrallaşdırır — qoxu ört-basdır edilmir, aradan qalxır.",
+              "Tualet qabının ətrafında, döşəmədə, daşıma çantasında və pişiyin iz qoya biləcəyi istənilən yerdə istifadə edin. 750 ml-lik rahat sprey gündəlik istifadə üçün idealdır: püskürdün, bir az gözləyin və silin."
+            ],
+            "sections": [
+              {
+                "title": "Üstünlükləri",
+                "list": [
+                  "Xüsusi olaraq pişiklər üçün hazırlanıb",
+                  "Ətirsizdir — həssas burunlar üçün yumşaqdır",
+                  "PRO-BACTERIA™ sidik və nəcis qalıqlarını parçalayır",
+                  "Qoxunu, o cümlədən ammonyak qoxusunu ört-basdır etmir, neytrallaşdırır",
+                  "Balanslaşdırılmış pH, sərt kimyəvi maddələr yoxdur — pişiklər və insanlar üçün təhlükəsizdir",
+                  "Tualet qabının ətrafı, döşəmə və daşıma çantaları üçün"
+                ]
+              },
+              {
+                "title": "İstifadə qaydası",
+                "list": [
+                  "İstifadədən əvvəl çalxalayın",
+                  "Tualet qabının ətrafına və ya ləkəyə püskürdün",
+                  "Aktiv komponentlərin işləməsi üçün bir az gözləyin, sonra silin",
+                  "İnsanlara və heyvanlara püskürtməyin; gözlə təmasdan qaçın"
+                ]
+              },
+              {
+                "title": "Həcm",
+                "list": [
+                  "750 ml"
+                ]
+              }
+            ]
+          },
+          "ru": {
+            "cat": "Гигиена",
+            "name": "Средство от запахов и пятен для кошачьего туалета",
+            "desc": "Спрей без запаха MISOKO & FRIENDS для зоны кошачьего туалета, 750 мл: биоактивная формула PRO-BACTERIA™ расщепляет остатки мочи и кала и нейтрализует запахи.",
+            "tags": [
+              "Гигиена",
+              "Кошки",
+              "Без запаха"
+            ],
+            "full": [
+              "Создано специально для кошек: в отличие от универсальных чистящих средств, у него мягкий pH, нет резких отдушек и агрессивной химии — комфортно даже для чувствительного кошачьего носа. Биоактивная формула PRO-BACTERIA™ с высокой концентрацией бактериальных спор расщепляет остатки мочи и кала и нейтрализует запахи, в том числе резкий запах аммиака, на молекулярном уровне — они не маскируются, а устраняются.",
+              "Используйте вокруг лотка, на полу, в переноске и везде, где кошка может оставить следы. Удобный спрей 750 мл идеален для ежедневного применения: распылить, немного подождать и вытереть."
+            ],
+            "sections": [
+              {
+                "title": "Преимущества",
+                "list": [
+                  "Создано специально для кошек",
+                  "Без запаха — бережно к чувствительному обонянию",
+                  "PRO-BACTERIA™ расщепляет остатки мочи и кала",
+                  "Нейтрализует запахи, включая аммиачный, а не маскирует их",
+                  "Сбалансированный pH, без агрессивной химии — безопасно для кошек и людей",
+                  "Для зоны лотка, пола и переносок"
+                ]
+              },
+              {
+                "title": "Как применять",
+                "list": [
+                  "Перед применением встряхнуть",
+                  "Распылить вокруг лотка или на пятно",
+                  "Немного подождать, чтобы активные компоненты сработали, затем вытереть",
+                  "Не распылять на людей и животных; избегать попадания в глаза"
+                ]
+              },
+              {
+                "title": "Объём",
+                "list": [
+                  "750 мл"
+                ]
+              }
+            ]
+          },
+          "en": {
+            "cat": "Hygiene",
+            "name": "Cat litter odour & stain remover",
+            "desc": "MISOKO & FRIENDS unscented spray for cat litter areas, 750 ml: the PRO-BACTERIA™ bio-active formula breaks down urine and faeces residues and neutralises odours.",
+            "tags": [
+              "Hygiene",
+              "Cats",
+              "Unscented"
+            ],
+            "full": [
+              "Made specially for cats: unlike universal cleaners, it has a gentle pH and no strong fragrances or harsh chemicals, so it is comfortable even for a cat's sensitive nose. The PRO-BACTERIA™ bio-active formula, rich in bacterial spores, breaks down urine and faeces residues and neutralises odours — including strong ammonia smells — at the molecular level, so they are eliminated rather than masked.",
+              "Use it around the litter box, on floors, in carriers and anywhere your cat may leave marks. The handy 750 ml spray is ideal for everyday use: spray, let it work for a moment, then wipe."
+            ],
+            "sections": [
+              {
+                "title": "Advantages",
+                "list": [
+                  "Specially formulated for cats",
+                  "Unscented — gentle on sensitive noses",
+                  "PRO-BACTERIA™ breaks down urine and faeces residues",
+                  "Neutralises odours, including ammonia, instead of masking them",
+                  "Balanced pH, no harsh chemicals — safe for cats and people",
+                  "For litter box areas, floors and carriers"
+                ]
+              },
+              {
+                "title": "How to use",
+                "list": [
+                  "Shake before use",
+                  "Spray around the litter box or onto the stain",
+                  "Let the active ingredients work for a moment, then wipe",
+                  "Do not spray on people or animals; avoid contact with eyes"
+                ]
+              },
+              {
+                "title": "Volume",
+                "list": [
+                  "750 ml"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ];
+  G.forEach(g => {
+    const def = CATALOG_SECTIONS.misoko.find(x => x.id === g.sectionId);
+    g.section = { az: def.az, ru: def.ru, en: def.en };
+    BRANDS_EXTRA.misoko.push(g);
+  });
 })();
