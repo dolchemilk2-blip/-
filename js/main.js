@@ -1084,7 +1084,9 @@ function coatBlock(g, dict, mk, lang, head, extra) {
   extra = extra || [];
   const cols = { white: [], red: [], dark: [], none: [] };
   g.items.forEach(it => { cols[coatOf(it) || 'none'].push(it); });
-  extra.forEach(it => cols[it.coatCol && cols[it.coatCol] && it.coatCol !== 'none' ? it.coatCol : 'none'].push(it));
+  // обычные сухие корма (не Superior Care) — не в колонках цвета, а отдельным рядом под ними:
+  // у собак они для любого цвета шерсти, у кошек — по возрасту и потребностям (стерилизованным, домашним…)
+  extra.forEach(it => cols.none.push(it));
   const all = g.items.concat(extra);
   const used = ['white', 'red', 'dark'].filter(c => cols[c].length);
   const ages = g.species === 'dogs' ? AGE_ORDER.filter(a => all.some(it => ageOf(it) === a)) : [];
@@ -1109,7 +1111,7 @@ function coatBlock(g, dict, mk, lang, head, extra) {
       </div>`).join('');
   const rest = cols.none.length ? `
       <div class="coat-any">
-        <div class="coat-any__head"><span class="coat-any__dot" aria-hidden="true"></span><h4>${tr('coat.any.title')}</h4></div>
+        <div class="coat-any__head"><span class="coat-any__dot" aria-hidden="true"></span><h4>${tr(g.species === 'cats' ? 'coat.any.cats' : 'coat.any.title')}</h4></div>
         <div class="products products--col products--rest">${cols.none.map(card).join('')}</div>
       </div>` : '';
   return `
@@ -1163,11 +1165,11 @@ const SP_ORDER = ['dogs', 'cats', 'both'];
 const spOf = g => g.species || 'both';
 // Телефон: заголовок полки и кнопка «Hamısı» (раскрыть ряд сеткой) — на компьютере скрыты, там плитка группы
 const SHELF_T = {
-  az: { 'coat.any.label': 'Hər tük rəngi', 'coat.any.title': 'Hər tük rəngi üçün', 'sections.vet.dogs': 'İtlər üçün baytarlıq pəhrizi', 'sections.vet.cats': 'Pişiklər üçün baytarlıq pəhrizi',
+  az: { 'coat.any.cats': 'Yaşa və ehtiyaca görə', 'coat.any.label': 'Hər tük rəngi', 'coat.any.title': 'Hər tük rəngi üçün', 'sections.vet.dogs': 'İtlər üçün baytarlıq pəhrizi', 'sections.vet.cats': 'Pişiklər üçün baytarlıq pəhrizi',
     'shelf.all': 'Hamısı', 'shelf.less': 'Yığ', 'coat.pick': 'Tük rəngi', 'coatsw.white': 'Ağ', 'coatsw.red': 'Kürən', 'coatsw.dark': 'Tünd', 'order.wa': 'WhatsApp ilə sifariş et', 'order.msg': 'Salam! Bu məhsulu sifariş etmək istəyirəm: {name}' },
-  ru: { 'coat.any.label': 'Любой цвет шерсти', 'coat.any.title': 'Для любого цвета шерсти', 'sections.vet.dogs': 'Ветеринарная диета для собак', 'sections.vet.cats': 'Ветеринарная диета для кошек',
+  ru: { 'coat.any.cats': 'По возрасту и потребностям', 'coat.any.label': 'Любой цвет шерсти', 'coat.any.title': 'Для любого цвета шерсти', 'sections.vet.dogs': 'Ветеринарная диета для собак', 'sections.vet.cats': 'Ветеринарная диета для кошек',
     'shelf.all': 'Все', 'shelf.less': 'Свернуть', 'coat.pick': 'Цвет шерсти', 'coatsw.white': 'Белая', 'coatsw.red': 'Рыжая', 'coatsw.dark': 'Тёмная', 'order.wa': 'Заказать в WhatsApp', 'order.msg': 'Здравствуйте! Хочу заказать: {name}' },
-  en: { 'coat.any.label': 'Any coat colour', 'coat.any.title': 'For any coat colour', 'sections.vet.dogs': 'Veterinary diet for dogs', 'sections.vet.cats': 'Veterinary diet for cats',
+  en: { 'coat.any.cats': 'By age and needs', 'coat.any.label': 'Any coat colour', 'coat.any.title': 'For any coat colour', 'sections.vet.dogs': 'Veterinary diet for dogs', 'sections.vet.cats': 'Veterinary diet for cats',
     'shelf.all': 'See all', 'shelf.less': 'Show less', 'coat.pick': 'Coat colour', 'coatsw.white': 'White', 'coatsw.red': 'Red', 'coatsw.dark': 'Dark', 'order.wa': 'Order on WhatsApp', 'order.msg': 'Hello! I would like to order: {name}' }
 };
 Object.keys(SHELF_T).forEach(l => { if (TRANSLATIONS[l]) Object.assign(TRANSLATIONS[l], SHELF_T[l]); });
