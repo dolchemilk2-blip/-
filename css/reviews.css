@@ -1,0 +1,326 @@
+/* ===== Страница «Отзывы» (reviews.html, js/reviews.js) =====
+   Тот же «тихий премиум», что на сайте: белый и светло-серый фон, зелёный акцент, крупные скругления.
+   Шапка — текст + «полароиды» до/после; дальше коллажи до/после, история Milky, стена отзывов с фильтрами,
+   сроки результата и тёмно-зелёный блок с подбором корма. */
+
+/* ---------- Шапка ---------- */
+.rv-hero {
+  position: relative; overflow: hidden;
+  padding: clamp(28px, 5vw, 72px) 0 clamp(44px, 6vw, 96px);
+  background:
+    radial-gradient(900px 520px at 88% 0%, #e3f1e7 0, rgba(227, 241, 231, 0) 62%),
+    radial-gradient(760px 480px at -6% 104%, #fbf1e2 0, rgba(251, 241, 226, 0) 64%),
+    var(--paper);
+}
+.rv-hero__inner { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.rv-hero__back {
+  display: inline-flex; margin-bottom: 18px; color: var(--ink-2-tint); font: var(--t-callout);
+  transition: color var(--dur-hover) var(--ease-color);
+}
+.rv-hero__back:hover { color: var(--accent); }
+.rv-hero__text .section__tag { display: block; }
+.rv-hero__title { margin: 2px 0 18px; font: var(--t-display); letter-spacing: var(--track-display); color: var(--ink); }
+.rv-hero__lead { max-width: 560px; margin: 0; font: var(--t-body-lg); color: var(--ink-2-tint); }
+
+.rv-pets { display: flex; align-items: center; gap: 14px; margin: 26px 0 30px; }
+.rv-pets__row { display: inline-flex; }
+.rv-pets__row img {
+  width: 52px; height: 52px; border-radius: 50%; object-fit: cover;
+  border: 3px solid #fff; box-shadow: var(--shadow-thumb); background: var(--paper-2);
+}
+.rv-pets__row img + img { margin-left: -14px; }
+.rv-pets__txt { font: var(--t-callout); color: var(--ink-2); }
+
+.rv-hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 26px; }
+.rv-link {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px;
+  font: 500 17px/1.2 var(--font); color: var(--ink);
+  transition: color var(--dur-hover) var(--ease-color);
+}
+.rv-link svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform var(--dur-hover) var(--ease-out); }
+@media (hover: hover) and (pointer: fine) {
+  .rv-link:hover { color: var(--accent); }
+  .rv-link:hover svg { transform: translateY(3px); }
+}
+
+/* «Полароиды»: три коллажа до/после внахлёст */
+.rv-hero__art { position: relative; aspect-ratio: 1 / .9; width: 100%; max-width: 560px; justify-self: end; }
+.rv-hero__ph {
+  position: absolute; display: block; height: auto; object-fit: cover;
+  border: 8px solid #fff; border-radius: 22px; background: #fff;
+  box-shadow: 0 18px 44px rgba(16, 32, 24, .16), 0 2px 8px rgba(16, 32, 24, .06);
+}
+.rv-hero__ph--1 { width: 60%; left: 2%; top: 10%; transform: rotate(-6deg); z-index: 2; }
+.rv-hero__ph--2 { width: 50%; right: 0; top: 0; transform: rotate(5deg); z-index: 1; }
+.rv-hero__ph--3 { width: 46%; right: 9%; bottom: 0; transform: rotate(-2deg); z-index: 3; }
+.rv-hero__heart {
+  position: absolute; left: 56%; top: 47%; z-index: 4; display: grid; place-items: center;
+  width: 58px; height: 58px; border-radius: 50%; background: var(--accent); color: #fff;
+  box-shadow: 0 10px 24px rgba(0, 122, 61, .35); border: 4px solid #fff;
+  animation: rvBeat 2.8s var(--ease-in-out) infinite;
+}
+.rv-hero__heart svg { width: 26px; height: 26px; fill: currentColor; }
+@keyframes rvBeat { 0%, 70%, 100% { transform: scale(1); } 78% { transform: scale(1.12); } 86% { transform: scale(.98); } }
+
+/* ---------- Разделы ---------- */
+.rv-sec { padding: clamp(52px, 7vw, 104px) 0; }
+.rv-sec--tint { background: var(--paper-2); }
+.rv-head { max-width: 720px; margin-bottom: clamp(24px, 3vw, 40px); }
+.rv-head .section__tag { display: block; }
+.rv-head__title { margin: 0; font: var(--t-title); letter-spacing: var(--track-title); color: var(--ink); }
+.rv-head__lead { margin: 12px 0 0; font: var(--t-body); color: var(--ink-2); }
+.rv-head--row { max-width: none; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 32px; }
+
+/* Метки «До» / «После» поверх фото */
+.rv-badge {
+  position: absolute; top: 12px; z-index: 2; padding: 6px 11px; border-radius: var(--r-pill);
+  font: 600 12px/1 var(--font); letter-spacing: .04em; text-transform: uppercase; color: #fff;
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); pointer-events: none;
+}
+.rv-badge--before { left: 12px; background: rgba(29, 29, 31, .7); }
+.rv-badge--after { right: 12px; background: rgba(0, 122, 61, .92); }
+
+/* Фото, которое открывается на весь экран */
+.rv-zoom { position: relative; display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.rv-zoom img { display: block; width: 100%; height: auto; }
+.rv-zoom__ico {
+  position: absolute; right: 12px; bottom: 12px; display: grid; place-items: center;
+  width: 38px; height: 38px; border-radius: 50%; background: rgba(255, 255, 255, .9); color: var(--ink);
+  box-shadow: var(--shadow-thumb); opacity: 0; transform: scale(.9);
+  transition: opacity var(--dur-hover) var(--ease-out), transform var(--dur-hover) var(--ease-out);
+}
+.rv-zoom__ico svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.rv-zoom:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.rv-zoom:focus-visible .rv-zoom__ico { opacity: 1; transform: none; }
+@media (hover: hover) and (pointer: fine) {
+  .rv-zoom:hover .rv-zoom__ico { opacity: 1; transform: none; }
+}
+@media (hover: none) { .rv-zoom__ico { opacity: 1; transform: none; width: 32px; height: 32px; } }
+
+/* Метки тем */
+.rv-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.rv-tag { padding: 6px 10px; border-radius: var(--r-pill); font: 500 12.5px/1 var(--font); background: var(--accent-soft); color: var(--accent); }
+.rv-tag--tears { background: #e7f0fa; color: #1d64a0; }
+.rv-tag--coat { background: #f5eee2; color: #85560f; }
+.rv-tag--appetite { background: #fcebea; color: #ad3631; }
+.rv-tag--allergy { background: #eeeafa; color: #56429f; }
+
+/* ---------- До и после ---------- */
+.rv-ba-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.rv-ba {
+  margin: 0; overflow: hidden; background: #fff; border-radius: var(--r-panel);
+  box-shadow: var(--shadow); transition: transform var(--dur-spring-smooth) var(--ease-out), box-shadow var(--dur-hover) var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .rv-ba:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+}
+.rv-ba__img { position: relative; }
+.rv-ba__img .rv-zoom img { aspect-ratio: 1 / 1; object-fit: cover; }
+.rv-ba__cap { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 22px; font: var(--t-headline); letter-spacing: var(--track-headline); color: var(--ink); }
+
+/* ---------- История Milky ---------- */
+.rv-spot { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.rv-spot__media { position: relative; overflow: hidden; border-radius: var(--r-panel); box-shadow: var(--shadow-lg); background: #fff; }
+.rv-spot__body { position: relative; }
+.rv-spot__body .section__tag { display: block; }
+.rv-spot__body .rv-quote__text p { font: 600 clamp(21px, 2.3vw, 28px)/1.42 var(--font); letter-spacing: -0.012em; }
+.rv-spot__body .rv-card__foot { border-top: 0; padding-top: 0; margin-top: 22px; }
+.rv-prod {
+  display: inline-flex; align-items: center; gap: 14px; margin-top: 26px; padding: 10px 18px 10px 10px;
+  background: #fff; border-radius: 18px; box-shadow: var(--shadow); color: var(--ink);
+  transition: box-shadow var(--dur-hover) var(--ease-out), transform var(--dur-release) var(--ease-out);
+}
+.rv-prod img { width: 52px; height: 74px; object-fit: contain; flex: none; }
+.rv-prod span { display: flex; flex-direction: column; gap: 3px; }
+.rv-prod small { font: var(--t-footnote); color: var(--ink-2); }
+.rv-prod b { font: 600 16px/1.25 var(--font); }
+.rv-prod em { display: inline-flex; align-items: center; gap: 4px; font: 500 14px/1.2 var(--font); font-style: normal; color: var(--accent); }
+.rv-prod em svg, .rv-step__link svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (hover: hover) and (pointer: fine) { .rv-prod:hover { box-shadow: var(--shadow-lg); } }
+
+/* ---------- Стена отзывов ---------- */
+.rv-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.rv-chip {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 16px;
+  border: 1px solid var(--hairline-strong); border-radius: var(--r-pill); background: #fff; color: var(--ink);
+  font: 500 15px/1 var(--font); cursor: pointer; white-space: nowrap;
+  transition: background-color var(--dur-hover) var(--ease-color), color var(--dur-hover) var(--ease-color), border-color var(--dur-hover) var(--ease-color);
+}
+.rv-chip span { padding: 3px 7px; border-radius: var(--r-pill); background: var(--paper-2); color: var(--ink-2); font: 600 12px/1 var(--font); }
+.rv-chip.is-on { background: var(--ink); border-color: var(--ink); color: #fff; }
+.rv-chip.is-on span { background: rgba(255, 255, 255, .18); color: #fff; }
+.rv-chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) { .rv-chip:not(.is-on):hover { border-color: var(--ink); } }
+
+.rv-wall { columns: 3 300px; column-gap: 20px; }
+.rv-card {
+  display: block; break-inside: avoid; margin: 0 0 20px; overflow: hidden;
+  background: #fff; border: 1px solid var(--hairline); border-radius: 24px; box-shadow: var(--shadow);
+  animation: rvIn var(--dur-spring-smooth) var(--ease-out) both;
+}
+.rv-card[hidden] { display: none; }
+@keyframes rvIn { from { opacity: 0; transform: translateY(10px); } }
+.rv-card__media { position: relative; background: var(--paper-2); }
+.rv-card__body { position: relative; padding: 22px 22px 20px; }
+.rv-card__q { display: block; color: var(--accent-soft); }
+.rv-card__q svg { width: 34px; height: 26px; fill: currentColor; }
+.rv-card__q--big { margin: 4px 0 6px; }
+.rv-card__q--big svg { width: 52px; height: 39px; }
+.rv-quote__text { margin: 0; }
+.rv-quote__text p { margin: 10px 0 0; font: 400 17px/1.6 var(--font); color: var(--ink); overflow-wrap: anywhere; }
+.rv-at { font-weight: 600; color: var(--accent); }
+.rv-tr { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-top: 10px; }
+.rv-tr__lbl { font: 600 11.5px/1 var(--font); letter-spacing: .05em; text-transform: uppercase; color: var(--ink-3); }
+.rv-tr__lbl:empty { display: none; }
+.rv-tr__btn {
+  min-height: 32px; padding: 0; border: 0; background: none; cursor: pointer;
+  font: 500 13.5px/1 var(--font); color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(0, 122, 61, .35);
+}
+.rv-tr__btn:hover { text-decoration-color: currentColor; }
+.rv-card__foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+  margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--hairline);
+}
+.rv-meta { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.rv-meta__av {
+  display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%;
+  background: linear-gradient(135deg, #1aa35c, #007a3d); color: #fff; font: 600 16px/1 var(--font);
+}
+.rv-meta__av--ico { background: var(--paper-2); color: var(--ink-2); }
+.rv-meta__av svg, .rv-meta__src svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.rv-meta__av svg .f, .rv-meta__src svg .f, .rv-share__ico svg .f { fill: currentColor; stroke: none; }
+.rv-meta__who { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.rv-meta__who b { font: 600 15px/1.2 var(--font); color: var(--ink); overflow-wrap: anywhere; }
+.rv-meta__src { display: inline-flex; align-items: center; gap: 5px; font: 400 13px/1.2 var(--font); color: var(--ink-2); }
+.rv-meta__src svg { width: 14px; height: 14px; }
+
+/* ---------- Сроки ---------- */
+.rv-tl { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 0; padding: 0; list-style: none; }
+.rv-tl::before {
+  content: ''; position: absolute; left: 34px; right: 34px; top: 33px; height: 2px; z-index: 0;
+  background: linear-gradient(90deg, rgba(0, 122, 61, .15), rgba(0, 122, 61, .6));
+}
+.rv-step { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 10px; padding: 58px 24px 24px; background: #fff; border-radius: 24px; box-shadow: var(--shadow); }
+.rv-step__dot { position: absolute; left: 24px; top: 24px; width: 20px; height: 20px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 5px #fff, 0 0 0 6px rgba(0, 122, 61, .25); }
+.rv-step__n { margin: 0; font: 500 19px/1 var(--font); color: var(--ink-2); }
+.rv-step__n b { font: 700 clamp(44px, 5vw, 60px)/1 var(--font); letter-spacing: -0.03em; color: var(--accent); }
+.rv-step__q { flex: 1; margin: 0; font: 500 17px/1.5 var(--font); color: var(--ink); }
+.rv-step__link { display: inline-flex; align-items: center; gap: 4px; align-self: flex-start; min-height: 32px; font: 500 14px/1 var(--font); color: var(--accent); }
+.rv-tl__note { margin: 20px 0 0; font: var(--t-callout); color: var(--ink-2); }
+
+/* ---------- Подбор корма и «поделитесь» ---------- */
+.rv-sec--cta { background: radial-gradient(900px 500px at 100% 0%, rgba(61, 220, 132, .16), rgba(61, 220, 132, 0) 60%), linear-gradient(160deg, #0f3d27, #0a2619 70%); color: #fff; }
+.rv-cta { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+.rv-cta__title { margin: 0; font: var(--t-title); letter-spacing: var(--track-title); color: #fff; }
+.rv-cta__text { max-width: 560px; margin: 14px 0 26px; font: var(--t-body-lg); color: rgba(245, 245, 247, .78); }
+.rv-cta__btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.rv-btn--light { background: #fff; color: #0a2619; }
+.rv-btn--ghost { background: transparent; border-color: rgba(255, 255, 255, .34); color: #fff; }
+@media (hover: hover) and (pointer: fine) {
+  .rv-btn--light:hover { background: #e9f5ee; }
+  .rv-btn--ghost:hover { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .6); }
+}
+.rv-share { padding: 28px; border-radius: 26px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .12); }
+.rv-share__ico { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 15px; background: linear-gradient(135deg, #f9a03f, #e1306c 55%, #833ab4); color: #fff; }
+.rv-share__ico svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.rv-share__title { margin: 16px 0 8px; font: var(--t-headline); color: #fff; }
+.rv-share__text { margin: 0 0 18px; font: var(--t-callout); color: rgba(245, 245, 247, .74); }
+.rv-share__btn {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: var(--r-pill);
+  background: #fff; color: #0a2619; font: 500 15px/1 var(--font);
+  transition: background-color var(--dur-hover) var(--ease-color);
+}
+.rv-share__btn:hover { background: #e9f5ee; }
+
+/* ---------- Появление при прокрутке ---------- */
+.rv-reveal { opacity: 0; transform: translateY(18px); transition: opacity 600ms var(--ease-out) calc(var(--i, 0) * 90ms), transform 600ms var(--ease-out) calc(var(--i, 0) * 90ms); }
+.rv-reveal.is-in { opacity: 1; transform: none; }
+
+/* ---------- Просмотр фото ---------- */
+html.rv-lb-open { overflow: hidden; }
+.rv-lb {
+  width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
+  background: rgba(10, 13, 11, .94); color: #fff; overscroll-behavior: contain;
+}
+.rv-lb::backdrop { background: transparent; }
+.rv-lb__fig { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; height: 100%; margin: 0; padding: 64px 72px 32px; }
+.rv-lb__img { display: block; max-width: min(100%, 1100px); max-height: calc(100dvh - 150px); width: auto; height: auto; border-radius: 16px; box-shadow: 0 24px 80px rgba(0, 0, 0, .5); }
+.rv-lb[open] .rv-lb__img { animation: rvZoomIn 320ms var(--ease-out); }
+@keyframes rvZoomIn { from { opacity: 0; transform: scale(.96); } }
+.rv-lb__cap { font: 500 14px/1.4 var(--font); color: rgba(255, 255, 255, .78); text-align: center; }
+.rv-lb__btn {
+  position: absolute; display: grid; place-items: center; width: 48px; height: 48px; padding: 0;
+  border: 0; border-radius: 50%; background: rgba(255, 255, 255, .12); color: #fff; cursor: pointer;
+  transition: background-color var(--dur-hover) var(--ease-color);
+}
+.rv-lb__btn:hover { background: rgba(255, 255, 255, .22); }
+.rv-lb__btn:focus-visible { outline: 3px solid #3ddc84; outline-offset: 2px; }
+.rv-lb__btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.rv-lb__close { top: 16px; right: 16px; }
+.rv-lb__prev { left: 16px; top: 50%; margin-top: -24px; }
+.rv-lb__next { right: 16px; top: 50%; margin-top: -24px; }
+
+/* ---------- Планшет ---------- */
+@media (max-width: 1023px) {
+  .rv-ba-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rv-ba-grid .rv-ba:last-child { grid-column: 1 / -1; max-width: calc(50% - 12px); }
+  .rv-cta { grid-template-columns: 1fr; }
+}
+@media (max-width: 900px) {
+  .rv-hero__inner, .rv-spot { grid-template-columns: 1fr; }
+  .rv-hero__art { justify-self: center; max-width: 520px; }
+}
+
+/* ---------- Телефон ---------- */
+@media (max-width: 720px) {
+  .rv-hero__title { font: 700 clamp(32px, 9vw, 40px)/1.06 var(--font); letter-spacing: var(--track-display); margin-bottom: 14px; }
+  .rv-hero__lead { font: var(--t-body); }
+  .rv-pets { margin: 20px 0 22px; }
+  .rv-pets__row img { width: 44px; height: 44px; }
+  .rv-hero__art { aspect-ratio: 1 / .82; max-width: 400px; margin-top: 4px; }
+  .rv-hero__ph { border-width: 6px; border-radius: 16px; }
+  .rv-hero__heart { width: 48px; height: 48px; }
+  .rv-hero__heart svg { width: 22px; height: 22px; }
+
+  /* до/после — лента со свайпом */
+  .rv-ba-grid {
+    display: grid; grid-auto-flow: column; grid-auto-columns: 84%; grid-template-columns: none; gap: 14px;
+    margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 14px; overflow-x: auto;
+    scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); -webkit-overflow-scrolling: touch; scrollbar-width: none;
+  }
+  .rv-ba-grid::-webkit-scrollbar { display: none; }
+  .rv-ba-grid .rv-ba:last-child { grid-column: auto; max-width: none; }
+  .rv-ba { scroll-snap-align: start; border-radius: 22px; }
+  .rv-ba__cap { font: 600 17px/1.35 var(--font); padding: 14px 16px 18px; }
+
+  .rv-head--row { display: block; }
+  .rv-chips {
+    flex-wrap: nowrap; margin: 16px calc(-1 * var(--gutter)) 0; padding: 0 var(--gutter) 4px;
+    overflow-x: auto; scrollbar-width: none;
+  }
+  .rv-chips::-webkit-scrollbar { display: none; }
+  .rv-wall { columns: 1; }
+  .rv-card { border-radius: 22px; margin-bottom: 14px; }
+  .rv-card__body { padding: 18px 18px 16px; }
+  .rv-quote__text p { font-size: 16px; }
+
+  .rv-tl { grid-template-columns: 1fr; gap: 12px; padding-left: 0; }
+  .rv-tl::before { left: 33px; right: auto; top: 30px; bottom: 30px; width: 2px; height: auto; background: linear-gradient(180deg, rgba(0, 122, 61, .15), rgba(0, 122, 61, .6)); }
+  .rv-step { padding: 20px 20px 18px 62px; }
+  .rv-step__dot { left: 23px; top: 24px; }
+  .rv-step__n b { font-size: 40px; }
+
+  .rv-cta__btns .btn { flex: 1 1 100%; }
+  .rv-share { padding: 22px; }
+  .rv-lb__fig { padding: 64px 12px 24px; }
+  .rv-lb__prev, .rv-lb__next { top: auto; bottom: 18px; margin-top: 0; }
+  .rv-lb__prev { left: calc(50% - 60px); }
+  .rv-lb__next { right: calc(50% - 60px); }
+  .rv-lb__img { max-height: calc(100dvh - 190px); }
+  .rv-lb__fig { padding-bottom: 84px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rv-reveal { opacity: 1; transform: none; transition: none; }
+  .rv-hero__heart, .rv-card, .rv-lb[open] .rv-lb__img { animation: none; }
+}

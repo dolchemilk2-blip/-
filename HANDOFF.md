@@ -30,6 +30,7 @@
 - `js/tpl-system.js` — Step-системы Tauro (8 штук, в т. ч. Puppy & Kitten 1·2·3 и Fur Growth со Step 4 — кремом Coat Growth Recovery).
 - Каталог NP: паучи — два ряда (Superior Care первым: White/Red/Dark, потом Junior «любой цвет шерсти»; затем Prime). Добавки с фото `supp-…` (на упаковке и кошка, и собака) — группа «Для кошек и собак». Ссылку «Источник» на сайты `.ua` не показываем.
 - У группы каталога может быть `note` {az,ru,en} — текст под заголовком (подгузники и пелёнки Misoko).
+- Страница «Отзывы» — `reviews.html` (+ `js/reviews.js`, `css/reviews.css`, фото в `assets/reviews/`): коллажи до/после, история Milky, отзывы с фильтрами (оригинал + перевод на az/ru/en), сроки, подбор корма. Новый отзыв — добавить объект в `REVIEWS` в `js/reviews.js` и фото в `assets/reviews/`.
 - Иконка сайта: `/favicon.ico` (16/32/48) и `assets/favicon-96.png`, `-192.png` — для значка в выдаче Google.
 - `js/spring.js` — движок анимаций (пружины).
 - Версии файлов: `?v=N` в подключениях CSS/JS (сейчас 17, у feed-calc.js — 18). При правке — поднимать.
