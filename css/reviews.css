@@ -104,9 +104,14 @@
 .rv-tag--coat { background: #f5eee2; color: #85560f; }
 .rv-tag--appetite { background: #fcebea; color: #ad3631; }
 .rv-tag--allergy { background: #eeeafa; color: #56429f; }
+.rv-tag--digestion { background: #e5f4ec; color: #17683f; }
+.rv-tag--cat { background: #fdf0e1; color: #96500a; }
+.rv-tag--health { background: #e4f3f4; color: #17666b; }
 
 /* ---------- До и после ---------- */
-.rv-ba-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+/* три коллажа в ряд; неполный последний ряд — по центру */
+.rv-ba-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; }
+.rv-ba-grid > .rv-ba { flex: 0 0 calc((100% - 48px) / 3); }
 .rv-ba {
   margin: 0; overflow: hidden; background: #fff; border-radius: var(--r-panel);
   box-shadow: var(--shadow); transition: transform var(--dur-spring-smooth) var(--ease-out), box-shadow var(--dur-hover) var(--ease-out);
@@ -115,7 +120,8 @@
   .rv-ba:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
 }
 .rv-ba__img { position: relative; }
-.rv-ba__img .rv-zoom img { aspect-ratio: 1 / 1; object-fit: cover; }
+/* 3:2 от верха: логотип и мордочки целиком, срезается только низ (у широкого коллажа Milky — почти ничего) */
+.rv-ba__img .rv-zoom img { aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 0%; }
 .rv-ba__cap { display: flex; flex-direction: column; gap: 10px; padding: 18px 20px 22px; font: var(--t-headline); letter-spacing: var(--track-headline); color: var(--ink); }
 
 /* ---------- История Milky ---------- */
@@ -161,6 +167,17 @@
 .rv-card[hidden] { display: none; }
 @keyframes rvIn { from { opacity: 0; transform: translateY(10px); } }
 .rv-card__media { position: relative; background: var(--paper-2); }
+.rv-card__media--dark { background: #0b0f0d; }
+.rv-card__media--dark .rv-zoom img { max-height: 460px; width: auto; max-width: 100%; margin: 0 auto; }
+/* ссылка на товар из отзыва */
+.rv-mini {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; padding: 8px 12px; border-radius: var(--r-pill);
+  background: var(--paper-2); color: var(--ink); font: 500 13.5px/1.2 var(--font);
+  transition: background-color var(--dur-hover) var(--ease-color);
+}
+.rv-mini span { color: var(--ink-2); }
+.rv-mini svg { width: 15px; height: 15px; fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+@media (hover: hover) and (pointer: fine) { .rv-mini:hover { background: var(--accent-soft); } }
 .rv-card__body { position: relative; padding: 22px 22px 20px; }
 .rv-card__q { display: block; color: var(--accent-soft); }
 .rv-card__q svg { width: 34px; height: 26px; fill: currentColor; }
@@ -262,8 +279,7 @@ html.rv-lb-open { overflow: hidden; }
 
 /* ---------- Планшет ---------- */
 @media (max-width: 1023px) {
-  .rv-ba-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .rv-ba-grid .rv-ba:last-child { grid-column: 1 / -1; max-width: calc(50% - 12px); }
+  .rv-ba-grid > .rv-ba { flex-basis: calc((100% - 24px) / 2); }
   .rv-cta { grid-template-columns: 1fr; }
 }
 @media (max-width: 900px) {
@@ -284,12 +300,12 @@ html.rv-lb-open { overflow: hidden; }
 
   /* до/после — лента со свайпом */
   .rv-ba-grid {
-    display: grid; grid-auto-flow: column; grid-auto-columns: 84%; grid-template-columns: none; gap: 14px;
+    display: grid; grid-auto-flow: column; grid-auto-columns: 84%; gap: 14px; justify-content: start;
     margin: 0 calc(-1 * var(--gutter)); padding: 4px var(--gutter) 14px; overflow-x: auto;
     scroll-snap-type: x mandatory; scroll-padding: 0 var(--gutter); -webkit-overflow-scrolling: touch; scrollbar-width: none;
   }
   .rv-ba-grid::-webkit-scrollbar { display: none; }
-  .rv-ba-grid .rv-ba:last-child { grid-column: auto; max-width: none; }
+
   .rv-ba { scroll-snap-align: start; border-radius: 22px; }
   .rv-ba__cap { font: 600 17px/1.35 var(--font); padding: 14px 16px 18px; }
 
