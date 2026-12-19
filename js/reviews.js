@@ -140,7 +140,6 @@
         en: 'Aww, thank you so much for bringing such amazing food to Azerbaijan. I struggled with tear stains for a very long time 🥺 I am so happy that with your help we got rid of the food allergy 😍❤️🙏 LOVE IT'
       } },
     { id: 'leo', src: 'post', author: '@prince_leo___', pet: 'Leo', tags: ['tears'], orig: 'az', time: '2m',
-      img: { src: 'leo-after.webp', w: 1320, h: 356 },   // на фото уже написано «After»
       text: {
         az: 'Eziz dostlarimiz, uzun zaman idi shekil paylashmaq bele istemirdim. Leomun gozunun altinda ele kolge yoxsa leke deyim bilmirem cox meyus edirdi meni. Baxmayaraq Leom ilk gunden @natures_protection_az ile qidalanirdi. Amma gizlin nelerse yeyirdi ushaqlar ezizleyirdi 😜. Artiq 2 aydir ancaq @natures_protection_az, bashga hec bir yem. Bu da netice. Cox xosbextem. Teshekkur edirik @natures_protection_az 🙏 Cox sag olun keyfiyyete gore 🙏',
         ru: 'Дорогие друзья, мне давно даже не хотелось выкладывать фото. Под глазами у Лео было то ли тень, то ли пятна — не знаю, как назвать, но меня это очень расстраивало. Хотя Лео с первого дня ел @natures_protection_az, дети тайком подкармливали его чем-то ещё 😜. Уже 2 месяца — только @natures_protection_az и никакого другого корма. И вот результат. Какое счастье! Спасибо, @natures_protection_az 🙏 Большое спасибо за качество 🙏',
@@ -160,7 +159,6 @@
         en: 'Your method worked like a bomb 😍😍😍 I am so happy. He ignores the food in his bowl, but as soon as I give him this food he eats every last bit like a little glutton — he loves it and asks for more, but I do not give in 😄 He never ran to his food like this. Great product ❤️ I will definitely share it in my stories'
       } },
     { id: 'terrier', src: 'dm', tags: ['coat'], orig: 'ru', time: '45d',
-      img: { src: 'dm-terrier.webp', w: 500, h: 305 },
       text: {
         ru: 'Здравствуйте! Мы продолжаем нашу эстафету 😱 На 45-й день всё чисто!! У него никогда так не было! Спасибо вам большое! Супер корм! Пожалуйста, не переставайте доставлять его в Баку',
         az: 'Salam! Estafetimizi davam etdiririk 😱 45-ci gün hər şey təmizdir!! Onda heç vaxt belə olmamışdı! Çox sağ olun! Super yem! Xahiş edirik, onu Bakıya gətirməyi dayandırmayın',
