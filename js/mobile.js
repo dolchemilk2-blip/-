@@ -323,7 +323,8 @@ if (typeof TRANSLATIONS !== 'undefined') {
       } else d.classList.remove('is-clamped');
     }
     // c) sections collapse into 52px rows (the body HTML is rebuilt on every open)
-    const secs = Array.from(body.querySelectorAll('.pmodal__section')).filter(s => s.querySelector(':scope > h4'));
+    // (таблица размеров [data-keep-open] не сворачивается — она нужна сразу)
+    const secs = Array.from(body.querySelectorAll('.pmodal__section')).filter(s => s.querySelector(':scope > h4') && !s.hasAttribute('data-keep-open'));
     secs.forEach(s => {
       const h = s.querySelector(':scope > h4');
       const b = document.createElement('button');

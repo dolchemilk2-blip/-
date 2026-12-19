@@ -30,6 +30,14 @@ Object.assign(TRANSLATIONS.az, {
   'result.bothSpecies': 'Tauro-nun bütün məhsulları həm pişiklər, həm də itlər üçündür',
   'result.sectionEmpty': '«{sec}» — bu seçimdə məhsul yoxdur, bütün bölmələr göstərilir',
   'products.babiesTextCare': 'Balalar üçün zərif qulluq',
+  'products.babiesTextMisoko': 'Misoko-nun bütün məhsulları balalara da uyğundur: oyuncaqlar, bezlər, altlıqlar və spreylər',
+  'size.chart': 'Ölçü cədvəli',
+  'size.size': 'Ölçü',
+  'size.weight': 'İtin çəkisi',
+  'size.waist': 'Bel çevrəsi',
+  'size.male': 'Erkək itlər üçün',
+  'size.has': 'Bu məhsulun ölçüləri seçilib: {list}.',
+  'size.hint': 'Çəki aralıqları üst-üstə düşür — bel çevrəsinə baxın: onu santimetr lentlə ölçün.',
   'coat.red.label': 'Kürən tük',
   'coat.red.title': 'Kürən və qəhvəyi tük üçün',
   'coat.red.desc': 'Red Coat / Red Cats xətti RCE kompleksi ilə — kürən və qəhvəyi rəngin dolğunluğunu vurğulayır.'
@@ -61,7 +69,15 @@ Object.assign(TRANSLATIONS.ru, {
   'treats.general': "Функциональные лакомства Nature's Protection",
   'result.bothSpecies': 'Все товары Tauro подходят и кошкам, и собакам',
   'result.sectionEmpty': '«{sec}» — нет товаров для этого фильтра, показаны все разделы',
-  'products.babiesTextCare': 'Мягкий уход для щенков и котят'
+  'products.babiesTextCare': 'Мягкий уход для щенков и котят',
+  'products.babiesTextMisoko': 'Все товары Misoko подходят и малышам: игрушки, подгузники, пелёнки и спреи',
+  'size.chart': 'Таблица размеров',
+  'size.size': 'Размер',
+  'size.weight': 'Вес собаки',
+  'size.waist': 'Обхват талии',
+  'size.male': 'Для кобелей',
+  'size.has': 'Выделены размеры этого товара: {list}.',
+  'size.hint': 'Диапазоны веса пересекаются — ориентируйтесь на обхват талии: измерьте его сантиметровой лентой.'
 });
 Object.assign(TRANSLATIONS.en, {
   'a11y.skip': 'Skip to catalog',
@@ -88,7 +104,15 @@ Object.assign(TRANSLATIONS.en, {
   'treats.general': "Nature's Protection functional treats",
   'result.bothSpecies': 'All Tauro products suit both cats and dogs',
   'result.sectionEmpty': '«{sec}» has no products for this filter — showing all sections',
-  'products.babiesTextCare': 'Gentle care for puppies and kittens'
+  'products.babiesTextCare': 'Gentle care for puppies and kittens',
+  'products.babiesTextMisoko': 'Every Misoko product suits puppies and kittens too: toys, diapers, pads and sprays',
+  'size.chart': 'Size chart',
+  'size.size': 'Size',
+  'size.weight': "Dog's weight",
+  'size.waist': 'Waist',
+  'size.male': 'For male dogs',
+  'size.has': 'Sizes of this product are highlighted: {list}.',
+  'size.hint': 'The weight ranges overlap, so go by the waist: measure it with a tape measure.'
 });
 
 // ===== Общие утилиты =====
@@ -345,10 +369,12 @@ function filterBySpecies(groups, species) {
 }
 
 // Группы бренда для фильтра «Все / Кошки / Собаки / Малыши»
+const ALL_AGES_BRANDS = new Set(['misoko']);   // все товары бренда подходят и щенкам, и котятам
 function groupsFor(brand, species) {
   const groups = buildCatalog()[brand] || [];
   if (species === 'baby') {
-    // Малыши: только товары для щенков и котят из всех групп
+    // Малыши: только товары для щенков и котят из всех групп (у Misoko — все товары: игрушки и гигиена подходят и малышам)
+    if (ALL_AGES_BRANDS.has(brand)) return groups;
     return groups
       .map(g => Object.assign({}, g, { items: g.items.filter(it => it.baby) }))
       .filter(g => g.items.length);
@@ -403,6 +429,11 @@ function sectionsFor(brand, species) {
     s.count += g.items.length;
   });
   if (byId.systems) byId.systems.count = (brand === 'tpl' && species !== 'baby') ? tplBottleCount() : 0;   // флаконы Step — не детские товары
+  // Misoko у кошек: главный товар — спрей для кошачьего туалета, поэтому «Спреи» идут перед пелёнками
+  if (brand === 'misoko' && species === 'cats' && byId.sprays && byId.sprays.count) {
+    out.splice(out.indexOf(byId.sprays), 1);
+    out.unshift(byId.sprays);
+  }
   return out;
 }
 
@@ -481,7 +512,7 @@ function productCard(item, lang, id, uid, attrs) {
   const more = `<span class="product__more">${dict['products.more'] || 'Подробнее'}<svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`;
   return `
     <article class="product${coat ? ' product--coat product--coat-' + coat : ''} is-clickable spr-glare"${pid}${did}${attrs || ''}>
-      <div class="product__img">${ribbon}${media}${kibChip(item, lang)}<div class="product__actions"></div></div>
+      <div class="product__img">${ribbon}${media}${kibChip(item, lang)}${sizeChip(item)}<div class="product__actions"></div></div>
       <div class="product__body">
         ${catHtml(t)}
         <h4 class="product__name">${hasPid ? `<button class="product__open" type="button">${t.name}</button>` : t.name}</h4>
@@ -490,6 +521,26 @@ function productCard(item, lang, id, uid, attrs) {
         ${more}
       </div>
     </article>`;
+}
+
+// ===== Таблица размеров (подгузники Misoko → item.sizeChart, js/catalog.js) =====
+// Плашка на фото карточки — чтобы было видно, что у товара есть таблица; сама таблица — в окне товара
+const RULER_SVG = '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M3 15.5L15.5 3 21 8.5 8.5 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7.5 11l2 2M10.5 8l2 2M13.5 5l2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+function sizeChip(item) {
+  if (!item || !item.sizeChart) return '';
+  return `<span class="size-chip">${RULER_SVG}${tr('size.chart')}</span>`;
+}
+function sizeChartHtml(c, lang) {
+  if (!c || !c.rows) return '';
+  const U = { az: { kg: 'kq', cm: 'sm' }, ru: { kg: 'кг', cm: 'см' }, en: { kg: 'kg', cm: 'cm' } }[lang] || { kg: 'kg', cm: 'cm' };
+  const has = new Set(c.has || []);
+  const rows = c.rows.map(r => `<tr${has.has(r.size) ? ' class="is-has"' : ''}><th scope="row">${r.size}</th><td>${r.kg} ${U.kg}</td><td>${r.cm} ${U.cm}</td></tr>`).join('');
+  const note = (has.size ? tr('size.has', { list: Array.from(has).join(', ') }) + ' ' : '') + tr('size.hint');
+  return `<div class="pmodal__section pm-size" id="pmSize" data-keep-open>
+      <h4>${RULER_SVG}${tr('size.chart')}${c.gender === 'male' ? `<span class="pm-size__g">♂ ${tr('size.male')}</span>` : ''}</h4>
+      <table class="pm-size__t"><thead><tr><th scope="col">${tr('size.size')}</th><th scope="col">${tr('size.weight')}</th><th scope="col">${tr('size.waist')}</th></tr></thead><tbody>${rows}</tbody></table>
+      <p class="pm-size__note">${note}</p>
+    </div>`;
 }
 
 // ===== Данные каталога Superior Care 2026 (js/np-sc.js → item.sc) =====
@@ -589,6 +640,7 @@ function openProductModal(item, lang, key, opts) {
       <span class="product__cat">${t.cat}</span>
       <h3 class="pmodal__name" id="pmodalName">${t.name}</h3>
       <div class="pmodal__desc">${descHtml}</div>
+      ${sizeChartHtml(item.sizeChart, lang)}
       ${item.sc ? scHtml(item.sc, lang, dict) : ''}
       ${sectionsHtml}
       ${off ? officialHtml(off, offAll, dict) : block('products.composition', comp)}
@@ -1368,7 +1420,9 @@ function renderProducts(brand, lang, chunk) {
   }
 
   // Малыши: у брендов без кормов (Tauro, Misoko) — текст про уход, а не про стартовые корма
-  const babyText = (brand === 'np' || brand === 'araton') ? dict['products.babiesText'] : (dict['products.babiesTextCare'] || tr('products.babiesTextCare'));
+  const babyText = (brand === 'np' || brand === 'araton') ? dict['products.babiesText']
+    : brand === 'misoko' ? tr('products.babiesTextMisoko')
+    : (dict['products.babiesTextCare'] || tr('products.babiesTextCare'));
   const banner = currentSpecies === 'baby'
     ? `<div class="baby-banner"><span class="baby-banner__icon">🍼</span><div class="baby-banner__text"><h2>${dict['products.babiesTitle'] || ''}</h2><p>${babyText || ''}</p></div></div>`
     : '';
