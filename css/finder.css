@@ -249,7 +249,7 @@ html.fnd-open { overflow: hidden; }
   html.has-mbar body { padding-bottom: calc(var(--mbar-h) + env(safe-area-inset-bottom)); }
   .mbar {
     position: fixed; left: 0; right: 0; bottom: 0; z-index: 150;
-    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr);
     height: calc(var(--mbar-h) + env(safe-area-inset-bottom)); padding: 0 6px env(safe-area-inset-bottom);
     background-color: rgba(255, 255, 255, .94); border-top: 1px solid var(--hairline);
     -webkit-backdrop-filter: saturate(1.6) blur(18px); backdrop-filter: saturate(1.6) blur(18px);
@@ -260,7 +260,7 @@ html.fnd-open { overflow: hidden; }
     font: 500 11px/1.15 var(--font); color: var(--ink-2); -webkit-tap-highlight-color: transparent;
     transition: color var(--dur-hover) var(--ease-color), transform var(--dur-press) var(--ease-out);
   }
-  .mbar__it span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mbar__it span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; letter-spacing: -.01em; }
   .mbar__it svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .mbar__it.is-cur { color: var(--accent); }
   .mbar__it:active { transform: scale(.94); }

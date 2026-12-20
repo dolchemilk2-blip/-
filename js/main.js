@@ -43,6 +43,8 @@ Object.assign(TRANSLATIONS.az, {
   'size.weight': 'İtin çəkisi',
   'size.waist': 'Bel çevrəsi',
   'size.male': 'Erkək itlər üçün',
+  'size.female': 'Dişi itlər üçün',
+  'size.hintWaist': 'İtin bel çevrəsini santimetr lentlə ölçün və cədvəllə tutuşdurun.',
   'size.has': 'Bu məhsulun ölçüləri seçilib: {list}.',
   'size.hint': 'Çəki aralıqları üst-üstə düşür — bel çevrəsinə baxın: onu santimetr lentlə ölçün.',
   'coat.red.label': 'Kürən tük',
@@ -90,6 +92,8 @@ Object.assign(TRANSLATIONS.ru, {
   'size.weight': 'Вес собаки',
   'size.waist': 'Обхват талии',
   'size.male': 'Для кобелей',
+  'size.female': 'Для сук',
+  'size.hintWaist': 'Измерьте обхват талии собаки сантиметровой лентой и сверьте с таблицей.',
   'size.has': 'Выделены размеры этого товара: {list}.',
   'size.hint': 'Диапазоны веса пересекаются — ориентируйтесь на обхват талии: измерьте его сантиметровой лентой.'
 });
@@ -132,6 +136,8 @@ Object.assign(TRANSLATIONS.en, {
   'size.weight': "Dog's weight",
   'size.waist': 'Waist',
   'size.male': 'For male dogs',
+  'size.female': 'For female dogs',
+  'size.hintWaist': "Measure your dog's waist with a tape measure and check it against the chart.",
   'size.has': 'Sizes of this product are highlighted: {list}.',
   'size.hint': 'The weight ranges overlap, so go by the waist: measure it with a tape measure.'
 });
@@ -554,12 +560,18 @@ function sizeChip(item) {
 function sizeChartHtml(c, lang) {
   if (!c || !c.rows) return '';
   const U = { az: { kg: 'kq', cm: 'sm' }, ru: { kg: 'кг', cm: 'см' }, en: { kg: 'kg', cm: 'cm' } }[lang] || { kg: 'kg', cm: 'cm' };
+  const num = v => (lang === 'en' ? String(v).replace(/,/g, '.') : String(v));
+  const withKg = c.rows.some(r => r.kg);
   const has = new Set(c.has || []);
-  const rows = c.rows.map(r => `<tr${has.has(r.size) ? ' class="is-has"' : ''}><th scope="row">${r.size}</th><td>${r.kg} ${U.kg}</td><td>${r.cm} ${U.cm}</td></tr>`).join('');
-  const note = (has.size ? tr('size.has', { list: Array.from(has).join(', ') }) + ' ' : '') + tr('size.hint');
+  const mark = has.size && has.size < c.rows.length;   // выделяем, только если в таблице есть и чужие размеры
+  const rows = c.rows.map(r => `<tr${mark && has.has(r.size) ? ' class="is-has"' : ''}><th scope="row">${r.size}</th>` +
+    (withKg ? `<td>${num(r.kg)} ${U.kg}</td>` : '') + `<td>${num(r.cm)} ${U.cm}</td></tr>`).join('');
+  const note = (mark ? tr('size.has', { list: Array.from(has).join(', ') }) + ' ' : '') + tr(withKg ? 'size.hint' : 'size.hintWaist');
+  const g = c.gender === 'male' ? `<span class="pm-size__g">♂ ${tr('size.male')}</span>`
+    : c.gender === 'female' ? `<span class="pm-size__g pm-size__g--f">♀ ${tr('size.female')}</span>` : '';
   return `<div class="pmodal__section pm-size" id="pmSize" data-keep-open>
-      <h4>${RULER_SVG}${tr('size.chart')}${c.gender === 'male' ? `<span class="pm-size__g">♂ ${tr('size.male')}</span>` : ''}</h4>
-      <table class="pm-size__t"><thead><tr><th scope="col">${tr('size.size')}</th><th scope="col">${tr('size.weight')}</th><th scope="col">${tr('size.waist')}</th></tr></thead><tbody>${rows}</tbody></table>
+      <h4>${RULER_SVG}${tr('size.chart')}${g}</h4>
+      <table class="pm-size__t"><thead><tr><th scope="col">${tr('size.size')}</th>${withKg ? `<th scope="col">${tr('size.weight')}</th>` : ''}<th scope="col">${tr('size.waist')}</th></tr></thead><tbody>${rows}</tbody></table>
       <p class="pm-size__note">${note}</p>
     </div>`;
 }

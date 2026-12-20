@@ -5069,25 +5069,46 @@ const CATALOG_SECTIONS = {
   });
 })();
 
-// Misoko — таблица размеров с упаковки одноразовых подгузников-поясов для кобелей (одна на всю линию S / M / L):
-// вес собаки и обхват талии. В окне товара — таблица (main.js sizeChartHtml), на карточке — плашка «Таблица размеров».
-// has — размеры, которые есть у этого товара (в таблице они выделены). Список «Размеры» в описании теперь — «Упаковки».
+// Misoko — таблицы размеров подгузников (main.js sizeChartHtml; на карточке — плашка «Таблица размеров»).
+// Одноразовые: вес собаки и обхват талии — у кобелей с упаковки (фото владельца магазина), у сук — с официального
+// сайта Misoko (misoko.kika.lt, карточка SHAMSK63136–63138). Многоразовые: обхват талии по размерам из описания.
+// has — размеры этого товара (в таблице выделены). Список «Размеры» в описании: у одноразовых → «Упаковки», у многоразовых убран.
 (function misokoSizeCharts() {
-  const MALE_WRAP = [
+  const MALE_DISP = [
     { size: 'S', kg: '3–5', cm: '23–35' },
     { size: 'M', kg: '4–8', cm: '33–48' },
     { size: 'L', kg: '6–17', cm: '44–57' }
   ];
-  const HAS = {
-    'assets/products/misoko-shamsk63048.webp': ['M'],        // лимон
-    'assets/products/misoko-shamsk63047.webp': ['S', 'L']    // уголь и лаванда
+  const FEMALE_DISP = [
+    { size: 'XS', kg: '2–4', cm: '25–33' },
+    { size: 'S', kg: '4–8', cm: '33–48' },
+    { size: 'M', kg: '8–16', cm: '45–63' }
+  ];
+  const MALE_REUSE = { S: '28,5–37', M: '32–44' };
+  const FEMALE_REUSE = { S: '20–36', M: '35,5–45,5' };
+  const reuse = (map, sizes) => sizes.map(sz => ({ size: sz, cm: map[sz] }));
+  const P = 'assets/products/misoko-';
+  const CHART = {
+    [P + 'shamsk63138.webp']: { gender: 'female', rows: FEMALE_DISP, has: ['S', 'M'] },                 // персик
+    [P + 'shamsk63048.webp']: { gender: 'male', rows: MALE_DISP, has: ['M'] },                          // лимон
+    [P + 'shamsk63047.webp']: { gender: 'male', rows: MALE_DISP, has: ['S', 'L'] },                     // уголь и лаванда
+    [P + 'hainmsk63981rin.webp']: { gender: 'male', rows: reuse(MALE_REUSE, ['S', 'M']), reusable: true },   // Holidays
+    [P + 'hainmsk63987rin.webp']: { gender: 'male', rows: reuse(MALE_REUSE, ['S', 'M']), reusable: true },   // Treasure
+    [P + 'hainmsk63975rin.webp']: { gender: 'male', rows: reuse(MALE_REUSE, ['S']), reusable: true },        // Voyage
+    [P + 'hainmsk63959rin.webp']: { gender: 'female', rows: reuse(FEMALE_REUSE, ['S']), reusable: true },    // Fantasy
+    [P + 'hainmsk63965rin.webp']: { gender: 'female', rows: reuse(FEMALE_REUSE, ['M']), reusable: true },    // Meadow
+    [P + 'hainmsk63969rin.webp']: { gender: 'female', rows: reuse(FEMALE_REUSE, ['S', 'M']), reusable: true } // Sweet Dream
   };
   const PACKS = { az: 'Qablaşdırma', ru: 'Упаковки', en: 'Packs' };
+  const SIZES = /^(Ölçülər|Размеры|Sizes)$/;
   BRANDS_EXTRA.misoko.forEach(g => g.items.forEach(it => {
-    if (!HAS[it.img]) return;
-    it.sizeChart = { gender: 'male', rows: MALE_WRAP, has: HAS[it.img] };
-    ['az', 'ru', 'en'].forEach(l => (it[l].sections || []).forEach(s => {
-      if (/^(Ölçülər|Размеры|Sizes)$/.test(s.title)) s.title = PACKS[l];
-    }));
+    const c = CHART[it.img];
+    if (!c) return;
+    it.sizeChart = c;
+    ['az', 'ru', 'en'].forEach(l => {
+      if (!it[l].sections) return;
+      if (c.reusable) it[l].sections = it[l].sections.filter(x => !SIZES.test(x.title));
+      else it[l].sections.forEach(x => { if (SIZES.test(x.title)) x.title = PACKS[l]; });
+    });
   }));
 })();

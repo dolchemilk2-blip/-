@@ -100,7 +100,7 @@
       disclaimer: 'Bu seçim məlumat xarakterlidir. Qida dərman deyil və xəstəlikləri müalicə etmir. Əlamətlər (göz yaşı axması, qaşınma, qusma, ishal, iştahsızlıq) davam edirsə, baytar həkimə müraciət edin.',
       'wa.text': 'Salam! Saytda qida seçdim: {summary}. Məsləhət istərdim.',
       empty: 'Bu seçim üçün məhsul tapılmadı. Bizə WhatsApp-da yazın — kömək edək.',
-      'bar.home': 'Ana səhifə', 'bar.catalog': 'Kataloq', 'bar.finder': 'Qida seçimi', 'bar.wa': 'WhatsApp', 'bar.label': 'Əsas menyu'
+      'bar.home': 'Ana səhifə', 'bar.catalog': 'Kataloq', 'bar.finder': 'Qida seçimi', 'bar.reviews': 'Rəylər', 'bar.wa': 'WhatsApp', 'bar.label': 'Əsas menyu'
     },
     ru: {
       title: 'Подбор корма', step: 'Шаг {n} из {m}', back: 'Назад', close: 'Закрыть', next: 'Далее', show: 'Показать подбор',
@@ -193,7 +193,7 @@
       disclaimer: 'Подбор носит информационный характер. Корм — не лекарство и не лечит заболевания. Если симптомы (слезотечение, зуд, рвота, диарея, отказ от еды) сохраняются, обратитесь к ветеринарному врачу.',
       'wa.text': 'Здравствуйте! Подобрал(а) корм на сайте: {summary}. Хочу консультацию.',
       empty: 'Для такого выбора товаров не нашлось. Напишите нам в WhatsApp — поможем.',
-      'bar.home': 'Главная', 'bar.catalog': 'Каталог', 'bar.finder': 'Подбор корма', 'bar.wa': 'WhatsApp', 'bar.label': 'Главное меню'
+      'bar.home': 'Главная', 'bar.catalog': 'Каталог', 'bar.finder': 'Подбор корма', 'bar.reviews': 'Отзывы', 'bar.wa': 'WhatsApp', 'bar.label': 'Главное меню'
     },
     en: {
       title: 'Food finder', step: 'Step {n} of {m}', back: 'Back', close: 'Close', next: 'Next', show: 'Show results',
@@ -286,7 +286,7 @@
       disclaimer: 'This selection is for information only. Food is not medicine and does not treat disease. If symptoms (teary eyes, itch, vomiting, diarrhoea, loss of appetite) persist, see a veterinarian.',
       'wa.text': 'Hello! I used the food finder on your site: {summary}. I would like advice.',
       empty: 'No products matched this selection. Message us on WhatsApp — we will help.',
-      'bar.home': 'Home', 'bar.catalog': 'Catalog', 'bar.finder': 'Food finder', 'bar.wa': 'WhatsApp', 'bar.label': 'Main menu'
+      'bar.home': 'Home', 'bar.catalog': 'Catalog', 'bar.finder': 'Food finder', 'bar.reviews': 'Reviews', 'bar.wa': 'WhatsApp', 'bar.label': 'Main menu'
     }
   };
   // Ключи для статичной разметки страниц (кнопка в каталоге, блок на главной) — в общий словарь сайта
@@ -587,7 +587,7 @@
     if (extraLoading) return extraLoading;
     extraLoading = new Promise(res => {
       const s = document.createElement('script');
-      s.src = 'js/catalog.js?v=25';
+      s.src = 'js/catalog.js?v=26';
       s.onload = s.onerror = () => { INDEX = null; res(); };
       document.head.appendChild(s);
       setTimeout(res, 4000);
@@ -1080,17 +1080,19 @@
     home: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5.5h-5V20H5a1 1 0 0 1-1-1z"/></svg>',
     catalog: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>',
     finder: '<svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="16" rx="4.2" ry="3.4"/><ellipse cx="6.2" cy="10.6" rx="1.8" ry="2.3"/><ellipse cx="17.8" cy="10.6" rx="1.8" ry="2.3"/><ellipse cx="9.4" cy="6.4" rx="1.8" ry="2.3"/><ellipse cx="14.6" cy="6.4" rx="1.8" ry="2.3"/></svg>',
+    reviews: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 5.5h15a1 1 0 0 1 1 1v9.5a1 1 0 0 1-1 1H10l-4.5 3.5V17H4.5a1 1 0 0 1-1-1V6.5a1 1 0 0 1 1-1z"/><path class="f" d="M12 14.2s-3.2-1.9-3.2-4.1a1.7 1.7 0 0 1 3.2-.8 1.7 1.7 0 0 1 3.2.8c0 2.2-3.2 4.1-3.2 4.1z"/></svg>',
     wa: ICON.wa
   };
   function buildBar() {
     if (bar || document.querySelector('.mbar')) return;
-    const page = document.body.classList.contains('page-catalog') ? 'catalog' : 'home';
+    const page = document.body.classList.contains('page-catalog') ? 'catalog' : document.body.classList.contains('page-reviews') ? 'reviews' : 'home';
     bar = document.createElement('nav');
     bar.className = 'mbar';
     bar.innerHTML =
       '<a class="mbar__it' + (page === 'home' ? ' is-cur' : '') + '" href="index.html" data-bar="home"' + (page === 'home' ? ' aria-current="page"' : '') + '>' + BAR_ICONS.home + '<span></span></a>' +
       '<a class="mbar__it' + (page === 'catalog' ? ' is-cur' : '') + '" href="products.html" data-bar="catalog"' + (page === 'catalog' ? ' aria-current="page"' : '') + '>' + BAR_ICONS.catalog + '<span></span></a>' +
       '<button type="button" class="mbar__it mbar__it--main" data-finder data-bar="finder">' + BAR_ICONS.finder + '<span></span></button>' +
+      '<a class="mbar__it' + (page === 'reviews' ? ' is-cur' : '') + '" href="reviews.html" data-bar="reviews"' + (page === 'reviews' ? ' aria-current="page"' : '') + '>' + BAR_ICONS.reviews + '<span></span></a>' +
       '<a class="mbar__it" href="https://wa.me/' + WA + '" target="_blank" rel="noopener" data-bar="wa">' + BAR_ICONS.wa + '<span></span></a>';
     document.body.appendChild(bar);
     document.documentElement.classList.add('has-mbar');
@@ -1098,7 +1100,7 @@
       const a = e.target.closest('a[data-bar]');
       if (!a) return;
       const k = a.getAttribute('data-bar');
-      if ((k === 'home' && page === 'home') || (k === 'catalog' && page === 'catalog')) {
+      if (k === page) {
         e.preventDefault();
         window.scrollTo({ top: 0, behavior: reduce() ? 'auto' : 'smooth' });
       }
