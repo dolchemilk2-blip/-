@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="css/polish.css?v=1" />
   <link rel="stylesheet" href="css/hero-banner.css?v=1" />
   <link rel="stylesheet" href="css/showcase.css?v=2" />
+  <link rel="stylesheet" href="css/rv-teaser.css?v=1" />
   <link rel="canonical" href="https://www.naturesprotection.az/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Nature&#39;s Protection Azərbaycan" />
@@ -136,6 +137,38 @@
         <a class="pick-tile" href="#finder=dogs" data-finder="dogs"><span class="pick-tile__pic"><img src="assets/species/dogs.webp" alt="" width="480" height="360" loading="lazy" decoding="async" /></span><span class="pick-tile__lbl"><span data-i18n="pick.dogs">İt üçün</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
         <a class="pick-tile" href="#finder=cats" data-finder="cats"><span class="pick-tile__pic"><img src="assets/species/cats.webp" alt="" width="480" height="360" loading="lazy" decoding="async" /></span><span class="pick-tile__lbl"><span data-i18n="pick.cats">Pişik üçün</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
         </div>
+      </div>
+    </section>
+
+    <!-- ===== 1c. Reviews teaser → reviews.html (вся карточка — ссылка) ===== -->
+    <section class="section rvt" id="reviews" aria-labelledby="rvtTitle">
+      <div class="container">
+        <a class="rvt__card" href="reviews.html" aria-labelledby="rvtTitle rvtCta">
+          <div class="rvt__art" aria-hidden="true">
+            <img class="rvt__ph rvt__ph--1" src="assets/reviews/ba-maltese-face.webp" alt="" width="1100" height="1056" loading="lazy" decoding="async" />
+            <img class="rvt__ph rvt__ph--2" src="assets/reviews/ba-spitz-face.webp" alt="" width="1100" height="976" loading="lazy" decoding="async" />
+            <img class="rvt__ph rvt__ph--3" src="assets/reviews/ba-maltese-profile.webp" alt="" width="1100" height="1085" loading="lazy" decoding="async" />
+            <span class="rvt__ba" data-i18n="home.rv.ba">Əvvəl → Sonra</span>
+          </div>
+          <div class="rvt__body">
+            <span class="home-head__tag" data-i18n="home.rv.tag">Rəylər</span>
+            <h2 class="home-head__title rvt__title" id="rvtTitle" data-i18n="home.rv.title">Sahiblər nə deyir</h2>
+            <span class="rvt__quote">
+              <span class="rvt__q" data-i18n="home.rv.quote">«Cəmi 3 ayda belə əla nəticə!!»</span>
+              <span class="rvt__who" data-i18n="home.rv.who">Şpits sahibi · Direct</span>
+            </span>
+            <span class="rvt__meta">
+              <span class="rvt__pets">
+                <img src="assets/reviews/pet-1.webp" alt="" width="160" height="160" loading="lazy" decoding="async" />
+                <img src="assets/reviews/pet-2.webp" alt="" width="160" height="160" loading="lazy" decoding="async" />
+                <img src="assets/reviews/pet-3.webp" alt="" width="160" height="160" loading="lazy" decoding="async" />
+                <img src="assets/reviews/pet-4.webp" alt="" width="160" height="160" loading="lazy" decoding="async" />
+              </span>
+              <span data-i18n="home.rv.count">12 rəy · 5 əvvəl/sonra kollajı</span>
+            </span>
+            <span class="btn btn--primary rvt__cta" id="rvtCta"><span data-i18n="home.rv.cta">Bütün rəylərə baxın</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
       </div>
     </section>
 
@@ -495,7 +528,7 @@
   <script src="js/mobile.js?v=18"></script>
   <script src="js/motion-home.js?v=17"></script>
   <script src="js/feed-calc.js?v=20"></script>
-  <script src="js/main.js?v=39"></script>
+  <script src="js/main.js?v=40"></script>
   <script src="js/finder.js?v=11"></script>
   <script src="js/compact.js?v=1"></script>
 </body>
